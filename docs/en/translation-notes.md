@@ -82,12 +82,12 @@ Scanned both Russian sources and all English files for URLs, e-mail addresses, p
 
 - **Links:** none found in the sources or translations.
 - **Personal data:** none found. No named private individuals.
-- **Proper names / possible marks:** `Celestia` (Appendix B section 0, the Index 01 heading and 6 rows: FMC-0001, 0009, 0014, 0362, 0505, 0556), `Man Who` (main sections 13, 14, 39), `Dreamoir` / `Collective Dreamoir` (sections 15, 44). Per the stated licensing policy, trademarks, logos and Man Who are excluded from automatic licensing. **Open question for the maintainer:** whether Celestia and Dreamoir should be treated the same way. The translation does not add any licence statement.
+- **Proper names / possible marks:** `Celestia` (Appendix B section 0, the Index 01 heading and 6 rows: FMC-0001, 0009, 0014, 0362, 0505, 0556), `Man Who` (main sections 13, 14, 39), `Dreamoir` / `Collective Dreamoir` (sections 15, 44). Resolved by maintainer clarification of 2026-12-15 (recorded in `LICENSING.md` on `docs/framework-foundation`): **Celestia** is a brand, so its brand identity, logos and proprietary assets are not automatically licensed, while conceptual descriptions in rights-cleared text may be open; **Dreamoir** is not a brand in this Framework but a book as an artifact in which people record dreams to be realized, with no special licensing exclusion (individual entries and third-party rights stay protected); **Man Who** keeps the existing distinction between open framework descriptions and rights in the character and its creative assets. Per the maintainer, all three terms are kept unchanged in the translation. The translation does not add any licence statement.
 - **Unapproved claims:** none added. The translation introduces no claims of partnerships, endorsements, results or dates beyond the source. Scenario statements remain framed as Future Memories, not forecasts.
 - **Permissions:** no repository settings, workflows, permissions or other documents were touched.
 
 ## 8. Not done in this change (by scope)
 
 - No change to `docs/en/README.md`, `docs/ru/*`, root README/CHANGELOG/AGENTS/CLAUDE, or `main`.
-- No licence file or licence headers added (licensing remains a maintainer decision).
+- No licence file or licence headers added; licensing is governed by `LICENSING.md` on the base branch.
 - No self-review presented as independent review.
