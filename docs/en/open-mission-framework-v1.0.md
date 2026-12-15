@@ -1268,7 +1268,7 @@ but to ask:
 
 **What future do you remember?**
 
-He meets:
+The person who remembers the future meets:
 
 Dreamers.
 Explorers.
@@ -1277,11 +1277,11 @@ Makers.
 Healers.
 Builders.
 
-And shows that the future is created not by one main hero, but by thousands of people.
+And they show that the future is created not by one main hero, but by thousands of people.
 
 Ultimately the audience should feel:
 
-**The story is not about him. The story is about all of us.**
+**The story is not about them. The story is about all of us.**
 
 ---
 

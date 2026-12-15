@@ -63,14 +63,23 @@ Checked by `python3 docs/en/appendix-b/verify_coverage.py` (structural checks on
 
 ## 5. Ambiguities and source inconsistencies (kept as in source, not corrected)
 
-1. **Pronoun for Man Who.** Section 13 speaks of "the person who remembers the future" (Russian generic masculine "он"); translated with "they/themselves" to match section 14 ("Anyone can be Man Who"). Section 39 speaks of the archetype figure itself ("Он встречает…", "История не о нём"); kept as "He … The story is not about him". Maintainer should decide on one convention for the English edition.
-2. **FMC-0598:** Near 2044, Far 2062, but the Far text says "a century later" (через столетие). Inconsistency is in the source; translated literally.
+1. **Pronoun for Man Who — resolved (maintainer decision, 2026-12-15).** Man Who as a universal cultural archetype is referred to as "the person" / "they"; "he" is used only for a specific male character of the fictional universe. Applied: section 13 already used "they"; section 39 changed from "He meets … The story is not about him" to "The person who remembers the future meets … And they show … The story is not about them". No specific male character appears in these documents.
+2. **FMC-0598 — editorial correction (maintainer decision, 2026-12-15).** The source has Near 2044 / Far 2062, but the Far text said "a century later" (через столетие). Years are kept; the English Far text now reads "18 years later" instead of "A century later". This is an editorial correction, not a translation of the current Russian wording; the Russian edition is to be corrected separately (by ChatGPT). Until then EN and RU differ in this one phrase.
 3. **FMC-0153:** "вернуть ручей в бывшее бетонное русло" literally "return the stream to the former concrete channel". Translated as "return a stream to a channel that used to be concrete" (i.e., a de-culverted / naturalized channel). Reviewer should confirm intent.
 4. **FM-A02:** "безопасным пространством для детей и людей" ("for children and people") translated literally; the source may mean "children and pedestrians".
 5. **Sphere titles differ between documents in the source.** Appendix B headings use shorter or different titles from main section 6 (e.g., Index 01 "Celestia and air expeditions" vs sphere 1 "Air expeditions and new ways of travel"; Index 07 "…and ancestors" vs "…and connection with ancestors"; Index 40 "Divine: awe, meaning and the inner journey" vs "Awe, meaning, presence and the inner journey"). Kept as in each source.
 6. **Appendix A universalizes some Appendix B wording**, as its own section 0 says. Differences visible after translation, all present in the source: FMC-0001 (Celestia → "a new air expedition vessel"; lunar city → "a settlement beyond Earth"), FMC-0054 ("far side of the Moon" → "beyond terrestrial radio interference"), FMC-0211 ("controlled fusion" → "a new clean energy technology", with an added Open Principle), FMC-0420 (female researcher → "a researcher"), FMC-0541 (girl → "a child"), FMC-0505/0511/0556/0586 (Celestia or the Moon → "another world"/"a different sky"). Not harmonized.
 7. **Generic masculine pronouns** in some Appendix B rows (FMC-0063 keeper, FMC-0360 patient, FMC-0389 artist, FMC-0519 friend) follow the Russian grammatical gender and were kept as "he/his/him". FMC-0465 refers to "человек" (person) and was rendered "their".
 8. **Appendix B section numbering** in the source mixes heading levels (`## 0–3`, `# 4–5`); kept as in source.
+
+## 5a. Maintainer decisions applied (2026-12-15)
+
+| Topic | Decision | Applied in |
+| --- | --- | --- |
+| Man Who pronoun | Archetype: the person / they; specific male character of the fictional universe: he | `open-mission-framework-v1.0.md` §39 |
+| Celestia | Brand; brand identity and visual assets reserved separately; term kept unchanged | §7 below |
+| Dreamoir | Not a brand: the name of a book-artifact where people record dreams to be realized; name, concept and methodology stay open; term kept unchanged | §7 below |
+| FMC-0598 | Keep years 2044 → 2062; "a century later" → "18 years later" as an editorial correction | `appendix-b/batch-04-spheres-31-40.md` |
 
 ## 6. Hypotheses and caveats explicitly retained
 
@@ -82,7 +91,7 @@ Scanned both Russian sources and all English files for URLs, e-mail addresses, p
 
 - **Links:** none found in the sources or translations.
 - **Personal data:** none found. No named private individuals.
-- **Proper names / possible marks:** `Celestia` (Appendix B section 0, the Index 01 heading and 6 rows: FMC-0001, 0009, 0014, 0362, 0505, 0556), `Man Who` (main sections 13, 14, 39), `Dreamoir` / `Collective Dreamoir` (sections 15, 44). Resolved by maintainer clarification of 2026-12-15 (recorded in `LICENSING.md` on `docs/framework-foundation`): **Celestia** is a brand, so its brand identity, logos and proprietary assets are not automatically licensed, while conceptual descriptions in rights-cleared text may be open; **Dreamoir** is not a brand in this Framework but a book as an artifact in which people record dreams to be realized, with no special licensing exclusion (individual entries and third-party rights stay protected); **Man Who** keeps the existing distinction between open framework descriptions and rights in the character and its creative assets. Per the maintainer, all three terms are kept unchanged in the translation. The translation does not add any licence statement.
+- **Proper names / possible marks:** `Celestia` (Appendix B section 0, the Index 01 heading and 6 rows: FMC-0001, 0009, 0014, 0362, 0505, 0556), `Man Who` (main sections 13, 14, 39), `Dreamoir` / `Collective Dreamoir` (sections 15, 44). Resolved by maintainer clarification of 2026-12-15 (recorded in `LICENSING.md` on `docs/framework-foundation`): **Celestia** is a brand, so its brand identity, logos and proprietary assets are not automatically licensed, while conceptual descriptions in rights-cleared text may be open; **Dreamoir** is not a brand in this Framework but the name of a book-artifact in which people record dreams to be realized; its name, concept and methodology stay open, with no special licensing exclusion (individual entries and third-party rights stay protected); **Man Who** keeps the existing distinction between open framework descriptions and rights in the character and its creative assets. Per the maintainer, all three terms are kept unchanged in the translation. The translation does not add any licence statement.
 - **Unapproved claims:** none added. The translation introduces no claims of partnerships, endorsements, results or dates beyond the source. Scenario statements remain framed as Future Memories, not forecasts.
 - **Permissions:** no repository settings, workflows, permissions or other documents were touched.
 
