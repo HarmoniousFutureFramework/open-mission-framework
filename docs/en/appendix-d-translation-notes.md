@@ -85,9 +85,9 @@ Checked with `python3 docs/en/tools/verify_appendix_d_coverage.py` (structure on
 6. **"Три тестовые среды" (section 18)** names real projects (MAN WHO / Future Memories, Manna Coffee, DreamMakers Universes, Co:llective). The source itself states these are hypotheses, not claims about the projects' business models or consent; that hedge is kept word for word.
 7. **"Personal / Organizational Constitution" principles (section 12)** are first-person statements ("I accept obligations consciously…"); kept in first person.
 8. **Section 11.2 heading** "Минимальные финансовые ограничения" rendered "Minimum financial safeguards", and the column "Ограничение / сигнал" as "Safeguard / signal" (literally "limit / signal"), because the column lists measures, not only limits.
+9. **Reference [3]** dates the UCN Concept Paper v0.1 as "29.11.2026" (Russian date format, kept); reference [12] mentions UCN Concept Paper v0.3. Both kept.
 10. **Section 23, "закрытые обязательства двух экономик"** is ambiguous in Russian: "closed" can mean the status of the record or the fact of offsetting. Translated as "Obligations between two economies must not be treated as closed by offsetting until there has been actual consent, reconciliation and fulfilment." Alternative reading, if the status of the record is meant: "Marking obligations as closed does not establish that they have been offset." The Russian edition could make this explicit.
 11. **Table 9.2 caption:** the reviewer recommends a caption such as "Balances after each transaction (CU)". Not added to the English text alone, to keep both editions identical; proposed for both (see item 2).
-9. **Reference [3]** dates the UCN Concept Paper v0.1 as "29.11.2026" (Russian date format, kept); reference [12] mentions UCN Concept Paper v0.3. Both kept.
 
 ## 6. Hypotheses, caveats and limits explicitly retained
 
