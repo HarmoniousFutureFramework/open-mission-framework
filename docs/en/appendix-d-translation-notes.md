@@ -1,6 +1,6 @@
 # Translation notes — Appendix D, Harmonious Economy Framework v0.3 (English edition)
 
-**Status:** draft translation by Claude Code (AI). Not independently reviewed, not approved, not a release. The Russian edition remains authoritative. These notes are the translator's own record and are **not** an independent review; per the project workflow, another agent (ChatGPT) is expected to review the translation.
+**Status:** translation by Claude Code (AI), reviewed by a second AI (ChatGPT, PR #5 reviews of 2026-12-16); translation findings addressed (§9); awaiting the maintainer's decision. Not approved, not a release. The Russian edition remains authoritative. These notes are the translator's own record, not the review itself. Model and rights findings from PR #4 are separate.
 
 **Source:** `docs/ru/appendix-d-harmonious-economy-v0.3.md` (public edition v0.3, 29 November 2026) at commit `19fc9b8` on `docs/framework-foundation`. No Russian source file was modified.
 
