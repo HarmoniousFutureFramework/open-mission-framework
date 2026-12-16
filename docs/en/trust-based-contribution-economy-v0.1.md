@@ -1,6 +1,6 @@
 # Trust-Based Contribution Economy
 
-> English translation of the [Russian public edition v0.1](../ru/trust-based-contribution-economy-v0.1.md). The original source document remains unchanged. Internal links were replaced with public links or notices that public versions are unavailable; internal development approval instructions were generalized in the Russian edition. All pilots are proposals, not approved corporate commitments. Independent review is pending.
+> English translation of the [Russian public edition v0.1](../ru/trust-based-contribution-economy-v0.1.md). The original source document remains unchanged. The Russian edition replaces internal links with public references or notices where no public version is available. It generalizes internal instructions on development approvals. The proposed pilots carry no corporate commitments. Claude Code (AI) compared both editions at `19fc9b8` and reported its findings in [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4).
 
 Concept & Pilot Playbook v0.1 | 29 November 2026
 
