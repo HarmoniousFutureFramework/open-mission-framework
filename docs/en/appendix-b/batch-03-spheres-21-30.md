@@ -12,7 +12,7 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 #### Index 21 - Robotics and embodied intelligence (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0301 | 2029: We saw a robot carrying tools for archaeologists | 2074: Autonomous machines explored hazardous monuments without pushing people out of the scientific process |
 | FMC-0302 | 2044: We tested a robot assistant for elderly people | 2062: Home machines supported independence while respecting private life |
@@ -32,7 +32,7 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 #### Index 22 - Digital freedom, data and the right to privacy (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0316 | 2044: For the first time we refused an app that demanded unnecessary personal data | 2062: Services by default collected only the necessary information |
 | FMC-0317 | 2033: We tested a digital ID with selective data disclosure | 2085: People confirmed the facts needed without handing over their full personal history |
@@ -52,9 +52,9 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 #### Index 23 - Prevention, health and active longevity (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
-| FMC-0331 | 2033: For the first time we went through a full preventive health assessment together with friends | 2085: Early diagnosis helped prevent more serious diseases |
+| FMC-0331 | 2033: For the first time we went through a full preventive health assessment together with friends | 2085: Early diagnosis helped prevent a greater number of serious diseases |
 | FMC-0332 | 2040: We began recording sleep, movement and well-being unobtrusively | 2071: Personal medicine took long-term individual patterns into account |
 | FMC-0333 | 2036: We met a hundred-year-old traveler in the mountains | 2080: Elderly expedition teams remained active thanks to better prevention and support |
 | FMC-0334 | 2042: We saw the first precise methods for assessing biological aging of individual body systems | 2089: Research helped better distinguish healthy aging from specific diseases |
@@ -72,10 +72,10 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 #### Index 24 - Biomedicine, regeneration and restoration of function (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
-| FMC-0346 | 2040: We saw a laboratory growing tissue for treating burns | 2071: Biological coverings helped restore complex skin injuries |
-| FMC-0347 | 2036: We met a child who had received a bionic prosthesis | 2080: Neuro-controlled prostheses became more precise and affordable |
+| FMC-0346 | 2040: We saw a laboratory growing tissue for treating burns | 2071: Biological coverings helped complex skin injuries heal |
+| FMC-0347 | 2036: We met a child who had received a bionic prosthesis | 2080: Neuro-controlled prostheses became more precise and accessible |
 | FMC-0348 | 2042: We watched the first clinical applications of new organoid models | 2089: Personal tissue models helped choose treatment more precisely |
 | FMC-0349 | 2028: We helped support research on artificial organs | 2054: Some severe conditions were treated with personalized bioengineered transplants |
 | FMC-0350 | 2039: For the first time we heard about a therapy for a rare hereditary disease | 2086: More patients with rare diseases received targeted treatments |
@@ -83,7 +83,7 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 | FMC-0352 | 2045: We visited a stroke rehabilitation center | 2087: Robotic rehabilitation and neurotechnologies accelerated the recovery of some functions |
 | FMC-0353 | 2034: We took part in research on bone healing | 2077: Tissue engineering reduced the consequences of complex fractures |
 | FMC-0354 | 2038: We met a scientist researching immunity | 2068: More targeted immune therapies helped with a number of complex diseases |
-| FMC-0355 | 2031: We saw a cell-editing laboratory under strict ethical oversight | 2082: More severe hereditary diseases were treated with somatic cell methods |
+| FMC-0355 | 2031: We saw a cell-editing laboratory under strict ethical oversight | 2082: A wider range of severe inherited conditions were treated with somatic cell methods |
 | FMC-0356 | 2041: For the first time we saw a new-generation artificial cornea | 2059: Vision-restoration technologies gave people back their independence |
 | FMC-0357 | 2035: We supported research on heart-tissue regeneration | 2088: New methods improved the recovery of heart function after some kinds of damage |
 | FMC-0358 | 2029: We visited a laboratory for individualized drug formulations | 2074: Treatment was more precisely tailored to the patient's biological characteristics |
@@ -92,7 +92,7 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 #### Index 25 - Mental health, attention and consciousness (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0361 | 2036: For the first time we held an open conversation about anxiety without shame | 2080: Psychological help became more accessible and less stigmatized |
 | FMC-0362 | 2042: We created a quiet meditation corner aboard Celestia | 2089: Spaces for restoring attention became part of everyday architecture |
@@ -112,7 +112,7 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 #### Index 26 - Accessibility, inclusion and new senses (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0376 | 2042: We climbed to a viewing platform by an accessible route | 2089: Challenging natural landmarks gained safe ways of visiting for different people |
 | FMC-0377 | 2028: We tested a device that translates visual details into tactile signals | 2054: Multisensory interfaces offered new ways of orienting oneself in the world |
@@ -132,7 +132,7 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 #### Index 27 - Education, mentorship and talent development (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0391 | 2028: We held the first history lesson right at an ancient monument | 2054: Education combined real expeditions with deep immersive reconstructions |
 | FMC-0392 | 2039: We helped a child put together their own experiment | 2086: Personal science laboratories became more accessible outside large schools |
@@ -152,7 +152,7 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 #### Index 28 - Fundamental science and new discoveries (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0406 | 2039: We were present at the opening of a new observatory | 2086: Scientists obtained more detailed maps of the early stages of the Universe's evolution |
 | FMC-0407 | 2032: We saw an experiment with a quantum sensor | 2066: High-precision measurements helped study hidden processes in nature |
@@ -168,11 +168,11 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 | FMC-0417 | 2040: We heard about an unexpected discovery in mathematics | 2071: Years later a new mathematical language proved useful in a completely different science |
 | FMC-0418 | 2036: We watched measurements of ancient ice | 2080: More precise climate archives improved understanding of the planet's past |
 | FMC-0419 | 2042: We took part in the search for potentially habitable worlds | 2089: The next generation of instruments analyzed the atmospheres of distant planets |
-| FMC-0420 | 2028: We got to know a (female) researcher whose idea was rejected at first | 2054: Her school raised a new generation of scientists who know how to argue with evidence |
+| FMC-0420 | 2028: We got to know a researcher whose idea was rejected at first | 2054: Her school raised a new generation of scientists who know how to debate ideas using evidence |
 
 #### Index 29 - Democracy, the state and citizen participation (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0421 | 2032: For the first time we took part in a transparent discussion of the local budget | 2066: Residents regularly influenced how part of public funds was spent |
 | FMC-0422 | 2045: We observed a citizens' assembly on a difficult urban issue | 2087: Various models of deliberative participation supplemented elected institutions |
@@ -182,7 +182,7 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 | FMC-0426 | 2041: We saw a pilot project evaluating laws by their real-world results | 2059: Rules were regularly revised on the basis of open data and discussion |
 | FMC-0427 | 2035: We helped develop an accessible interface for public consultations | 2088: People with different languages and abilities took part in discussing decisions |
 | FMC-0428 | 2029: We met an official who publishes the results of their work | 2074: Verifiable reporting became an expected norm for government teams |
-| FMC-0429 | 2044: We observed an independent audit of a government-service algorithm | 2062: High-risk digital decisions were subject to human appeal and audit |
+| FMC-0429 | 2044: We observed an independent audit of a government-service algorithm | 2062: High-risk digital decisions could be appealed to a human and were subject to audit |
 | FMC-0430 | 2033: We saw a library of open budget data | 2085: Citizens could trace the path of public funds through to results |
 | FMC-0431 | 2040: We helped organize a meeting of people with opposing views | 2071: Mediation formats became a habitual part of civic culture |
 | FMC-0432 | 2036: We took part in assessing the accessibility of polling stations | 2080: Civic participation became more physically and technologically accessible |
@@ -192,7 +192,7 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 #### Index 30 - Peace, diplomacy and conflict prevention (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0436 | 2045: We were present at a joint scientific expedition of formerly hostile countries | 2087: Border research stations became lasting spaces of cooperation |
 | FMC-0437 | 2034: We helped organize a cultural exchange for teenagers from two countries | 2077: A generation grew up with personal friends on both sides of the border |
@@ -205,7 +205,7 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 | FMC-0444 | 2033: We attended a festival of neighboring cultures | 2085: Shared traditions created new spaces of trust |
 | FMC-0445 | 2040: We supported access to education for refugee children | 2071: Educational records and qualifications transferred more easily between countries |
 | FMC-0446 | 2036: We researched the shared history of a trade route | 2080: History projects showed people cooperating even in eras of political conflict |
-| FMC-0447 | 2042: We saw a project for agreements on the shared use of a water basin | 2089: Long-term mechanisms for managing shared resources reduced the grounds for disputes |
+| FMC-0447 | 2042: We saw draft agreements on the shared use of a water basin | 2089: Long-term mechanisms for managing shared resources reduced the grounds for disputes |
 | FMC-0448 | 2028: We organized a meeting of young engineers from different states | 2054: Open technology standards created a mutual interest in stability |
 | FMC-0449 | 2039: We were present at an international agreement on protecting space objects | 2086: New rules prevented dangerous conflicts and pollution in near-Earth space |
 | FMC-0450 | 2032: Together with people of different nationalities we watched a meteor shower | 2075: Our descendants told this story at a shared interplanetary celebration |

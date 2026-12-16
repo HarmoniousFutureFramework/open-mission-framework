@@ -12,7 +12,7 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 #### Index 01 - Celestia and air expeditions (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0001 | 2034: We held the first dance above the clouds in the Celestia lounge | 2082: Our grandchildren danced under the dome of a lunar city |
 | FMC-0002 | 2038: For the first time we spent a night in an airborne cabin above the ocean | 2089: We greeted the dawn in an orbital home with a view of the whole of Earth's ocean |
@@ -32,13 +32,13 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 #### Index 02 - Transport and freedom of movement (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0016 | 2038: We tested the first safe autonomous ferry for a small island | 2068: Autonomous eco-friendly transport networks made remote regions more accessible |
 | FMC-0017 | 2031: We crossed the country on a new-generation electric train | 2082: New overland routes connected continents with seamless journeys |
 | FMC-0018 | 2041: We saw the first city that gave the streets back to children | 2059: Most intra-city trips became calm and practically silent |
 | FMC-0019 | 2035: We crossed a desert in a solar-powered off-road vehicle | 2088: Autonomous expedition caravans connected hard-to-reach research stations |
-| FMC-0020 | 2029: For the first time we traveled with a robot navigator | 2074: Personal navigation satellites accompanied people on Earth and on other worlds |
+| FMC-0020 | 2029: For the first time we traveled with a robot navigator | 2074: Personal navigation companions accompanied people on Earth and on other worlds |
 | FMC-0021 | 2044: We helped open an accessible route for wheelchair travelers | 2062: New-generation transport became universally accessible by default |
 | FMC-0022 | 2033: We built a temporary bridge after a flood | 2085: Self-assembling bridge systems restored connections between settlements within hours |
 | FMC-0023 | 2040: We tested quiet freight delivery for a national park | 2071: Ecosystem-friendly logistics served nature reserves without highways |
@@ -52,9 +52,9 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 #### Index 03 - Lunar life and interplanetary culture (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
-| FMC-0031 | 2031: We took the first virtual tour of a lunar base | 2082: We met our descendants inside a real lunar settlement |
+| FMC-0031 | 2031: We led the first virtual tour of a lunar base | 2082: We met our descendants inside a real lunar settlement |
 | FMC-0032 | 2041: We watched the launch of a mission to build a lunar greenhouse | 2089: Settlement residents harvested crops under the lunar sky |
 | FMC-0033 | 2035: We recorded messages of good wishes for the first lunar explorers | 2088: Schools on Earth and the Moon held joint graduation evenings |
 | FMC-0034 | 2029: We learned to dance in weightlessness at a training center | 2074: Dancers created the first art of movement for low gravity |
@@ -72,7 +72,7 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 #### Index 04 - Space science and new worlds (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0046 | 2041: For the first time we saw high-quality images of the oceans of a distant exoplanet | 2059: Robotic probes explored the atmosphere of another potentially habitable world |
 | FMC-0047 | 2035: We followed an expedition to icy moons | 2088: An autonomous under-ice vehicle sent back images of an alien ocean |
@@ -92,10 +92,10 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 #### Index 05 - Archaeology and ancient cities (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0061 | 2035: We explored an ancient city using lidar maps | 2088: Immersive reconstructions made it possible to walk the streets of vanished cities |
-| FMC-0062 | 2029: We found an archive of old archaeologists' field diaries | 2074: All finds cleared for publication became part of an open contextual historical atlas |
+| FMC-0062 | 2029: We found an archive of old field journals kept by archaeologists | 2074: All finds cleared for publication became part of an open contextual historical atlas |
 | FMC-0063 | 2044: We recorded the story of the keeper of an ancient sanctuary | 2062: His descendants reconstructed the history of the place together with scientists |
 | FMC-0064 | 2033: We saw a robot carefully exploring a sealed tunnel | 2085: Miniature vehicles studied inaccessible structures without destroying monuments |
 | FMC-0065 | 2040: We compared ruins with archival photographs | 2071: Intelligent systems showed changes to a monument over the centuries |
@@ -112,7 +112,7 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 #### Index 06 - Sacred places and spiritual heritage (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0076 | 2029: We greeted the dawn near an ancient temple complex | 2074: Descendants took part in an international festival for the preservation of sacred landscapes |
 | FMC-0077 | 2044: We recorded the story of a pilgrimage route from local residents | 2062: A digital archive carefully preserved the routes and oral traditions with the consent of the communities |
@@ -120,7 +120,7 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 | FMC-0079 | 2040: We watched traditional craftspeople restore a temple | 2071: Their craft was passed to the next generations through workshops and living schools |
 | FMC-0080 | 2036: We spent a night in silence under the stars near a sacred mountain | 2080: Spaces for shared contemplation appeared in the architecture of settlements |
 | FMC-0081 | 2042: We met representatives of several contemplative traditions | 2089: International retreats developed a culture of dialogue without a mandatory single creed |
-| FMC-0082 | 2028: We filmed a documentary about a sacred river | 2054: The restored river basin once again sustained the life of local communities |
+| FMC-0082 | 2028: We were making a film about a sacred river | 2054: The restored river basin once again sustained the life of local communities |
 | FMC-0083 | 2039: We studied the ancient geometry of temple buildings | 2086: Contemporary architects drew inspiration from principles of light and proportion in public spaces |
 | FMC-0084 | 2032: We heard a polyphonic ritual choir | 2066: Young musicians created new works together with the keepers of traditions |
 | FMC-0085 | 2045: We saw a community protecting an old tree | 2087: A network of sacred groves received long-term ecological protection |
@@ -132,7 +132,7 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 #### Index 07 - Languages, cultural memory and ancestors (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0091 | 2044: We recorded folk tales in a disappearing language | 2062: The children of descendants learned this language through living interactive stories |
 | FMC-0092 | 2033: We helped create a dictionary of a local dialect | 2085: Personal translators supported small languages alongside world languages |
@@ -152,7 +152,7 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 #### Index 08 - Biodiversity and the return of species (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0106 | 2033: We watched the first animals on a restored natural corridor | 2085: Populations migrated freely across large connected landscapes |
 | FMC-0107 | 2040: We helped build a safe wildlife crossing | 2071: Smart infrastructure almost eliminated deadly road crossings in protected areas |
@@ -172,7 +172,7 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 #### Index 09 - Oceans, reefs and marine life (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0121 | 2040: We dived to a damaged coral reef with marine biologists | 2071: Restored reefs once again supported rich fish communities |
 | FMC-0122 | 2036: We took part in a project to remove abandoned fishing nets | 2080: Ocean routes were cleared of a significant share of dangerous large debris |
@@ -192,7 +192,7 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 #### Index 10 - Animals, interspecies communication and ethics (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0136 | 2036: We trained AI to distinguish individual whale signals | 2080: Researchers created more accurate maps of interspecies communication without claiming full translation |
 | FMC-0137 | 2042: We visited an elephant rehabilitation center | 2089: Large protected routes allowed herds to move more freely |

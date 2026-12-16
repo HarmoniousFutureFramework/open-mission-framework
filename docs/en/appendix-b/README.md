@@ -36,6 +36,8 @@ The scenarios here:
 
 The original **FMC codes, years and Near/Far Future wordings are preserved as source canon**. Some scenarios contain names and images from the original creative universe, including Celestia. Their presence reflects the origin of the matrix and **does not mean** that the Open Mission Framework belongs to the corresponding project, requires its implementation or gives it priority.
 
+> *Translator's note:* the one deliberate change to the source wording is FMC-0598, where "a century later" was editorially corrected to "18 years later" (2044 → 2062) by maintainer decision of 2026-12-15. The Russian source carries the same correction.
+
 ---
 
 ## 1. How to use the library
@@ -67,7 +69,7 @@ Dates are narrative anchors, not deadlines.
 
 ## 3. Full Scenario Library
 
-In this English edition, section 3 is split into four batch files. FMC IDs, years, sphere order and table layout are unchanged from the source. In the table headers, "original wording" refers to the Russian source; the English text is a translation of it.
+In this English edition, section 3 is split into four batch files. FMC IDs, years, sphere order and table layout are unchanged from the source. The Russian source tables are headed "original wording"; in this edition the columns are headed "English translation".
 
 | Batch | Spheres (Index) | FMC range | File |
 | --- | --- | --- | --- |

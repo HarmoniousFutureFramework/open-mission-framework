@@ -12,11 +12,11 @@ FMC IDs, years and order are copied from the source unchanged.
 
 #### Index 11 - Forests, soils and landscape restoration (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0151 | 2042: We planted trees on the site of a former quarry | 2089: The recovered forest became part of a large ecological corridor |
 | FMC-0152 | 2028: We met researchers of fungal networks in the soil | 2054: Urban and rural soil-restoration programs relied on a better understanding of the microbiome |
-| FMC-0153 | 2039: We helped return a stream to a channel that used to be concrete | 2086: The river once again shaped a living valley with riparian forests |
+| FMC-0153 | 2039: We helped return a stream to a channel once lined with concrete | 2086: The river once again shaped a living valley with riparian forests |
 | FMC-0154 | 2032: We watched the restoration of a rare meadow | 2066: Pollinators returned to a connected ring of flowering ecosystems |
 | FMC-0155 | 2045: We created a school regenerative-forest plot | 2087: Urban forests became full-fledged learning spaces and islands of coolness |
 | FMC-0156 | 2034: We helped restore a wetland floodplain | 2077: The floodplain once again softened floods and supported bird migrations |
@@ -32,12 +32,12 @@ FMC IDs, years and order are copied from the source unchanged.
 
 #### Index 12 - Food, agriculture and nutrition (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0166 | 2028: We tasted the first harvest from a regenerative farm | 2054: Whole regions restored soil fertility without expanding farmland |
 | FMC-0167 | 2039: We met farmers working with soil sensors | 2086: Precision farming helped save water and preserve biodiversity |
 | FMC-0168 | 2032: We cooked a dinner from local seasonal produce | 2066: Cities gained reliable distributed food networks |
-| FMC-0169 | 2045: We saw a vertical farm in an old warehouse | 2087: Closed farms provided part of the food supply in harsh climates and space settlements |
+| FMC-0169 | 2045: We saw a vertical farm in an old warehouse | 2087: Indoor farms provided part of the food supply in harsh climates and space settlements |
 | FMC-0170 | 2034: We supported the preservation of a rare grain variety | 2077: Adaptive seed libraries supported the diversity of agricultural crops |
 | FMC-0171 | 2038: We held a festival of food from different peoples | 2068: The personal cuisine of the future preserved traditions and took health needs into account |
 | FMC-0172 | 2031: We visited a farm where robots harvested the crops | 2082: Automation reduced hard labor, leaving people more time for creativity and caring for the land |
@@ -52,7 +52,7 @@ FMC IDs, years and order are copied from the source unchanged.
 
 #### Index 13 - Water, rivers and access to clean water (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0181 | 2039: We helped restore a drinking-water source in a village | 2086: Small settlements gained sustainable local purification systems |
 | FMC-0182 | 2032: We followed the return of fish to a previously polluted river | 2066: The river once again became suitable for recreation and healthy aquatic ecosystems |
@@ -64,7 +64,7 @@ FMC IDs, years and order are copied from the source unchanged.
 | FMC-0188 | 2035: We met children who used to walk for hours to fetch water | 2088: The next generation spent that time on education and play |
 | FMC-0189 | 2029: We explored a glacier that feeds a river valley | 2074: Early-warning systems helped communities adapt to changes in runoff |
 | FMC-0190 | 2044: We made a film about ancient water-catchment structures | 2062: Modern cities rethought time-tested principles of water storage |
-| FMC-0191 | 2033: We took part in cleaning up a city canal | 2085: The canal turned into a public water park with living banks |
+| FMC-0191 | 2033: We took part in cleaning up a city canal | 2085: The canal turned into a public park along the water, with living banks |
 | FMC-0192 | 2040: We watched a wastewater-reuse plant in operation | 2071: Closed water cycles became the norm for many new neighborhoods |
 | FMC-0193 | 2036: We saw the first eco-friendly floating laboratories on a lake | 2080: Large bodies of water were managed on the basis of continuous ecological monitoring |
 | FMC-0194 | 2042: We devised an educational tour about the water cycle | 2089: Children studied the global interconnectedness of oceans, clouds and rivers in immersive classrooms |
@@ -72,7 +72,7 @@ FMC IDs, years and order are copied from the source unchanged.
 
 #### Index 14 - Climate, resilience and disaster response (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0196 | 2032: We tested a precise flash-flood warning system | 2066: Communities received personalized safe evacuation routes before the danger began |
 | FMC-0197 | 2045: We saw a neighborhood prepared for extreme heat | 2087: Cities used shade, greenery and cooling architecture instead of excessive energy consumption |
@@ -92,10 +92,10 @@ FMC IDs, years and order are copied from the source unchanged.
 
 #### Index 15 - Clean energy, storage and energy freedom (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0211 | 2045: For the first time we visited a demonstration controlled-fusion facility | 2087: Fusion plants became one of the sustainable energy sources where justified |
-| FMC-0212 | 2034: We held a concert powered entirely by the sun and storage batteries | 2077: Festivals ran on local clean energy systems without diesel generators |
+| FMC-0212 | 2034: We held a concert powered entirely by solar power and energy storage | 2077: Festivals ran on local clean energy systems without diesel generators |
 | FMC-0213 | 2038: We saw a school roof with solar panels | 2068: Public buildings formed accessible neighborhood energy grids |
 | FMC-0214 | 2031: We tested a battery for long-duration energy storage | 2082: Microgrids provided weeks of backup power during emergencies |
 | FMC-0215 | 2041: We explored offshore wind farms | 2059: Offshore energy was combined with ecological monitoring and protection of marine life |
@@ -112,7 +112,7 @@ FMC IDs, years and order are copied from the source unchanged.
 
 #### Index 16 - Materials, manufacturing and the circular economy (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0226 | 2034: We visited a plant recycling old textiles into new fiber | 2077: Most clothing was designed for the reuse of materials |
 | FMC-0227 | 2038: We saw the first building element made from local low-carbon materials | 2068: Buildings were routinely disassembled and reassembled without losing valuable components |
@@ -132,7 +132,7 @@ FMC IDs, years and order are copied from the source unchanged.
 
 #### Index 17 - Cities, architecture and public spaces (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0241 | 2038: For the first time we walked along a street freed from most cars | 2068: New city centers became a network of quiet public spaces |
 | FMC-0242 | 2031: We saw a school roof turned into a garden | 2082: Green roofs and parks formed accessible ecosystems above dense development |
@@ -142,7 +142,7 @@ FMC IDs, years and order are copied from the source unchanged.
 | FMC-0246 | 2044: We explored an old factory turned into a cultural center | 2062: Former industrial districts became spaces of creativity and education |
 | FMC-0247 | 2033: We opened a community garden between houses | 2085: Green corridors connected residential neighborhoods and natural areas |
 | FMC-0248 | 2040: We met an architect designing an accessible environment | 2071: Barrier-free solutions became the norm from the first drawings |
-| FMC-0249 | 2036: We walked through the city during heavy rain | 2080: Sponge streets and natural catchments helped soften downpours |
+| FMC-0249 | 2036: We walked through the city during heavy rain | 2080: Sponge streets and natural catchments helped soften the impact of downpours |
 | FMC-0250 | 2042: We saw experimental public baths and places of rest | 2089: Cities once again designed spaces for regular human encounters |
 | FMC-0251 | 2028: We spent a night in a historic house after careful restoration | 2054: New districts did not erase old cultural layers |
 | FMC-0252 | 2039: We visited a square lit without excessive light pollution | 2086: The night sky became visible again to residents of many cities |
@@ -152,7 +152,7 @@ FMC IDs, years and order are copied from the source unchanged.
 
 #### Index 18 - Housing, neighbors and new forms of home (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0256 | 2031: We helped assemble an experimental modular house in a few days | 2082: Safe, high-quality housing was created faster in high-demand regions |
 | FMC-0257 | 2041: We held a dinner in a cooperative residential building | 2059: Neighborhood communities shared spaces and care without losing personal boundaries |
@@ -172,7 +172,7 @@ FMC IDs, years and order are copied from the source unchanged.
 
 #### Index 19 - Public services and the infrastructure of everyday life (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0271 | 2041: We helped open a small library in a rural area | 2059: Access to knowledge became a universal service even in remote villages |
 | FMC-0272 | 2035: We saw the first multifunctional mobile clinic | 2088: Remote communities received regular diagnostics and consultations without long journeys |
@@ -192,7 +192,7 @@ FMC IDs, years and order are copied from the source unchanged.
 
 #### Index 20 - Artificial intelligence, knowledge and the search for truth (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0286 | 2035: We asked AI to help us understand a complex scientific paper | 2088: Personal research assistants made knowledge more accessible without replacing fact-checking |
 | FMC-0287 | 2029: We taught a child to check the answers of a smart system | 2074: Critical thinking became a mandatory part of interacting with intelligent assistants |
@@ -207,5 +207,5 @@ FMC IDs, years and order are copied from the source unchanged.
 | FMC-0296 | 2045: We researched how AI recognizes its own mistakes | 2087: Critical systems were evaluated continuously and independently |
 | FMC-0297 | 2034: We created a tool library for small scientific groups | 2077: High-quality research capabilities became more accessible outside large institutions |
 | FMC-0298 | 2038: We took part in a public discussion about the limits of AI | 2068: International institutions developed more effective mechanisms for overseeing autonomous systems |
-| FMC-0299 | 2031: We compared two conflicting reconstructions of a historical event | 2082: Digital archives showed different interpretations and the grounds for them |
+| FMC-0299 | 2031: We compared two differing reconstructions of a historical event | 2082: Digital archives showed different interpretations and the grounds for them |
 | FMC-0300 | 2041: We used AI to devise the route of a future expedition | 2059: People and AI planned safe journeys together, leaving the final choice to people |

@@ -4,7 +4,7 @@ Source: docs/ru/appendix-b-scenario-library.md, section 3, Index 31–40 (FMC-04
 Source commit: 312a07da0506b75f9ed1ecfcd6948047396be129 (branch docs/framework-foundation)
 Translator: Claude Code (AI). Coverage is machine-checked by docs/en/appendix-b/verify_coverage.py
 FMC IDs, years and order are copied from the source unchanged. Proper names such as Celestia are kept as source canon.
-Editorial correction (maintainer decision 2026-12-15): FMC-0598 Far text "a century later" -> "18 years later"; see translation-notes.md §5.
+FMC-0598: Far text follows the maintainer's editorial correction ("18 years later"), now also applied to the Russian source on docs/framework-foundation; see translation-notes.md §5.
 -->
 
 # Appendix B — Batch 04: Spheres 31–40 (FMC-0451 … FMC-0600)
@@ -13,7 +13,7 @@ Editorial correction (maintainer decision 2026-12-15): FMC-0598 Far text "a cent
 
 #### Index 31 - Justice, rights and restoring fairness (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0451 | 2034: We saw a free legal consultation in a small town | 2077: Basic legal aid became more accessible regardless of income |
 | FMC-0452 | 2038: We helped translate a complex law into plain language | 2068: Citizens could study their rights through accurate, verifiable explanations |
@@ -33,14 +33,14 @@ Editorial correction (maintainer decision 2026-12-15): FMC-0598 Far text "a cent
 
 #### Index 32 - Economy, finance and access to well-being (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0466 | 2038: We helped a small workshop obtain transparent financing | 2068: More people launched useful projects without opaque intermediaries |
 | FMC-0467 | 2031: We saw a system of simple cross-border payments | 2082: Small entrepreneurs cooperated across borders more freely |
 | FMC-0468 | 2041: We took part in a local investment cooperative | 2059: Communities invested part of their savings in their own sustainable infrastructure |
 | FMC-0469 | 2035: We helped a family make sense of financial planning | 2088: Basic financial literacy became part of universal education |
 | FMC-0470 | 2029: We saw a city measuring not only economic output but also quality of life | 2074: Public decisions took into account health, time, nature and trust alongside income |
-| FMC-0471 | 2044: We studied a system of fair access to microcredit | 2062: More small households and businesses developed without an excessive debt burden |
+| FMC-0471 | 2044: We studied a system of fair access to microcredit | 2062: More small-scale operations grew without taking on excessive debt |
 | FMC-0472 | 2033: For the first time we paid for a trip through a transparent environmental fund | 2085: Tourism revenue genuinely supported the protection of the places visited |
 | FMC-0473 | 2040: We saw a local market where almost nothing is thrown away | 2071: Circular networks reduced losses of food and materials |
 | FMC-0474 | 2036: We visited a company that publishes the full structure of its environmental costs | 2080: Consumers compared the real consequences of products better |
@@ -53,7 +53,7 @@ Editorial correction (maintainer decision 2026-12-15): FMC-0598 Far text "a cent
 
 #### Index 33 - Work, vocation and human productivity (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0481 | 2031: For the first time we made proper breaks part of the working day | 2082: Work cultures better took into account health, concentration and quality of results |
 | FMC-0482 | 2041: We met an engineer who had moved into an ecological expedition | 2059: Retraining made changing one's vocation more accessible at different ages |
@@ -73,7 +73,7 @@ Editorial correction (maintainer decision 2026-12-15): FMC-0598 Far text "a cent
 
 #### Index 34 - Family, children and the bond between generations (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0496 | 2041: For the first time we took a child on a real scientific expedition | 2059: Multigenerational travel became more accessible and safer |
 | FMC-0497 | 2035: We recorded the family history of older relatives | 2088: Great-grandchildren saw it in a family archive of living memories |
@@ -93,7 +93,7 @@ Editorial correction (maintainer decision 2026-12-15): FMC-0598 Far text "a cent
 
 #### Index 35 - Love, friendship and close relationships (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0511 | 2035: We once danced in the kitchen while preparing for an expedition | 2088: Decades later we repeated it under the lunar sky |
 | FMC-0512 | 2029: For the first time we went traveling with new friends | 2074: Our children considered each other family after decades of shared adventures |
@@ -113,10 +113,10 @@ Editorial correction (maintainer decision 2026-12-15): FMC-0598 Far text "a cent
 
 #### Index 36 - Communities, mutual aid and trust (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0526 | 2029: We organized a small circle of mutual support among neighbors | 2074: Mutual-aid networks became a lasting part of city life |
-| FMC-0527 | 2044: For the first time we held a free dinner for strangers | 2062: Years later an international community of friends grew out of that dinner |
+| FMC-0527 | 2044: For the first time we held a free dinner for strangers | 2062: Years later an international community of friends grew where we had shared that dinner |
 | FMC-0528 | 2033: We helped create a cooperative workshop | 2085: Thousands of local creative centers exchanged knowledge around the world |
 | FMC-0529 | 2040: We saw neighbors helping a family after a fire | 2071: Local support systems kicked in faster in cases of loss and crisis |
 | FMC-0530 | 2036: We held a festival of the cultures of one neighborhood | 2080: Urban communities became richer by preserving languages and traditions |
@@ -133,7 +133,7 @@ Editorial correction (maintainer decision 2026-12-15): FMC-0598 Far text "a cent
 
 #### Index 37 - Equal opportunity and human dignity (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0541 | 2044: We saw a girl from a remote village at her first scientific microscope | 2062: Her generation led international research teams |
 | FMC-0542 | 2033: We helped a person get high-quality help in their native language | 2085: Public services took linguistic diversity into account without lowering quality |
@@ -153,7 +153,7 @@ Editorial correction (maintainer decision 2026-12-15): FMC-0598 Far text "a cent
 
 #### Index 38 - Art, music, culture and celebrations (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0556 | 2033: We held a musical evening aboard Celestia | 2085: Descendants performed the same song in a lunar theater |
 | FMC-0557 | 2040: We visited an ancient theater and heard its history | 2071: Immersive stages brought classic productions to life for a new audience |
@@ -163,7 +163,7 @@ Editorial correction (maintainer decision 2026-12-15): FMC-0598 Far text "a cent
 | FMC-0561 | 2039: We built a light installation for a night festival | 2086: Cities held large-scale celebrations without destructive light pollution |
 | FMC-0562 | 2032: For the first time we held an exhibition of art about endangered species | 2066: Decades later artists celebrated the return of some animals |
 | FMC-0563 | 2045: We organized a celebration without a common language, relying on dance | 2087: Intercultural festivals created new forms of communication without interpreters |
-| FMC-0564 | 2034: We got to know an artist working in weightlessness during training | 2077: Space settlements developed their own directions of plastic (movement) art |
+| FMC-0564 | 2034: We got to know an artist working in weightlessness during training | 2077: Space settlements developed their own new forms of the plastic arts |
 | FMC-0565 | 2038: We held an exhibition of family memories | 2068: Descendants turned it into a living museum of many generations |
 | FMC-0566 | 2031: For the first time we saw music transformed into light and touch | 2082: Multisensory concerts became full-fledged art forms |
 | FMC-0567 | 2041: We helped preserve an old theatrical costume workshop | 2059: In the future it became a school of digital and handcraft skills |
@@ -173,7 +173,7 @@ Editorial correction (maintainer decision 2026-12-15): FMC-0598 Far text "a cent
 
 #### Index 39 - Play, sport, adventure and free time (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0571 | 2040: We devised an icebreaker game for the crew | 2071: International expedition games brought together people of different cultures |
 | FMC-0572 | 2036: For the first time we saw a joint sports tournament of humans and robots | 2080: Human–machine cooperation leagues became a spectacular public event |
@@ -193,7 +193,7 @@ Editorial correction (maintainer decision 2026-12-15): FMC-0598 Far text "a cent
 
 #### Index 40 - Divine: awe, meaning and the inner journey (15 pairs)
 
-| Code | Near year / event (original wording) | Far year / event (original wording) |
+| Code | Near year / event (English translation) | Far year / event (English translation) |
 | --- | --- | --- |
 | FMC-0586 | 2036: For the first time we saw the dawn above the clouds and fell silent | 2082: On the Moon we watched the Earthrise with the same silent wonder |
 | FMC-0587 | 2042: We sat by the campfire after a hard day of the expedition | 2089: Descendants gathered around an artificial hearth in a space settlement |
@@ -209,4 +209,4 @@ Editorial correction (maintainer decision 2026-12-15): FMC-0598 Far text "a cent
 | FMC-0597 | 2029: For the first time we forgave ourselves for the failure of a big project | 2074: Decades later we remembered it as the turn toward real maturity |
 | FMC-0598 | 2044: We stood by an ancient tree with a feeling of gratitude | 2062: 18 years later our descendants came to it as a living monument to care |
 | FMC-0599 | 2033: Once we saw beauty in the face of a chance fellow traveler | 2085: On a distant journey we realized that the most important discoveries are still connected with people |
-| FMC-0600 | 2040: We wrote a phrase about friends' beautiful dreams coming true | 2071: In the distant future it was spoken at a celebration of new generations |
+| FMC-0600 | 2040: We wrote a phrase about friends' beautiful dreams coming true | 2071: In the distant future we spoke those words at a celebration of new generations |
