@@ -1,3 +1,29 @@
-# Русскоязычная документация
+# Harmonious Future Framework на русском языке
 
-Здесь будут размещены оригиналы Harmonious Future Framework и приложений с указанием версий. Импорт исходных документов ещё не выполнен. Этот индекс не заменяет оригиналы.
+[English index](../en/README.md) · [О проекте](../../README.md) · [Готовность к выпуску](../../RELEASE_READINESS.md)
+
+Здесь собраны рабочие редакции. Можно начать с [манифеста](manifesto.md) или сразу открыть [Framework](open-mission-framework-v1.0.txt). В приложениях A и B будущее описано глазами человека, который уже пережил возможное событие. Даты задают время действия сценария.
+
+## Тексты на двух языках
+
+Ссылки **#3** и **#5** ведут на проверенные версии английских переводов в отдельных PR. Остальные тексты доступны в этой ветке.
+
+| Документ | Русская редакция | Английский перевод | Что внутри |
+| --- | --- | --- | --- |
+| Манифест | [12 принципов](manifesto.md) | [Manifesto](../en/manifesto.md) | Текст позднего плаката без иллюстраций. Выбор версии за автором. |
+| Open Mission Framework v1.0 | [Основной текст](open-mission-framework-v1.0.txt) | [Framework · #3](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/1f4620c8977714ac5f2cd1033a2ffb21bc025133/docs/en/open-mission-framework-v1.0.md) | 51 раздел, с 0 по 50. В том же русском файле находится приложение A. |
+| Приложение A | [Атлас сценариев](open-mission-framework-v1.0.txt) | [Seed Atlas · #3](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/1f4620c8977714ac5f2cd1033a2ffb21bc025133/docs/en/appendix-a-future-memory-seed-atlas.md) | 40 сценариев, по одному на каждую сферу. |
+| Приложение B | [Библиотека сценариев](appendix-b-scenario-library.md) | [Scenario Library · #3](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/1f4620c8977714ac5f2cd1033a2ffb21bc025133/docs/en/appendix-b/README.md) | 600 пар. В переводе четыре части по 150 пар. Открыты три вопроса по формулировкам. |
+| Приложение C v0.1 | [Отбор проектов](appendix-c-civilization-roi-v0.1.md) | [Civilization ROI](../en/appendix-c-civilization-roi-v0.1.md) | Разделы 0–42. Баллы приведены для примера. Автору предстоит подтвердить правку §41. |
+| Приложение D v0.3 | [Гармоничная экономика](appendix-d-harmonious-economy-v0.3.md) | [Harmonious Economy · #5](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/018bc33187375329a12a38f74e0e6ce0eba7b7ee/docs/en/appendix-d-harmonious-economy-v0.3.md) | Разделы 0–25. Исследовательская модель с примерами расчётов. |
+| Trust-Based Contribution Economy v0.1 | [Концепция и примеры](trust-based-contribution-economy-v0.1.md) | [Concept and playbook](../en/trust-based-contribution-economy-v0.1.md) | Отдельная исследовательская гипотеза. Обе редакции сверены в [#4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). |
+| Activation Strategy v1.0 | [Стратегия активации](activation-strategy-v1.0.md) | [Activation Strategy](../en/activation-strategy-v1.0.md) | 12 разделов. ChatGPT восстановил черновик по обсуждениям. Требуется подтверждение автора. |
+| Open Source Strategy v1.0 | [Открытая миссия и сообщество](open-source-strategy-v1.0.md) | [Open Source Strategy](../en/open-source-strategy-v1.0.md) | Разделы 01–08, включая дополнение от 15 декабря. |
+
+## Где посмотреть замечания
+
+ChatGPT сверил переводы Claude Code с русскими текстами. [Обсуждение Framework, A и B](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/3) и [обсуждение D](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/5) содержат замечания и результаты повторной проверки. Доступны также примечания переводчика [к Framework и A–B](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/1f4620c8977714ac5f2cd1033a2ffb21bc025133/docs/en/translation-notes.md) и [к D](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/018bc33187375329a12a38f74e0e6ce0eba7b7ee/docs/en/appendix-d-translation-notes.md).
+
+[Проверка Claude Code](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) относится к более ранней версии. Для новых переводов обеих стратегий и C, а также для манифеста на двух языках независимая проверка ещё предстоит.
+
+Планы, примеры и сроки не создают обязательств. Перед публикацией нужно проверить права на каждую работу и получить решение автора. См. [лицензионную политику](../../LICENSING.md) и [правила участия](../../CONTRIBUTING.md).
