@@ -6,15 +6,24 @@ The future is not predetermined. Our mission is to increase the likelihood of fu
 
 No one owns the future. Participation is voluntary, and proposals should be open to scrutiny, evidence and revision. We aim to support existing builders and create new initiatives where meaningful gaps remain.
 
-## Documentation
+## Read the drafts · Тексты для обсуждения
 
-- [English editions](docs/en/README.md)
-- [Russian originals](docs/ru/README.md)
-- [Contribution guide](CONTRIBUTING.md)
-- [Agent collaboration](AGENTS.md)
-- [Claude review guide](CLAUDE.md)
-- [Changelog](CHANGELOG.md)
+[English index](docs/en/README.md) · [Русский указатель](docs/ru/README.md) · [Release checklist / Готовность к выпуску](RELEASE_READINESS.md)
 
-The full framework and appendices are pending source import and review. This README is an introductory draft, not a replacement for the source framework. Licensing is pending.
+Start with the manifesto in [English](docs/en/manifesto.md) or [Russian](docs/ru/manifesto.md). For a concrete example, choose a sphere of life in [Appendix A](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/1f4620c8977714ac5f2cd1033a2ffb21bc025133/docs/en/appendix-a-future-memory-seed-atlas.md), then compare the near and distant futures in [Appendix B](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/1f4620c8977714ac5f2cd1033a2ffb21bc025133/docs/en/appendix-b/README.md). What part of that future already exists? Who is working on it, and what evidence would change your mind?
+
+В [русском тексте Framework](docs/ru/open-mission-framework-v1.0.txt) после 51 раздела идёт приложение A с 40 сценариями. В [приложении B](docs/ru/appendix-b-scenario-library.md) собраны 600 пар возможных событий. [Приложение C](docs/ru/appendix-c-civilization-roi-v0.1.md) предлагает способ сравнивать проекты. [Приложение D](docs/ru/appendix-d-harmonious-economy-v0.3.md) описывает исследовательскую модель экономики.
+
+## Review status
+
+The first bilingual documentation package is **under review**. Both indexes distinguish the texts on this branch from the English Framework and Appendices A–B in [PR #3](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/3) and the English Appendix D in [PR #5](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/5). The [earlier independent review](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) covers a previous revision. The checklist records which texts still need independent review and which decisions belong to the author.
+
+Материалы не получили статуса официального выпуска. Стратегии и примеры описывают возможные действия. Публикация черновиков не означает запуска проектов или согласия участников.
+
+## Contributions and rights
+
+For a correction, cite the section or scenario ID and explain how the wording affects the meaning. See [Contributing](CONTRIBUTING.md), [Agent collaboration](AGENTS.md), the [Claude review guide](CLAUDE.md) and the [Changelog](CHANGELOG.md).
+
+The [licensing policy](LICENSING.md) specifies CC BY-SA 4.0 for rights-cleared texts and Apache 2.0 for future rights-cleared original code. Individual works still need clearance. Trademarks, logos, Celestia brand assets and the Man Who character are outside any automatic grant. Dreamoir is an open book concept. Individual entries remain protected.
 
 **Build the Future Worth Remembering.**
