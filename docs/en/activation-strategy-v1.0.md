@@ -1,0 +1,88 @@
+# Harmonious Future Activation Strategy v1.0
+
+**Attention First, Creation Always**
+
+> Working draft. ChatGPT translated the [Russian public draft](../ru/activation-strategy-v1.0.md) at `56aef7723c7de598ad99ca8c004b74af993bbf89`. ChatGPT reconstructed that text on 15 December 2026 from the direction agreed in discussions. It has no verified standalone source and awaits the author's confirmation. The proposed flagship stories, roles, timelines and experiments need testing. This text approves no budget, partnership or participant commitment. The [independent review of the Russian draft](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) does not cover this translation.
+
+## 1. Purpose
+
+The Harmonious Future Mission creates an open space where people can imagine and build the futures they want together. The first step is to draw attention to what the future could hold and give everyone a clear way to turn interest into action if they choose. Content opens the door. By itself, it tells us little about the mission's success.
+
+## 2. Attention First, Creation Always
+
+Start with short, emotionally compelling stories about possible futures. Each story should give viewers a way to take the next step. They could explore what already exists, propose an alternative, help a Builder already at work or take on an open task. Practical work begins alongside the stories. There is no need to wait for an arbitrary number of followers.
+
+Never present an imagined future as fact or a forecast. A **Future Memory** is a possibility. **In the Making** documents real work backed by sources. A **Lived Memory** is a result others can verify.
+
+## 3. Two connected, independent spaces
+
+- **MAN WHO / Future Memories** offers one creative way in through a character, stories and media.
+- **Harmonious Future Mission** is open to any person, organization or AI that chooses to participate, whatever their interest in the character or in commercial products.
+
+Permission to develop the methodology does not confer rights to the character, logos, trademarks or anyone else's work. The open mission must be able to stand independently of any single commercial project, founder, interface or AI provider. Keep creative direction, funding and rights to individual assets separate from governance of the open Framework.
+
+## 4. A participant's path
+
+MAN WHO → Future Memories → Harmonious Future Mission → Hub → Existing / New Builders → In the Making → Lived Memory → new stories.
+
+The proposed Hub would offer a way in for people unfamiliar with GitHub. Participants can join at any stage, including directly through an existing project. GitHub makes work on documentation, tasks and results visible. People should be able to explore the mission without registering or disclosing personal information.
+
+## 5. Flagship stories
+
+The 40 spheres and 600 scenario pairs form a library to draw on. Newcomers can start anywhere. For the first releases, the proposal is to choose 3–5 specific stories, each with a verifiable Reality Gap and a path to action. Five themes are under consideration. No scenario has been approved.
+
+- The World of Abundance.
+- The Evolution of Intelligence.
+- The Living Planet.
+- The Civilization of Creators.
+- Beyond Earth.
+
+Consider how compelling the story is, whether its premises can be tested, who is already building, what someone could contribute and what could go wrong. Make room for other futures and avoid imposing a single worldview.
+
+## 6. Hub MVP
+
+A minimal public entry point would explain the mission and its principles briefly, offer accessible stories, list a few existing initiatives and open tasks, and let people suggest an idea or express interest. Each task should state the criteria and current status, with a way to reach the person responsible if they consent.
+
+Offer a concrete next step from the first release. Never promise anyone a role, funding or automatic acceptance of a proposal. Collect only necessary data with informed consent. Explain how the data will be used and how to have it deleted. Keep contact details private unless publication is authorized.
+
+## 7. Creative Collective
+
+The proposal calls for an open invitation to independent creators, including writers, researchers, artists, directors, designers and community specialists. Participation is voluntary. Offer a limited trial assignment and spell out the terms, rights and form of recognition or payment in advance. An ordinary contribution carries no promise of equity, employment or income.
+
+A Creative Bible would provide guidance on visual consistency, factual accuracy, voice, portrayal of the character and permitted uses. Detailed creative assets and commercial agreements require separate permission to publish. Open materials should remain available to anyone, whether or not they join the collective.
+
+## 8. Builder of Builders and the first pilot
+
+First find the people already working to close the Reality Gap and offer specific help. Start a new organization only if existing solutions leave a significant gap. A first practical pilot needs participants who have agreed to take part, a criterion for success, sources of evidence, an owner, a resource limit, safety rules and clear conditions for stopping. Announce a partnership only after all parties agree. Negative results also teach us something valuable.
+
+## 9. Measurement
+
+Attention → Inspiration → Connection → Intention → Contribution → Creation → Lived Memory.
+
+The main early measure is the number of distinct participants who make at least one useful, verifiable contribution that is accepted during the chosen period. Track reach, visits to task pages, voluntary expressions of intent, accepted contributions, repeat participation, time to first contribution, completed experiments and confirmed results separately. Views, likes and registrations do not count as creation. Account for costs, harm, refusals and the quality of contributions. Publish aggregate figures and avoid ranking individuals.
+
+## 10. The first 90 days (proposed plan)
+
+| Days | Priority | Verifiable outcome |
+| --- | --- | --- |
+| 1–30 | Creative Bible, first flagship stories, a simple Hub, rules on rights and consent, open call | The first piece of content offers a working path to voluntary action. |
+| 31–60 | Regular releases, community and directory development, direct work with existing Builders | Participants can find a useful way to contribute and follow through on their own. |
+| 61–90 | Choose and run one limited practical pilot, verify and document the result, tell new stories | Evidence, limitations and next steps are published. Only a confirmed result qualifies as a Lived Memory. |
+
+These dates are estimates and carry no commitment. Basic rules for safety, rights and accountability must be in place before inviting participants. Expand spending or governance only once the benefit is demonstrated. If the pilot is not ready, reduce its scope or stop it. Never simulate a result.
+
+## 11. Documents and priorities
+
+- **P0** · Creative Bible, Flagship Future Memories Content Strategy, Hub MVP.
+- **P1** · Creative Collective Open Call & Playbook, IP & Licensing, Attention-to-Creation Metrics, First Lived Memory Pilot.
+- **P2** · Community Growth & Partnerships.
+
+A few basic rules and people responsible for specific actions are enough to start. Introduce complex governance structures, economic mechanisms or additional platforms only when the need is demonstrated. No compulsory currency, ideology or transfer of control to AI.
+
+## 12. Relationship to the Framework
+
+The [Open Mission Framework v1.0, including Appendix A](../ru/open-mission-framework-v1.0.txt), [Appendix B](../ru/appendix-b-scenario-library.md), [Appendix C](../ru/appendix-c-civilization-roi-v0.1.md), [Appendix D](../ru/appendix-d-harmonious-economy-v0.3.md) and [Open Source Strategy](../ru/open-source-strategy-v1.0.md) are linked here in their Russian editions.
+
+This strategy adds a practical sequence for attracting and involving people while preserving the principles in those documents. The test of success is whether independent creators can achieve verifiable results without the founder's constant involvement.
+
+**Build the Future Worth Remembering.**
