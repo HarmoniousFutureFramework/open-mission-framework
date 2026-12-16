@@ -1,5 +1,5 @@
 <!--
-English translation (draft, not yet independently reviewed)
+English translation (draft; content independently reviewed by ChatGPT in PR #3, see translation-notes.md §5d; not approved, not a release)
 Source: docs/ru/open-mission-framework-v1.0.txt (sections 0–50)
 Source commit: 312a07da0506b75f9ed1ecfcd6948047396be129 (branch docs/framework-foundation)
 Translator: Claude Code (AI). Translation notes: docs/en/translation-notes.md

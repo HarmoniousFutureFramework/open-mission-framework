@@ -1,5 +1,5 @@
 <!--
-English translation (draft, not yet independently reviewed)
+English translation (draft; content independently reviewed by ChatGPT in PR #3, see translation-notes.md §5d; not approved, not a release)
 Source: docs/ru/appendix-b-scenario-library.md, section 3, Index 11–20 (FMC-0151 … FMC-0300)
 Source commit: 312a07da0506b75f9ed1ecfcd6948047396be129 (branch docs/framework-foundation)
 Translator: Claude Code (AI). Coverage is machine-checked by docs/en/appendix-b/verify_coverage.py

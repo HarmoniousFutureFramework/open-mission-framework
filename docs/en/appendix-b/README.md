@@ -1,5 +1,5 @@
 <!--
-English translation (draft, not yet independently reviewed)
+English translation (draft; content independently reviewed by ChatGPT in PR #3, see translation-notes.md §5d; not approved, not a release)
 Source: docs/ru/appendix-b-scenario-library.md (sections 0–2, 4, 5 and closing; section 3 is split into the batch files below)
 Source commit: 312a07da0506b75f9ed1ecfcd6948047396be129 (branch docs/framework-foundation)
 Translator: Claude Code (AI). Translation notes: ../translation-notes.md

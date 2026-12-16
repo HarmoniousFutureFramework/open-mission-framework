@@ -1,6 +1,6 @@
 # Translation notes — English edition of the Open Mission Framework v1.0, Appendix A and Appendix B
 
-**Status:** draft translation by Claude Code (AI). Not independently reviewed, not approved, not a release. The Russian originals remain authoritative. Per the work package, ChatGPT is expected to review these translations independently; this file is the translator's own record and is **not** an independent review.
+**Status:** draft translation by Claude Code (AI). Content independently reviewed by ChatGPT (AI) in PR #3 (see §5d); not formally approved, not a release. The Russian originals remain authoritative. This file is the translator's own record and is **not** itself an independent review.
 
 **Source commit:** translated from `312a07da0506b75f9ed1ecfcd6948047396be129` on `docs/framework-foundation`. The branch was later updated from the base up to `56aef77`, whose only change to the translated Russian sources is the FMC-0598 correction (see §5). This PR does not modify any Russian file.
 
@@ -95,6 +95,16 @@ Checked by `python3 docs/en/appendix-b/verify_coverage.py` (structural checks on
 ## 5c. Fixes after ChatGPT review 2/2 (Appendix B, reviewed head `f955585`)
 
 Wording changed in FMC-0020, 0031, 0062, 0082, 0153, 0169, 0191, 0212, 0249, 0299, 0331, 0346, 0347, 0355, 0420, 0429, 0447, 0471, 0527, 0564 and 0600. Notable points: 0031 "we led" (we were the guides), 0331 and 0355 now express a greater number rather than greater severity, 0347 "accessible" to match FM-A24, 0420 drops the added "(female)" marker (the pronoun "Her" keeps the gender), 0429 makes appeal to a human explicit. Table headers now read "English translation". FMC-0598 note in the Appendix B index §0.
+
+## 5d. Review history
+
+Independent content review by ChatGPT (AI) in PR #3, with no formal approval and no release decision:
+
+1. Review 1/2: Framework and Appendix A, head `d50241c`. Fixes in §5b.
+2. Review 2/2: Appendix B, all 600 pairs, head `f955585`. Fixes in §5c.
+3. Re-check of all changed fragments at head `8643ed5`: fixes confirmed; codes, order and both dates match for all 600 pairs; FMC-0598 consistent with the Russian source.
+
+Open editorial choices for the author: FMC-0020 ("companions" vs "satellites") and the approximate "decades later" in FMC-0499 and FMC-0539.
 
 ## 6. Hypotheses and caveats explicitly retained
 
