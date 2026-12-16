@@ -98,7 +98,7 @@ The Harmonious Economy Framework (HEF) is an open framework for creating autonom
 
 Main hypothesis of v0.2: an autonomous economy can arise naturally around people's needs, capabilities, dreams and voluntary relationships. If AI and open infrastructure help discover mutual benefit, agree on terms and fulfil obligations at lower cost, more desirable futures may become achievable with the same resources. The ability to design monetary systems and distribute the income from their operation is retained, but it is not a prerequisite for participation.
 
-Addition in v0.3: trust can make it possible to start cooperating before any upfront payment and to share value actually received after success. The Trust-Based Contribution Economy is not a mandatory monetary model; it extends HEF with voluntary pledges, free gratitude, contractual payment by result and a Pay It Forward mechanism. Trust by default is limited to acceptable losses, and verification is brought in in proportion to risk. Detailed practical concept and test scenarios: [Trust-Based Contribution Economy](trust-based-contribution-economy-v0.1.md)
+Addition in v0.3: trust can make it possible to start cooperating before any upfront payment and to share value actually received after success. The Trust-Based Contribution Economy is not a mandatory monetary model; it extends HEF with voluntary pledges, voluntary expressions of gratitude, contractual payment by result and a Pay It Forward mechanism. Trust by default is limited to acceptable losses, and verification is brought in in proportion to risk. Detailed practical concept and test scenarios: [Trust-Based Contribution Economy](trust-based-contribution-economy-v0.1.md)
 
 HEF does not propose a single correct economy, a replacement for national currencies or a mandatory move to cryptocurrencies. It is a space for exploring different models. Existing institutions, commercial relationships and monetary systems can be used in combination with additional voluntary mechanisms.
 
@@ -215,7 +215,7 @@ A personal economy can exist without issuing monetary units. Its minimal form is
 
 A more developed form makes it possible to publish offers and issue limited certificates for future goods or services. For example, an architect may offer 20 hours of consultations with a defined delivery deadline. Such a certificate is not automatically money, an investment or a guaranteed liquid asset. Its value depends on the contract terms, demand and the architect's ability to fulfil the obligation.
 
-The same resource must not be promised to several economies at once. The system must take into account a person's total obligations within the data they have disclosed and must not allow repeated pledging without agreement.
+The same resource must not be promised to several economies at once. The system must take into account a person's total obligations within the data they have disclosed and must not allow the same asset to be used as collateral again without agreement.
 
 The economy as a network of relationships, not mandatory registration
 
@@ -230,7 +230,7 @@ HEF does not promise that an additional economic system will automatically be be
 | Potential advantage | Condition under which it arises |
 | --- | --- |
 | Economic agency | The person controls participation, terms and the right to exit. |
-| Access to resources without full upfront payment | Participants voluntarily provide real resources and enforceable obligations. |
+| Access to resources without full upfront payment | Participants voluntarily provide real resources and commitments they can actually fulfil. |
 | Use of idle assets | There is matching demand, access and safe use. |
 | Distribution of joint benefit | The benefit has actually been received; rights and shares were agreed in advance. |
 | Community resilience | The network has sufficient diversity of offers, external liquidity and dispute resolution mechanisms. |
@@ -300,7 +300,7 @@ Important distinctions
 
 A gift cannot automatically be turned into a debt. An Exchange can be monetary, in kind or mixed. A Commitment requires separate consent to its term, scope and risk; not every promise becomes a transferable unit. Co-Creation requires defining rights to results, budgets, contributions, losses and exit. Equity participation may require separate legal formalization.
 
-Four forms of Pledge, which do not replace the four HEF modes: Gratitude Pledge — a non-binding intention to express gratitude; Success Fee — a contractual fee payable when a defined result occurs; Surplus Sharing — contractual or voluntary distribution of genuinely available benefit; Pay It Forward — supporting the next participants on one's own initiative. The legal nature is determined by the terms and the applicable law, not by the name. A participant can help as a Gift without registration. A promise of unpaid gratitude does not give another person the right to demand money. A contractual fee for a result cannot be called an optional donation.
+Four forms of Pledge, which do not replace the four HEF modes: Gratitude Pledge — a non-binding intention to express gratitude; Success Fee — a contractual fee payable when a defined result occurs; Surplus Sharing — contractual or voluntary distribution of genuinely available benefit; Pay It Forward — supporting the next participants on one's own initiative. The legal nature is determined by the terms and the applicable law, not by the name. A participant can help as a Gift without registration. A promise of gratitude given freely, without consideration, does not give another person the right to demand money. A contractual fee for a result cannot be called an optional donation.
 
 What an agreement card looks like
 
@@ -345,7 +345,7 @@ HEF allows economic mechanisms to be chosen and combined. The monetary model sho
 | Fiat / Market Economy | National currencies, market prices | Dependence on external liquidity |
 | Asset-Backed Economy | Units backed by a defined reserve | Quality of reserves, right of redemption |
 | Mutual Credit | Mutual positive and negative balances | Credit risk and sufficiency of supply |
-| Commitment Economy | Vouchers for future goods and services | Enforceability and term of the obligation |
+| Commitment Economy | Vouchers for future goods and services | The ability to fulfil the obligation, and its term |
 | Time Economy | Units of time, exchange of services | Differences in qualification, demand and quality |
 | Contribution Economy | Rewards for confirmed contribution | The need for real funding |
 | Commons Economy | Joint ownership or use of resources | Governance, maintenance and exit rights |
@@ -595,7 +595,7 @@ Person / organization → Personal / Organizational AI → Discover → Agree �
 | Layer | Responsibility | Starting implementation |
 | --- | --- | --- |
 | Interaction Layer | Ordinary dialogue, the four intentions, available options, consent card. | Chat, web interface or an existing AI agent. |
-| Identity & Permissions | Participants, roles, authority, disclosure permissions, limits. | Ordinary authentication and risk-based verification. |
+| Identity & Permissions | Participants, roles, authority, disclosure permissions, limits. | Ordinary authorization and risk-based verification. |
 | Resource & Intent Registry | Needs, offers, availability, goals, deadlines and constraints. | Simple records with access rights and a validity period. |
 | Matching Engine | Search for a direct exchange, a paid task, shared use of resources or a chain of exchanges. | Rules and AI search; manual verification. |
 | Agreement Engine | Terms card, versions, parties' confirmations, cancellation and exceptions. | Consent and a version log. |
@@ -651,7 +651,7 @@ Control over AI and data
 
 * AI errors and disputed results can be reviewed by a human; permitted data can be exported and an integration can be switched off.
 
-* Progressive Trust: level 1 — Natural Trust, informal help and small interactions without a mandatory record; level 2 — Recorded Commitment, a short card of a voluntary intention or agreement; level 3 — Verified Agreement, confirmation of the result and the right, settlement, appeal; level 4 — Secured Commitment, a formal contract and, where needed, limits, a reserve, escrow, insurance or a guarantee. The minimum sufficient level is chosen according to the risk, the size of possible losses, the parties' rights and the law, without a public rating. The occurrence of a condition is confirmed by self-declaration in low-risk cases or by an agreed source for more significant ones. If the condition has not occurred, no payment arises; if the intention is non-binding, declining is not a default. When funds are actually received, Pay It Forward can be suggested, without creating obligations before consent.
+* Progressive Trust: level 1 — Natural Trust, informal help and small interactions without a mandatory record; level 2 — Recorded Commitment, a short card of a voluntary intention or agreement; level 3 — Verified Agreement, confirmation of the result and the right, settlement, appeal; level 4 — Secured Commitment, a formal contract and, where needed, limits, a reserve, escrow, insurance or a guarantee. The minimum sufficient level is chosen according to the risk, the size of possible losses, the parties' rights and the law, without a public rating. The occurrence of a condition is confirmed by self-declaration in low-risk cases or by an agreed source for more significant ones. If the condition has not occurred, no payment arises; if the intention is non-binding, declining it does not make any payment overdue. When funds are actually received, Pay It Forward can be suggested, without creating obligations before consent.
 
 ## 18. Practical application scenarios
 
@@ -701,7 +701,7 @@ Not the creation of yet another mandatory currency, but natural AI-assisted inte
 
 Public examples confirm that individual mechanisms exist, but do not prove the effectiveness of HEF as a whole. Before development, it is necessary to study licences, the possibility of reusing solutions, real participant activity, operating costs, unfulfilled obligations and governance mechanisms.
 
-Additional reference points in v0.3: Haraj — a commission after a successful sale, with self-declaration (https://haraj.com.sa/en/commission.php); OLX Pakistan — Free Ad Pledge (https://help.olx.com.pk/hc/en-us/articles/35616280567441-Free-Ad-Pledge). These examples should not be equated with fully optional donations. Pay What You Want is a free price that can potentially lower barriers but can also cause psychological discomfort. Independent data on the collection rate and sustainability of the Haraj model have not been confirmed; its financial indicators must not be transferred to HEF. The religious context is not a condition of participation: the principles are universal and voluntary.
+Additional reference points in v0.3: Haraj — a commission after a successful sale, with self-declaration (https://haraj.com.sa/en/commission.php); OLX Pakistan — Free Ad Pledge (https://help.olx.com.pk/hc/en-us/articles/35616280567441-Free-Ad-Pledge). These examples should not be equated with fully optional donations. Pay What You Want is a price chosen by the buyer, which can potentially lower barriers but can also cause psychological discomfort. Independent data on the collection rate and sustainability of the Haraj model have not been confirmed; its financial indicators must not be transferred to HEF. The religious context is not a condition of participation: the principles are universal and voluntary.
 
 ## 20. Minimum Viable Economy & Progressive Adoption
 
@@ -760,11 +760,11 @@ Preliminary pilot pass criteria
 
 The criteria are experimental guidelines. At the first stage, there is no public issuance, no taking of deposits and no promises of returns. Whether mutual credit and monetary programmes can be launched depends on a prior legal review.
 
-Nativeness criteria
+Native by Design criteria
 
 Before launch, record additional guidelines: at least 80% of participants understand the terms of a specific agreement without an explanation of monetary theory; the median active time to agree a typical exchange does not exceed 3 minutes in the interface after an option has been found; the median coordination time is lower than in a comparable ordinary process; not a single obligation is created without confirmation. The values are project targets, not proven standards. Do not include time spent waiting for external consent in the interface time metric; measure it separately. If conflicts or a hidden administrative burden grow, a simple interface is not counted as success.
 
-Trust Economy Track within the same Challenge #001: 15–30 adult volunteer participants, one clear service or opportunity. Compare A — a fixed price; B — optional gratitude after benefit; C — a prior voluntary intention to share the result. A contractual Success Fee is tested separately if the sample size and legal readiness allow. Comparable conditions, clear deadlines, an agreed maximum loss, coverage of mandatory expenses, the possibility to decline, anonymous feedback. Measure real benefit, actual receipts and their timing, the cost of all participants served, fulfilment of conditions that have occurred, repeat participation, pressure and conflicts. 90 days is an exploratory experiment, not proof of a causal effect. If a significant risk materializes, rights are violated, a payout is unfunded or a limit is exceeded — stop and settle obligations. Do not launch all projects at once.
+Trust Economy Track within the same Challenge #001: 15–30 adult volunteer participants, one clear service or opportunity. Compare A — a fixed price; B — optional gratitude after benefit; C — a prior voluntary intention to share the result. A contractual Success Fee is tested separately if the sample size and legal readiness allow. Comparable conditions, clear deadlines, an agreed maximum loss, coverage of mandatory expenses, the possibility to decline, anonymous feedback. Measure real benefit, actual receipts and their timing, the cost of serving all participants, performance once the agreed conditions are met, repeat participation, pressure and conflicts. 90 days is an exploratory experiment, not proof of a causal effect. If a significant risk materializes, rights are violated, a payout is unfunded or a limit is exceeded — stop and settle obligations. Do not launch all projects at once.
 
 ## 22. Civilization ROI & Evidence Framework
 
@@ -794,7 +794,7 @@ Economy metrics
 
 Issuance volume, number of transactions, token price and registrations are not sufficient signs of success. Decisions are made on the basis of the totality of results, taking side effects and uncertainty into account.
 
-Additional trust indicators: the number of participants who actually received value; the share of conditions that occurred; honor rate by count and by amount (separately for voluntary intentions and for contracts); monetary margin after the full cost of access; coordination time and time to payment; voluntary repeat participation; the share of participants who understand that gratitude is optional; an anonymous assessment of moral pressure; actual receipts and Pay It Forward next missions realized. Assess trust at the level of the model and the programme; do not assign a person a universal numerical value.
+Additional trust indicators: the number of participants who actually received value; the proportion of triggering conditions met; honor rate by count and by amount (separately for voluntary intentions and for contracts); monetary margin after the full cost of access; coordination time and time to payment; voluntary repeat participation; the share of participants who understand that gratitude is optional; an anonymous assessment of moral pressure; actual receipts and Pay It Forward next missions realized. Assess trust at the level of the model and the programme; do not assign a person a universal numerical value.
 
 Invisible Economy metrics
 
@@ -834,9 +834,9 @@ If there is no sustained demand, stop issuance and complete settlements. If risk
 
 Additional limits for an AI-native economy
 
-AI has no right to conclude deals, debit money, publish needs or turn help into debt without explicitly granted authority. If AI offers an assessment of quality or value, it is an explainable recommendation, not a mandatory price. Participants have a manual path to agreement, the ability to challenge a decision and to delete optional data. Obligations between two economies must not be considered offset until there has been actual consent, reconciliation and fulfilment.
+AI has no right to conclude deals, debit money, publish needs or turn help into debt without explicitly granted authority. If AI offers an assessment of quality or value, it is an explainable recommendation, not a mandatory price. Participants have a manual path to agreement, the ability to challenge a decision and to delete optional data. Obligations between two economies must not be treated as closed by offsetting until there has been actual consent, reconciliation and fulfilment.
 
-Additional limits: do not replace a mandatory salary or guaranteed payment for work with a promise of future success; do not use religion, guilt, public condemnation or forced disclosure of personal beliefs; do not disguise a mandatory commission as a donation; do not treat future voluntary receipts as secured funds; do not fund old obligations at the expense of new participants. Conditional rewards, charity, profit rights and regulated intermediary services require a legal review for the specific jurisdiction. If the economics are negative, limit the pilot, switch to ordinary or contractual payment, or stop it; if there is psychological pressure, remove the prior pledge and keep free gratitude.
+Additional limits: do not replace a mandatory salary or guaranteed payment for work with a promise of future success; do not use religion, guilt, public condemnation or forced disclosure of personal beliefs; do not disguise a mandatory commission as a donation; do not treat future voluntary receipts as secured funds; do not fund old obligations at the expense of new participants. Conditional rewards, charity, profit rights and regulated intermediary services require a legal review for the specific jurisdiction. If the economics are negative, limit the pilot, switch to ordinary or contractual payment, or stop it; if there is psychological pressure, remove the prior pledge and keep gratitude entirely voluntary.
 
 ## 24. Economy Design Canvas
 
@@ -886,7 +886,7 @@ We see the economy as a tool for harmonizing relationships between living beings
 
 Every person and every community should have the opportunity to consciously shape their own economic relationships, pool resources, create value and take part in its distribution.
 
-We strive to provide opportunities to create value and to share it once it has arisen. We recognize trust as the starting position within acceptable risk, preserve the freedom of gratitude and uphold every person's right not to turn help into an obligation. Opportunities received can be voluntarily passed on, helping new dreams come true.
+We strive to provide opportunities to create value and to share it once it has arisen. We recognize trust as the starting position within acceptable risk, preserve the freedom to decide whether and how to give thanks, and uphold every person's right not to turn help into an obligation. Opportunities received can be voluntarily passed on, helping new dreams come true.
 
 Monetary systems should serve their participants. The economic benefit arising from their operation can be distributed among people on the basis of voluntarily agreed and transparent principles.
 

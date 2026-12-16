@@ -64,7 +64,13 @@ Checked with `python3 docs/en/tools/verify_appendix_d_coverage.py` (structure on
 | экономическая конституция | economic constitution | — |
 | единица оценки | unit of account | — |
 | дополнительный кредит / дополнительные единицы обмена | complementary credit / complementary units of exchange | Standard term for WIR-type systems |
-| нативность / критерии нативности | nativeness / nativeness criteria | Literal; the source's concept "Native by Design". "Native-experience criteria" possible |
+| критерии нативности | Native by Design criteria | Revised after review: ties the criteria to the principle Native by Design (§1); earlier draft had the literal "nativeness criteria" |
+| исполнимые обязательства / исполнимость (§§4, 8) | commitments they can actually fulfil / the ability to fulfil the obligation | Revised after review: "enforceable" implied coercive collection. "Enforceable debts" is kept only in §14, where the source says взыскуемые долги |
+| повторный залог (§3) | using the same asset as collateral again | Revised after review, to keep it distinct from Voluntary Pledge |
+| свободная / безвозмездная благодарность (§§0, 6, 23, 25) | voluntary expressions of gratitude; freedom to decide whether and how to give thanks; gratitude given freely, without consideration | Revised after review: "free" / "unpaid gratitude" could read as "at no cost" or "non-monetary"; the point is freedom of choice |
+| свободная цена (§19) | a price chosen by the buyer | Revised after review ("a free price" read as "free of charge") |
+| авторизация (§16) | authorization | Revised after review (earlier draft: "authentication"); the point is the scope of authority, not identity |
+| наступившие условия (§§21, 22) | conditions met / triggering conditions met | Revised after review |
 | акции свободной цены | pay-what-you-want promotions | Literally "free-price promotions"; source uses "Pay What You Want" in section 19 |
 | финансовая пирамида | pyramid scheme | — |
 | Builders (sec. 2, 19, 24) | Builders | Framework term, kept |
@@ -74,11 +80,13 @@ Checked with `python3 docs/en/tools/verify_appendix_d_coverage.py` (structure on
 1. **Version labels inside a v0.3 document.** Section 0 says "Main hypothesis of v0.2"; section 4 table header "Solution in v0.2"; "Additional principles in v0.2"; section 5 "Principle of v0.2". Kept: they describe which edition introduced the item. Not an error, but readers may find "v0.2" in a v0.3 document confusing.
 2. **Mutual credit table (9.2) shows cumulative balances**, not per-transaction movements: after the farmer receives the engineer's services, the row reads Architect −100, Farmer 0, Engineer +100. Translated as in source; a reviewer may want a note "(balances after each transaction)" added to both editions.
 3. **Reference order in section 19:** WIR is cited as [9] and Bristol Pound as [8], appearing out of numeric order. Kept.
-4. **Bristol Pound date (section 19):** the source says "the operator closed in 2023 after insufficient funding". Public reporting shows the Bristol Pound left circulation on 30 September 2021 (e.g. ITV News, 30 Sep 2021); the 2023 date may refer to the winding-up of the operating company. Not verified; kept as in source. **Fact-check recommended** against reference [8].
-5. **Circles "annual 7% reduction of balances"** (demurrage) is a factual claim about a third-party system; kept, not re-verified.
+4. **Bristol Pound date (section 19) — resolved.** The source says "the operator closed in 2023". The currency circulated 2012–2021 (left circulation 30 September 2021), while the operating company Bristol Pay CIC was dissolved on 19 December 2023 (reviewer's check against reference [8] and the UK Companies House register). The source statement is about the operator and is correct; no change.
+5. **Circles "annual 7% reduction of balances"** (demurrage): the reviewer confirmed against the Circles documentation that 1 CRC per hour is issued and existing units lose 7% a year. The net balance can still grow because of new issuance, so "reduction of balances" means demurrage on existing units, not a guaranteed fall of the balance. Kept as in source; a clarifying phrase could be added to both editions.
 6. **"Три тестовые среды" (section 18)** names real projects (MAN WHO / Future Memories, Manna Coffee, DreamMakers Universes, Co:llective). The source itself states these are hypotheses, not claims about the projects' business models or consent; that hedge is kept word for word.
 7. **"Personal / Organizational Constitution" principles (section 12)** are first-person statements ("I accept obligations consciously…"); kept in first person.
 8. **Section 11.2 heading** "Минимальные финансовые ограничения" rendered "Minimum financial safeguards", and the column "Ограничение / сигнал" as "Safeguard / signal" (literally "limit / signal"), because the column lists measures, not only limits.
+10. **Section 23, "закрытые обязательства двух экономик"** is ambiguous in Russian: "closed" can mean the status of the record or the fact of offsetting. Translated as "Obligations between two economies must not be treated as closed by offsetting until there has been actual consent, reconciliation and fulfilment." Alternative reading, if the status of the record is meant: "Marking obligations as closed does not establish that they have been offset." The Russian edition could make this explicit.
+11. **Table 9.2 caption:** the reviewer recommends a caption such as "Balances after each transaction (CU)". Not added to the English text alone, to keep both editions identical; proposed for both (see item 2).
 9. **Reference [3]** dates the UCN Concept Paper v0.1 as "29.11.2026" (Russian date format, kept); reference [12] mentions UCN Concept Paper v0.3. Both kept.
 
 ## 6. Hypotheses, caveats and limits explicitly retained
@@ -98,3 +106,7 @@ All hedges, "not a promise", "hypothesis" and "not a commitment" wording was kep
 - No change to `docs/ru/*`, `docs/en/README.md`, root README / CHANGELOG / AGENTS / CLAUDE / LICENSING, or navigation (navigation and strategy documents are ChatGPT's work package).
 - No translation of Appendix C (ChatGPT's work package).
 - No self-review presented as independent review. A separate critical review of Appendix D and related documents is being prepared as a separate task.
+
+## 9. Revision after independent review (2026-12-16)
+
+ChatGPT reviewed the translation at `130255f` against the Russian edition (PR #5 review). Applied in the English text: §3 collateral wording; §§4, 8 "enforceable" → ability to fulfil; §§0, 6, 23, 25 gratitude wording; §16 authorization; §17 non-binding pledge and overdue payment; §19 price chosen by the buyer; §21 "Native by Design criteria" and Trust Track metrics; §22 triggering conditions; §23 closed-by-offsetting wording. Recorded here, not applied: table 9.2 caption (both editions), Circles demurrage nuance, §23 ambiguity. Bristol Pound date confirmed as correct. The structural coverage check still passes.
