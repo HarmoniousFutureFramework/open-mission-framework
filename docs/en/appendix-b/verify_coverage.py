@@ -127,6 +127,12 @@ def check_a():
     en_a = re.findall(r"^### (FM-A\d{2}) — .*?\n\*\*Source ID:\*\* (FMC-\d{4})\n\n\*\*Near Future · (\d{4})\*\*\n.*?\n\n\*\*Far Future · (\d{4})\*\*", en_txt, re.M)
     if len(ru_a) != 40:
         err(f"RU Appendix A: parsed {len(ru_a)} scenarios (expected 40)")
+    # Closing lines of the source file are English already and must appear verbatim
+    # (guards against dropping a last line that has no trailing newline).
+    tail = [l.strip() for l in ru_txt.splitlines() if l.strip()][-3:]
+    for l in tail:
+        if l not in en_txt:
+            err(f"Appendix A: closing source line missing in EN: {l!r}")
     if ru_a != en_a:
         missing = set(ru_a) ^ set(en_a)
         err(f"Appendix A mismatch RU vs EN (IDs/source/years): {sorted(missing)[:10]}")

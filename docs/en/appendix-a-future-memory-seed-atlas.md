@@ -1,6 +1,6 @@
 <!--
 English translation (draft, not yet independently reviewed)
-Source: docs/ru/open-mission-framework-v1.0.txt, Appendix A (source lines 1180–1880)
+Source: docs/ru/open-mission-framework-v1.0.txt, Appendix A (source lines 1180–1881, end of file)
 Source commit: 312a07da0506b75f9ed1ecfcd6948047396be129 (branch docs/framework-foundation)
 Translator: Claude Code (AI). Translation notes: docs/en/translation-notes.md
 The Russian original remains the authoritative text. Headings were converted to Markdown;
@@ -116,7 +116,7 @@ New airborne platforms, sustainable slow travel, mobile scientific laboratories,
 **Source ID:** FMC-0018
 
 **Near Future · 2041**
-A city appears where a significant share of the streets once again becomes a safe space for children and people.
+A city appears where a significant share of the streets once again becomes a safe space for everyone, including children.
 
 **Far Future · 2059**
 Most intra-city trips become calm, safe and practically silent.
@@ -506,7 +506,7 @@ Preventive medicine, healthspan, mobility, biomarkers, nutrition, aging research
 A child receives a functional bionic prosthesis.
 
 **Far Future · 2080**
-Neuro-controlled prostheses become much more precise, natural and affordable.
+Neuro-controlled prostheses become much more precise, natural and widely accessible.
 
 **Underlying Value**
 Medical technology matters not because of its complexity, but because it gives people back lost capabilities of life.
@@ -576,7 +576,7 @@ Expedition education, project-based schools, mobile laboratories, field research
 A researcher continues working on an idea that the scientific community initially did not accept.
 
 **Far Future · 2054**
-Around the work that proved its value, a new school of researchers emerges who know how to argue with facts.
+Around the work that proved its value, a new school of researchers emerges who know how to debate ideas using evidence.
 
 **Underlying Value**
 Science must simultaneously protect rigorous evidence and space for genuinely new ideas.
@@ -955,3 +955,4 @@ And only after that:
 **FUTURE MEMORY SEED ATLAS**
 *A field of possibilities, not a doctrine.*
 *A source of questions, not a list of commands.*
+*An invitation to turn imagination into measurable reality.*

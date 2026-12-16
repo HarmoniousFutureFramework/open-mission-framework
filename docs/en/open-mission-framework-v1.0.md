@@ -3,7 +3,7 @@ English translation (draft, not yet independently reviewed)
 Source: docs/ru/open-mission-framework-v1.0.txt (sections 0–50)
 Source commit: 312a07da0506b75f9ed1ecfcd6948047396be129 (branch docs/framework-foundation)
 Translator: Claude Code (AI). Translation notes: docs/en/translation-notes.md
-Appendix A from the same source file: docs/en/appendix-a-future-memory-atlas.md
+Appendix A from the same source file: docs/en/appendix-a-future-memory-seed-atlas.md
 The Russian original remains the authoritative text. Headings were converted to Markdown;
 no content was added, removed or summarized. English terms used in the original are kept as written.
 -->
@@ -386,7 +386,7 @@ Today these might include:
 * safe and beneficial AI;
 * prevention of major wars and other catastrophic risks;
 * human and digital agency;
-* education of the new generation;
+* new-generation education;
 * access to basic well-being;
 * restoration of trust and institutions;
 * new forms of a full human life.
@@ -1277,11 +1277,11 @@ Makers.
 Healers.
 Builders.
 
-And they show that the future is created not by one main hero, but by thousands of people.
+And that person shows that the future is created not by one main hero, but by thousands of people.
 
 Ultimately the audience should feel:
 
-**The story is not about them. The story is about all of us.**
+**The story is not about that one person. The story is about all of us.**
 
 ---
 

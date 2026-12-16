@@ -58,15 +58,18 @@ Checked by `python3 docs/en/appendix-b/verify_coverage.py` (structural checks on
 | восстановление справедливости | restoring fairness | "restorative justice" is a narrower legal term, used only where the source says восстановительное правосудие (FMC-0457) |
 | носители языков жестов (FMC-0100) | users of sign languages | "native signers" |
 | пластическое искусство (FMC-0564) | plastic (movement) art | In Russian "пластика" often means movement-based performance; meaning ambiguous |
+| образование нового поколения (sec. 8) | new-generation education | Russian allows both "education of the new generation" (learners' age) and "next-generation education"; wording chosen after ChatGPT review to keep both readings |
+| доступнее (FM-A24) | more widely accessible | Broader than "more affordable"; changed after ChatGPT review. Appendix B FMC-0347 is reviewed separately |
+| спорить фактами (FM-A28) | debate ideas using evidence | "argue with facts" could be read as "argue against facts"; changed after ChatGPT review |
 | хозяйства (FMC-0471) | small households and businesses | Could mean farms, households or small businesses |
 | общество (FMC-0544) | community | Literally "society"; context suggests a community or neighborhood |
 
 ## 5. Ambiguities and source inconsistencies (kept as in source, not corrected)
 
-1. **Pronoun for Man Who — resolved (maintainer decision, 2026-12-15).** Man Who as a universal cultural archetype is referred to as "the person" / "they"; "he" is used only for a specific male character of the fictional universe. Applied: section 13 already used "they"; section 39 changed from "He meets … The story is not about him" to "The person who remembers the future meets … And they show … The story is not about them". No specific male character appears in these documents.
+1. **Pronoun for Man Who — resolved (maintainer decision, 2026-12-15).** Man Who as a universal cultural archetype is referred to as "the person" / "they"; "he" is used only for a specific male character of the fictional universe. Applied: section 13 already used "they"; section 39 changed from "He meets … The story is not about him" to "The person who remembers the future meets … And that person shows … The story is not about that one person" (wording refined after ChatGPT review so that "they" cannot be read as the list of Dreamers … Builders). No specific male character appears in these documents.
 2. **FMC-0598 — editorial correction (maintainer decision, 2026-12-15).** The source has Near 2044 / Far 2062, but the Far text said "a century later" (через столетие). Years are kept; the English Far text now reads "18 years later" instead of "A century later". This is an editorial correction, not a translation of the current Russian wording; the Russian edition is to be corrected separately (by ChatGPT). Until then EN and RU differ in this one phrase.
 3. **FMC-0153:** "вернуть ручей в бывшее бетонное русло" literally "return the stream to the former concrete channel". Translated as "return a stream to a channel that used to be concrete" (i.e., a de-culverted / naturalized channel). Reviewer should confirm intent.
-4. **FM-A02:** "безопасным пространством для детей и людей" ("for children and people") translated literally; the source may mean "children and pedestrians".
+4. **FM-A02:** "безопасным пространством для детей и людей" (literally "for children and people"). After ChatGPT review rendered as "a safe space for everyone, including children", which keeps the scope without narrowing it to pedestrians.
 5. **Sphere titles differ between documents in the source.** Appendix B headings use shorter or different titles from main section 6 (e.g., Index 01 "Celestia and air expeditions" vs sphere 1 "Air expeditions and new ways of travel"; Index 07 "…and ancestors" vs "…and connection with ancestors"; Index 40 "Divine: awe, meaning and the inner journey" vs "Awe, meaning, presence and the inner journey"). Kept as in each source.
 6. **Appendix A universalizes some Appendix B wording**, as its own section 0 says. Differences visible after translation, all present in the source: FMC-0001 (Celestia → "a new air expedition vessel"; lunar city → "a settlement beyond Earth"), FMC-0054 ("far side of the Moon" → "beyond terrestrial radio interference"), FMC-0211 ("controlled fusion" → "a new clean energy technology", with an added Open Principle), FMC-0420 (female researcher → "a researcher"), FMC-0541 (girl → "a child"), FMC-0505/0511/0556/0586 (Celestia or the Moon → "another world"/"a different sky"). Not harmonized.
 7. **Generic masculine pronouns** in some Appendix B rows (FMC-0063 keeper, FMC-0360 patient, FMC-0389 artist, FMC-0519 friend) follow the Russian grammatical gender and were kept as "he/his/him". FMC-0465 refers to "человек" (person) and was rendered "their".
@@ -80,6 +83,12 @@ Checked by `python3 docs/en/appendix-b/verify_coverage.py` (structural checks on
 | Celestia | Brand; brand identity and visual assets reserved separately; term kept unchanged | §7 below |
 | Dreamoir | Not a brand: the name of a book-artifact where people record dreams to be realized; name, concept and methodology stay open; term kept unchanged | §7 below |
 | FMC-0598 | Keep years 2044 → 2062; "a century later" → "18 years later" as an editorial correction | `appendix-b/batch-04-spheres-31-40.md` |
+
+## 5b. Fixes after ChatGPT review 1/2 (Framework and Appendix A, reviewed head `d50241c`)
+
+- Restored the last line of Appendix A, missing from the first draft: *An invitation to turn imagination into measurable reality.* The source file ends without a trailing newline, so the line was dropped when the source was read by line range. The header range is now 1180–1881. `verify_coverage.py` now checks that the closing source lines are present.
+- Fixed the Appendix A path in the header of `open-mission-framework-v1.0.md`.
+- §39, §8, FM-A02, FM-A24, FM-A28: wording changed as recorded in §4 and §5.
 
 ## 6. Hypotheses and caveats explicitly retained
 
