@@ -24,7 +24,7 @@ In A, a false yes hides a gap and a false no invents an obstacle. In C, one conf
 
 ## Where the question came from
 
-In [Appendix B, FMC-0021](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/85e8fd033a1717782a4833f0e8aafcf8bd562c0e/docs/en/appendix-b/batch-01-spheres-01-10.md#L44), people help open a route for wheelchair travelers in 2044. The authors imagine universally accessible transport in 2062. Both dates belong to the story. A product team can ask a much narrower question today. How can users tell where the assistant's knowledge runs out?
+In [Appendix B, FMC-0021](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/de3ef22d7a30269846d96c9d7a40e0bfaa28effc/docs/en/appendix-b/batch-01-spheres-01-10.md#L44), people help open a route for wheelchair travelers in 2044. The authors imagine universally accessible transport in 2062. Both dates belong to the story. A product team can ask a much narrower question today. How can users tell where the assistant's knowledge runs out?
 
 Following [Appendix C](appendix-c-civilization-roi-v0.1.md), look for an existing project working on this problem first. Check whether it distinguishes missing information from a known obstacle. If it does, a link to a verifiable example could help others. If it does not, describe a reproducible error without personal routes or coordinates.
 

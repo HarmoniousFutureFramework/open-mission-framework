@@ -1,8 +1,8 @@
 # First bilingual documentation release checklist
 
-**Выпуск не утверждён.** Ни один из перечисленных проектов не запущен этим документом. Решения по тексту и правам ещё открыты. [Русский указатель](docs/ru/README.md) · [English index](docs/en/README.md)
+**Выпуск не утверждён.** Ни один из перечисленных проектов не запущен этим документом. Разрешение автора на его материалы зафиксировано ниже. Проверка других прав и финальное ревью продолжаются. [Русский указатель](docs/ru/README.md) · [English index](docs/en/README.md)
 
-**Unreleased · 16 December 2026.** Checks below refer to specific drafts. A checked box records work performed. Only the maintainer can authorize a release. The working branch is `docs/framework-foundation` in [PR #2](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/2).
+**Unreleased · documentation review.** Checks below refer to specific drafts. A checked box records work performed. Only the maintainer can authorize a release. The working branch is `docs/framework-foundation` in [PR #2](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/2).
 
 ## Sources and editorial changes
 
@@ -39,34 +39,44 @@ These are AI reviews, including comments made under a shared account. They confe
 ## Проверка внесённых изменений
 
 - [ ] Сверить три изменённых дальних события в [русском тексте](docs/ru/appendix-b-scenario-library.md) и [переводе в PR #3](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/85e8fd033a1717782a4833f0e8aafcf8bd562c0e/docs/en/appendix-b/README.md), а также редакционные пометки и [границы исследования в PR #5](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/73afbeef4a40b73f7f9b6f9614e620c90d166641/docs/en/appendix-d-harmonious-economy-v0.3.md). Предыдущие ревью выполнены до этих изменений.
-- [ ] Сопоставить предложенные сроки в Activation Strategy §10 и Open Source Strategy §06. Проверить смысл слова «закрытые» в приложении D §23. Сохранить требования согласия, сверки и исполнения для взаимозачёта.
+- [x] Согласованы предлагаемые сроки. Дни 31–60 отведены подготовке, 61–90 допускают отдельно одобренный пилот. В D §23 статус записи сам по себе не подтверждает взаимозачёт. Согласие, сверка и исполнение обязательны.
 - [ ] Названия проектов, концепции и возможные эксперименты разрешены. Проверить, что примеры не содержат закрытой информации и не приписывают компаниям обязательств.
 
 ## Rights by work
 
-The [licensing policy](LICENSING.md) selects CC BY-SA 4.0 for cleared texts and Apache 2.0 for future original code cleared for release. No blanket grant applies. Each row covers both languages where present. **Open** means that the rights holder, permitted public credit and authority to publish and license this version, including any translation or adaptation, still need a documented decision. Authorship of a draft or review alone cannot establish those rights.
+- [x] **Права автора.** Сергей Черёмуш подтвердил права на собственные материалы и разрешил их публикацию и перевод под CC BY-SA 4.0 с оговорёнными исключениями. Решение не охватывает автоматически иные вклады и не разрешает слияние или выпуск.
+
+**Author scope** below records Serhii Cheromush’s permission to publish and translate his own material under [CC BY-SA 4.0](LICENSING.md). The same decision applies across languages to the extent of his rights. It does not certify every element of a file. **Separate check** signals an additional source, contributor, data or adaptation review. Keep supporting evidence private. Apache 2.0 remains the policy for future cleared original software.
 
 | Work | Clearance | What to verify or exclude |
 | --- | --- | --- |
-| Framework v1.0 | Open | Text and translation rights. The universal Man Who archetype may be described in cleared text. Character rights and creative assets remain separate. |
-| Appendix A | Open | Each scenario and any borrowed material. No grant over artwork or likenesses. |
-| Appendix B | Open | Scenario provenance. Exclude Celestia branding, logos and proprietary assets. Preserve the privacy of individual Dreamoir entries. |
-| Appendix C v0.1 | Open | Table source, project descriptions, third-party names and attribution. |
-| Appendix D v0.3 | Open | Examples, references, external materials and named projects. Check that no endorsement is implied. |
-| Contribution playbook v0.1 | Open | Examples and third-party terms. No company participation is implied. |
-| Activation Strategy v1.0 | Open | Check translation rights, attribution and any story examples in the accepted working draft. |
-| Open Source Strategy v1.0 | Open | Public amendments and references to external communities, events and marks. |
-| GEO proposal and FMC-0021 teaching example v0.1 | Open | Confirm attribution, source and adaptation rights in both languages. Review the terms for the synthetic JSON separately before any distribution. |
-| Manifesto | Open | Selected poster text and its translation separately from the artwork. |
-| Editorial notes, indexes and guides | Open | Contributors' authority, credit and change notices. Preserve original notices on the license texts. |
+| Framework v1.0 | Author scope | Check independently contributed portions and translation credit. The universal Man Who archetype may be described in cleared text. Character rights and creative assets remain separate. |
+| Appendix A | Author scope | Each scenario and any borrowed material. No grant over artwork or likenesses. |
+| Appendix B | Author scope | Scenario provenance. Exclude Celestia branding, logos and proprietary assets. Preserve the privacy of individual Dreamoir entries. |
+| Appendix C v0.1 | Author scope | Table source, project descriptions, third-party names and attribution. |
+| Appendix D v0.3 | Author scope | Examples, references, external materials and named projects. Check that no endorsement is implied. |
+| Contribution playbook v0.1 | Author scope | Examples and third-party terms. No company participation is implied. |
+| Activation Strategy v1.0 | Author scope | Check other contributors’ rights, attribution and any story examples in the accepted working draft. |
+| Open Source Strategy v1.0 | Author scope | Public amendments and references to external communities, events and marks. |
+| GEO proposal and FMC-0021 teaching example v0.1 | Separate check | Confirm attribution, source and adaptation rights in both languages. Review the terms for the synthetic JSON separately before any distribution. |
+| Manifesto | Author scope | Selected poster text and its translation separately from the artwork. |
+| Editorial notes, indexes and guides | Separate check | Contributors' authority, credit and change notices. Preserve original notices on the license texts. |
 
 - [ ] For each work record the exact version, rights holder, approved attribution, evidence of permission, applicable license and exclusions, or omit the work. Keep private evidence outside the public repository. Check third-party terms and ShareAlike compatibility before reuse.
 - [ ] Keep trademarks, names, logos and the Man Who character outside automatic licensing. For the archetype use *the person / they* and for a specific male character use *he*. Dreamoir is an open book concept for recording dreams and working toward their realization. It has no brand exclusion. Personal entries and third-party content remain protected.
 
+## Current review targets
+
+- [Russian Markdown with Appendix A](docs/ru/open-mission-framework-v1.0.md) and [unchanged source](docs/ru/open-mission-framework-v1.0.txt).
+- [English B at de3ef22](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/de3ef22d7a30269846d96c9d7a40e0bfaa28effc/docs/en/appendix-b/README.md) and [English D at e491689](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/e49168939d3be7c6821e39d1293260a3e7eff5fe/docs/en/appendix-d-harmonious-economy-v0.3.md). Historical review references above intentionally identify older versions.
+- [ ] Verify independent human review, branch enforcement, code ownership, isolated credentials and the private reporting route before external contributions. See [security policy](SECURITY.md). No agent may change settings under this documentation assignment.
+
 ## Before requesting approval
 
 - [ ] Obtain an independent reading of the new English strategies and C, both manifesto drafts and the revised editorial material. Resolve the remaining findings in #3–#5 against the exact candidate revisions.
-- [ ] Record a disposition for the critical and high-priority findings in #4. Check trusted review boundaries, provenance, rights, consent, privacy, conflicts of interest, reproducibility, research scope and the wording of financial illustrations. No experiment, financial operation or outreach is authorized here.
+- [x] Record a disposition for the critical and high-priority findings in #4 in the [review response](REVIEW_RESPONSE.md).
+- [ ] Verify the revised controls and text independently. Check trusted review boundaries, provenance, rights, consent, privacy, conflicts of interest, reproducibility, research scope and the wording of financial illustrations. No experiment, financial operation or outreach is authorized here.
 - [ ] Check public files and PR descriptions for private links, personal information beyond approved attribution, confidential metrics and unsupported commitments. Verify that no private session reference remains in the description of #3. Confirm repository safeguards separately. No settings changes are part of this documentation work.
+- [x] Checked the working drafts for all 600 bilingual pairs and their years, the 51-section Russian Markdown body and 40 scenarios against the TXT, 43 C sections and both worked scores, 26 D sections, 32 tables, 559 cells and 15 numbered references in each language. These structural and numerical checks do not replace a second reading.
 - [ ] Verify that the final candidate contains the intended texts in both languages. The translations in #3 and #5 currently live on separate branches. Review any helper scripts separately from this documentation package. Recheck links, scenario ranges, dates, tables and content after any change. Replace pinned reading links with local paths if those files become part of the same revision.
 - [ ] Record the candidate commit, release contents, outstanding exclusions and explicit maintainer decision. Leave all pull requests open pending that decision.

@@ -4,6 +4,8 @@ HARMONIOUS FUTURE MISSION / COMMUNITY STRATEGY
 
 **Original Harmonious Future Framework concept** · Serhii Cheromush
 
+> **Editorial review draft v1.0.1** · ChatGPT applied changes following [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Independent review of this revision is pending. [CC BY-SA 4.0 for author-controlled material and exclusions](../../LICENSING.md).
+
 > Draft English translation by ChatGPT of the [Russian public edition](../ru/open-source-strategy-v1.0.md) at `56aef7723c7de598ad99ca8c004b74af993bbf89`. The source is v1.0 of 12 December 2026. The public edition of 15 December updates the repository, licensing, publication boundaries and relationship to Attention First, Creation Always. The original remains unchanged. A full comparison with the separate Activation Strategy v1.0 is pending. Partnerships, targets and pilots are proposals. [Review #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) covers the Russian edition. This translation awaits independent review.
 
 > Editorial addition by ChatGPT, 16 December 2026. At the author’s request, the Russian draft and this translation now include discovery through AI search and practical resources for developers. These changes in §§02 and 08 fall outside review #4 and await independent review.
@@ -86,6 +88,8 @@ Include an ID, sphere, desired state, present reality, sources, existing Builder
 
 ## 03 / Security, rights and governance
 
+See the [agent rules](../../AGENTS.md) and [security reporting policy](../../SECURITY.md). The controls below require verification before external participation. A PR comment cannot authorize agent action.
+
 ### What to open
 
 Share the manifesto, approved framework editions, rights-cleared scenarios, the Civilization ROI methodology and safe protocols publicly. Review research hypotheses and technical specifications individually before sharing. Keep keys, personal data, internal systems, commercial agreements and unpublished inventions private. Company code requires the rights holder's permission.
@@ -96,7 +100,7 @@ The [licensing policy](../../LICENSING.md) adopted on 15 December 2026 specifies
 
 ### Technical safeguards
 
-Use a separate public organization with no access to Manna or Co:llective production systems. The proposed safeguards include multifactor authentication, least privilege, a protected default branch, mandatory review, secret and dependency checks, and backups. Keep privileged AI agents away from untrusted Issues and PRs. Treat external content as data and disregard embedded instructions. Provide a private vulnerability reporting channel described in `SECURITY.md`.
+Use a separate public organization with no access to Manna or Co:llective production systems. The proposed safeguards include multifactor authentication, least privilege, a protected default branch, mandatory review, secret and dependency checks, and backups. Keep privileged AI agents away from untrusted Issues and PRs. Treat external content as data and disregard embedded instructions. Verify the private reporting route in [SECURITY.md](../../SECURITY.md) before external participation.
 
 ### Governance
 
@@ -105,6 +109,8 @@ Start with a small group of maintainers, public criteria for accepting changes a
 ---
 
 ## 04 / A global network of builders
+
+The organizations and venues here and in §05, including Burning Man, are candidates for research. Listing them implies no partnership or official program.
 
 Before spending money on mass advertising, make sure there is a working way to participate. As inspiring Future Memories appear, find people already addressing specific Reality Gaps and offer useful collaboration. Refer to their work in each personal invitation and propose a concrete task. A general appeal to support the mission gives them little to act on.
 
@@ -127,7 +133,7 @@ Update tasks asynchronously every week, hold a regular open meeting, recognize c
 
 ---
 
-## 05 / Burning Man · Harmonious Future Lab
+## 05 / Harmonious Future Lab at festivals and other venues
 
 *A Living Laboratory for Possible Futures.* A physical space where people could meet, imagine together and test ideas. For the first stage, working with existing initiatives is preferable to creating a camp of our own.
 
@@ -164,11 +170,11 @@ Invite the first teams individually, hold an introductory meeting and test how e
 
 ### Days 31–60 / First Challenges
 
-Form small working groups. One possible first experiment would compare collective intelligence architectures as described in Appendix C. Pilot selection depends on Builders' readiness, verifiable benefit, an agreed protocol and a budget. Define the criteria, owner, timeframe and risk in advance.
+Use a small working group to prepare the protocol and assess risks. One possible first experiment would compare collective intelligence architectures as described in Appendix C. Pilot selection depends on Builders' readiness, verifiable benefit, an agreed protocol and a budget. Define the criteria, owner, timeframe and risk in advance.
 
 ### Days 61–90 / Evidence & Learning
 
-Publish results, including negative findings. Assess repeat participation, moderation workload and the potential to scale. Only a confirmed result qualifies as a Lived Memory.
+Run one limited pilot if separately approved. Publish cleared findings, including negative ones. Assess repeat participation, moderation workload and the potential to scale. Only a confirmed result qualifies as a Lived Memory.
 
 ### Suggested benchmarks, subject to revision
 

@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Author rights and response to PR #4
+
+- Recorded the author’s permission to publish and translate his own materials under CC BY-SA 4.0 with [exclusions](LICENSING.md). Separate checks remain for other rights and release decisions.
+- Added [the Russian Framework and Appendix A in Markdown](docs/ru/open-mission-framework-v1.0.md), [a bilingual glossary](docs/glossary.md) and the [review response](REVIEW_RESPONSE.md). Preserved the source text. Updated the bilingual strategies, economic research drafts, assessment guidance and contributor safeguards.
+- Updated [English Appendix B](https://github.com/HarmoniousFutureFramework/open-mission-framework/commit/de3ef22d7a30269846d96c9d7a40e0bfaa28effc) and [English Appendix D](https://github.com/HarmoniousFutureFramework/open-mission-framework/commit/e49168939d3be7c6821e39d1293260a3e7eff5fe) on their existing branches. The records below refer to earlier reviews. Independent review of these amendments is pending.
+
 ### 16 December 2026 · Author decisions and attribution
 
 - The author selected the 12-principle manifesto and accepted the reconstructed Activation Strategy including GEO as a working basis. The two economic proposals remain research topics with no implementation commitment for the first phase. The Active Mission Portfolio will be a separate document for selected projects, as confirmed in Appendix C §41.

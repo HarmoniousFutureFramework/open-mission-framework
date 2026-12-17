@@ -4,7 +4,7 @@
 
 **MANIFESTO OF A CIVILIZATION OF CREATORS**
 
-> Draft English translation by ChatGPT of the [Russian text of the 12-principle poster](../ru/manifesto.md), dated 12 November 2026. The earlier poster with 11 principles is a separate version. On 16 December 2026 the author selected the 12-principle edition. Translation review and rights clearance remain open. The artwork and symbols are excluded.
+> Draft English translation by ChatGPT of the [Russian text of the 12-principle poster](../ru/manifesto.md), dated 12 November 2026. The earlier poster with 11 principles is a separate version. On 16 December 2026 the author selected the 12-principle edition. The author authorized publication and translation of his own text under CC BY-SA 4.0. [Exclusions](../../LICENSING.md) and independent translation review still apply. The artwork and symbols are excluded.
 
 We believe the future is not predetermined.  
 Many beautiful futures are possible.  

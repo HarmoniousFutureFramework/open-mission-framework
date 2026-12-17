@@ -19,9 +19,11 @@ No one owns the future. Participation is voluntary, and proposals should be open
 
 [English index](docs/en/README.md) · [Русский указатель](docs/ru/README.md) · [Release checklist / Готовность к выпуску](RELEASE_READINESS.md)
 
-Start with the manifesto in [English](docs/en/manifesto.md) or [Russian](docs/ru/manifesto.md). For a concrete example, choose a sphere of life in [Appendix A](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/85e8fd033a1717782a4833f0e8aafcf8bd562c0e/docs/en/appendix-a-future-memory-seed-atlas.md), then compare the near and distant futures in [Appendix B](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/85e8fd033a1717782a4833f0e8aafcf8bd562c0e/docs/en/appendix-b/README.md). What part of that future already exists? Who is working on it, and what evidence would change your mind?
+Start with the manifesto in [English](docs/en/manifesto.md) or [Russian](docs/ru/manifesto.md). For a concrete example, choose a sphere of life in [Appendix A](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/de3ef22d7a30269846d96c9d7a40e0bfaa28effc/docs/en/appendix-a-future-memory-seed-atlas.md), then compare the near and distant futures in [Appendix B](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/de3ef22d7a30269846d96c9d7a40e0bfaa28effc/docs/en/appendix-b/README.md). What part of that future already exists? Who is working on it, and what evidence would change your mind?
 
-В [русском тексте Framework](docs/ru/open-mission-framework-v1.0.txt) после 51 раздела идёт приложение A с 40 сценариями. В [приложении B](docs/ru/appendix-b-scenario-library.md) собраны 600 пар возможных событий. [Приложение C](docs/ru/appendix-c-civilization-roi-v0.1.md) предлагает способ сравнивать проекты. [Приложение D](docs/ru/appendix-d-harmonious-economy-v0.3.md) описывает исследовательскую модель экономики.
+В [русском тексте Framework](docs/ru/open-mission-framework-v1.0.md) после 51 раздела идёт приложение A с 40 сценариями. В [приложении B](docs/ru/appendix-b-scenario-library.md) собраны 600 пар возможных событий. [Приложение C](docs/ru/appendix-c-civilization-roi-v0.1.md) предлагает способ сравнивать проекты. [Приложение D](docs/ru/appendix-d-harmonious-economy-v0.3.md) описывает исследовательскую модель экономики.
+
+[Глоссарий · Glossary](docs/glossary.md) · [Ответ на ревью · Review response](REVIEW_RESPONSE.md) · [Security](SECURITY.md) · [Conduct](CODE_OF_CONDUCT.md)
 
 ## Review status
 
@@ -33,6 +35,6 @@ The first bilingual documentation package is **under review**. Both indexes dist
 
 For a correction, cite the section or scenario ID and explain how the wording affects the meaning. See [Contributing](CONTRIBUTING.md), [Agent collaboration](AGENTS.md), the [Claude review guide](CLAUDE.md) and the [Changelog](CHANGELOG.md).
 
-The [licensing policy](LICENSING.md) specifies CC BY-SA 4.0 for rights-cleared texts and Apache 2.0 for future rights-cleared original code. Individual works still need clearance. Trademarks, logos, Celestia brand assets and the Man Who character are outside any automatic grant. Dreamoir is an open book concept. Individual entries remain protected.
+The [licensing policy](LICENSING.md) specifies CC BY-SA 4.0 for rights-cleared texts and Apache 2.0 for future rights-cleared original code. Serhii Cheromush has confirmed his rights in his own materials and authorized their publication and translation on these terms. Check all other rights and exclusions in the [register](RELEASE_READINESS.md). Trademarks, logos, Celestia brand assets and the Man Who character are outside any automatic grant. Dreamoir is an open book concept. Individual entries remain protected.
 
 **Build the Future Worth Remembering.**

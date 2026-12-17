@@ -2,6 +2,8 @@
 
 **Original Harmonious Future Framework concept** · Serhii Cheromush
 
+> **Editorial review draft** · ChatGPT applied changes following [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Independent review of this revision is pending. [CC BY-SA 4.0 for author-controlled material and exclusions](../../LICENSING.md).
+
 > ChatGPT translated the [Russian public edition of v0.1](../ru/appendix-c-civilization-roi-v0.1.md) at `56aef7723c7de598ad99ca8c004b74af993bbf89`. That edition preserves the content, updates an outdated reference in §41 and reconstructs the CROI table from a text export. Rankings and project recommendations are working hypotheses and carry no commitment. [Review #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) raised questions about reproducibility and the reference in §41. The author confirmed the separate portfolio in §41 on 16 December 2026. This English draft awaits independent review.
 
 From Future Memory to High-Leverage Projects
@@ -254,6 +256,21 @@ What resources does it take to obtain the first meaningful result?
 
 Can we limit negative consequences and change course if we make a mistake?
 
+### How to check a new assessment
+
+> Editorial proposal for future comparisons. The source does not publish the component scores behind §13. The calculation below was not used to produce those figures.
+
+Check rights, consent and freedom to withdraw without penalty first. Stop if any of these fail or remain in doubt. Two independent reviewers each assess safety and reversibility (G) and protection of autonomy on a 1–5 scale. A 1 means safeguards are absent. A 3 requires a tested way to stop and return control to participants. A 5 requires independent evidence in comparable conditions. If either reviewer scores either dimension below 3, or evidence is missing, leave the project unranked. Reach cannot override that decision.
+
+For each horizon each reviewer records seven scores A–G, evidence, reasons and confidence (low, medium or high). Autonomy is an eligibility condition only. G retains its original weight after admission. The formula `25 × (Σ weight × score − 1)` maps 1–5 to 0–100 using the §7 weights as fractions of one.
+
+| Worked example | A | B | C | D | E | F | G | Autonomy | Result |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Assessment 1 | 4 | 3 | 5 | 3 | 4 | 2 | 4 | 4 | 66.25 |
+| Assessment 2 | 4 | 3 | 4 | 3 | 4 | 2 | 4 | 4 | 62.50 |
+
+The first weighted mean is 3.65. Disagreement on reach yields a range of 62.50–66.25. Show both assessments and the reason for the difference. These are synthetic inputs. Never use them to fill gaps in observed data.
+
 ## 8. An important rule for CROI
 
 The highest potential CROI and the highest CROI today can differ.
@@ -432,11 +449,16 @@ Measure the following.
 - Ability to execute
 - Result after execution
 
-## 13. Initial Civilization ROI Portfolio
+## 13. Initial internal candidates for Civilization ROI
 
 The table presents a working strategic hypothesis. These rankings have no scientific validation.
 
 > Editorial note. The source gives no per-candidate breakdown or conversion from the seven 1–5 scores in §7. The figures below cannot be reproduced from the published inputs. They are illustrative and confer no authority to launch or fund any project.
+
+
+> **Interests and limits.** These candidates come from the Framework initiator’s project network. The author and contributors may have an interest in their development. The list establishes no advantage over external alternatives. Before selection, disclose ties, recuse interested reviewers and check whether supporting an existing team would suffice. Compare group deliberation with [Polis](https://compdemocracy.org/polis/) and local economies with [Grassroots Economics](https://grassrootseconomics.org/) on the same task, cost, risk and time to evidence. No partnership or independent assessment is implied.
+>
+> For all 15 rows the component scores, safety and autonomy checks and confidence at both horizons remain undocumented. Even 100* represents a hypothesis. These figures cannot guide selection or funding pending independent assessment.
 
 | Candidate | Current CROI | Long-Term CROI | Role |
 | --- | ---: | ---: | --- |
@@ -898,6 +920,8 @@ Four programs could replace a proliferation of parallel startups.
 
 ## 30. The most important first experiment
 
+> Before recruitment, register the protocol, hypothesis, outcomes and stopping rules. Document independent ethics review or explain why it does not apply. Explain all group conditions, risks, data use and withdrawal without penalty. Obtain informed consent. A small sample can only provide an exploratory signal.
+
 Suppose the fundamental hypothesis is that a severalfold increase in collective intelligence can accelerate the development of other solutions. We could test that idea long before BCI arrives.
 
 **Civilization Intelligence Challenge #001**
@@ -946,7 +970,7 @@ This could be one of the most important early experiments in the entire Harmonio
 
 ## 31. Why this experiment is especially valuable
 
-If the evidence does not support the hypothesis, we learn that at relatively little cost. If it does, we gain evidence relevant to the following.
+If the evidence does not support the hypothesis, we learn that at relatively little cost. A positive signal can justify considering a larger study in the following areas.
 
 - NeuroNet
 - Co:llective
@@ -960,6 +984,8 @@ One experiment tests several hypotheses about infrastructure at once.
 This is an example of a High Civilization ROI Experiment.
 
 ## 32. CROI Gate for any new project
+
+> Apply the safety, rights and autonomy checks in §7 first. Do not select a project with an undisclosed conflict or without evidence on external alternatives.
 
 Ask ten questions before starting a project.
 

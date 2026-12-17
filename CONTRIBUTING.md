@@ -21,6 +21,8 @@ A second reader compares the meaning with the cited source, records findings aga
 
 ## Rights and publication
 
+Use the [contribution declaration](.github/pull_request_template.md) for new text. Identify the exact contribution and any permitted public credit. Until authority and terms are checked, hold the contribution for review. No separate commercial license, assignment or exception to ShareAlike is requested. Follow the [conduct](CODE_OF_CONDUCT.md) and [security](SECURITY.md) guidance.
+
 Follow [LICENSING.md](LICENSING.md). Identify the work, version, rights holder, permitted attribution, source, changes, permission to translate and redistribute, third-party terms and exclusions. Confirm your authority to contribute under the applicable terms. Keep private proof of permission out of public threads. Refer to a public clearance record only if authorized. Mark uncertainty in the [release checklist](RELEASE_READINESS.md).
 
 - CC BY-SA 4.0 applies to texts cleared for release under that license. Preserve required credit, change notices and ShareAlike terms. Future original code has a separate Apache 2.0 policy.

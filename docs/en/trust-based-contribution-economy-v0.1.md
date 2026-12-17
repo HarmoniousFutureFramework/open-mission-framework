@@ -2,6 +2,8 @@
 
 **Original Harmonious Future Framework concept** · Serhii Cheromush
 
+> **Editorial review draft** · ChatGPT applied changes following [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Independent review of this revision is pending. [CC BY-SA 4.0 for author-controlled material and exclusions](../../LICENSING.md).
+
 > English translation of the [Russian public edition v0.1](../ru/trust-based-contribution-economy-v0.1.md). The original source document remains unchanged. The Russian edition replaces internal links with public references or notices where no public version is available. It generalizes internal instructions on development approvals. The proposed pilots carry no corporate commitments. Claude Code (AI) compared both editions at `19fc9b8` and reported its findings in [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4).
 
 > On 16 December 2026 the author confirmed that Harmonious Economy and Trust-Based Contribution Economy remain research topics. There is no commitment to implement either in the first phase.
@@ -17,6 +19,8 @@ We propose testing a model in which a person or organization gains access to an 
 The aim is to lower barriers to access, activate unused resources and reduce coordination costs while preserving participants' freedom, business sustainability and fair compensation for work. Trust by default does not mean an absence of controls: verification and safeguards are introduced in proportion to risk.
 
 ## 2. Rationale and limits of the hypothesis
+
+Personal constitutions stay with the individual by default. Apply the [data safeguards](activation-strategy-v1.0.md#6-hub-mvp) to any test.
 
 Haraj and OLX Pakistan use models involving a fee after a successful transaction, with sellers fulfilling their pledges themselves. This is not necessarily a donation: a previously agreed fee may be obligatory. Actual collection rates and profitability of these specific mechanisms have not been established. Pay What You Want is a different model in which participants choose the amount themselves; it may lower the entry barrier but create uncertainty and psychological discomfort. These examples justify an experiment, not a guarantee of success.
 
@@ -52,13 +56,15 @@ Level 1 — Natural Trust: a gift, assistance or a small interaction without man
 
 ## 6. Architecture and distribution of responsibilities
 
-HEF defines principles; OEP describes agreements, intentions and obligations; Co:llective could coordinate collaborative activity; UCN records authorized contributions, verifies and attributes results, and calculates and administers payments. An external payment provider carries out monetary settlement. All components are optional. Initially, a chat, a card and a manual ledger are sufficient.
+HEF defines principles; OEP describes agreements, intentions and obligations; Co:llective could coordinate collaborative activity; UCN records authorized contributions, verifies and attributes results, and calculates amounts and prepares instructions without taking custody of funds. An appropriately authorized external provider executes payments after human confirmation. All components are optional. Initially, a chat, a card and a manual ledger are sufficient.
 
 Pledge Engine: identifier, owner, type, goal, success condition, recipient, calculation base, amount or formula, cap, deadline, evidence, amendment conditions, consent and status. A voluntary intention is neither a monetary balance nor a contractual debt. The fact of contribution, entitlement, available funding and payment execution are accounted for separately.
 
 Trust-Based Settlement: self-declaration for low risk, confirmation by a counterparty or authorized system for medium risk, and independent verification and necessary safeguards for high risk. AI may remind participants of their intentions only with permission, propose a calculation and submit it for confirmation. No hidden debits.
 
 ## 7. Project recommendations
+
+> **Interests.** Examples include projects linked to the Framework initiator. Inclusion establishes no participation or advantage. Disclose ties before choosing a site, recuse interested reviewers and compare an independent alternative. No purchase from these companies is required to participate in the mission or access open texts.
 
 ### DreamMakers Universes — Pay It Forward
 
@@ -82,6 +88,8 @@ UCN tests minimal infrastructure for pledges, attribution and settlement. Other 
 
 ## 8. Economics and pricing options
 
+Pilot-scale illustration. For 30 participants with $500 of eligible benefit each, a 3% share and half actually collected give 30 × $500 × 0.03 × 0.5 = $225 before costs. This illustrates behavior under assumed conditions. It provides no basis for a revenue forecast.
+
 Free to Create. Share on Success is a positioning hypothesis, not a universal promise of free access. Gratitude: optional support. Honor Fee: a previously agreed fee with self-declaration and fulfillment; its legal status must be clear. Success Fee: a contractual fee for results. Enterprise: subscription, license or API payment. Paid services and guaranteed expenses may remain.
 
 For Honor Fee: revenue = eligible transaction volume × rate × proportion of the total fee amount actually collected. With a hypothetical $100 million and a 1% rate, receipts would be $250,000 at 25% collection, $500,000 at 50%, $700,000 at 70% and $1 million at 100%. With direct expenses of 30% of $700,000, the hypothetical remainder is $490,000 before other expenses and taxes. This is a scenario, not a forecast. Account for the costs of all free users, unsuccessful transactions, support, payments, losses and fixed costs.
@@ -89,6 +97,8 @@ For Honor Fee: revenue = eligible transaction volume × rate × proportion of th
 Economics of an individual pilot: actual receipts minus the cost of all products provided, labor, verification, payment fees, refunds and additional operating expenses. The loss cap and source of funds for mandatory expenses are approved before launch. Future pledges do not finance current obligations.
 
 ## 9. A common 90-day experiment
+
+> **Before recruitment.** Record the preregistered protocol link and stopping rules, the informed consent form and the independent ethics decision or reasons why review does not apply. Explain differences in payment conditions between groups and the allocation procedure in advance. Allow withdrawal without penalty or loss of earned compensation. Stop the trial if participants face pressure.
 
 Days 1–15: select one project, a pilot owner, a specific service and a baseline metric. Agree legal terms, budget, loss limit, benefit criterion and participant protections. Days 16–30: prepare three simple scenarios and invite 15–30 consenting adult participants. Days 31–60: conduct the experiment and record actual costs, outcomes and payments. Days 61–75: reconcile results, conduct interviews and check repeat participation. Days 76–90: decide Scale / Change / Stop, complete settlements and publish anonymized findings.
 
@@ -107,6 +117,8 @@ Main risks: low collection rates, concealment of results, shifting losses onto s
 Do not use promises of investment returns, mandatory contributions from new participants, multilevel payouts, coerced oaths, public shaming or hidden fees. Do not replace guaranteed compensation for work with conditional gratitude. Investments, intermediary commissions, charitable funds and rights to profits require separate legal assessment. Personal constitution data must not become a social rating.
 
 ## 12. Pilot launch card
+
+Required before launch are the consent form, ethics decision or rationale, preregistration link, data deletion date and person responsible for stopping the study.
 
 Project / owner: ___. Opportunity proposed: ___. Beneficiary: ___. Result condition: ___. Type of payment or pledge: ___. Calculation base, amount, cap and deadline: ___. Verification: ___. Source of funding for expenses: ___. Maximum permissible loss: ___. Ordinary alternative: ___. Metrics and thresholds: ___. Withdrawal, dispute and completion rules: ___. Person responsible for reconciliation: ___. Team decision: ___. The experiment does not launch until the card is approved.
 
