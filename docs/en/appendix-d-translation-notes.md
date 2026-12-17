@@ -96,7 +96,7 @@ All hedges, "not a promise", "hypothesis" and "not a commitment" wording was kep
 ## 7. Privacy, links and claims scan
 
 - **Links:** 9 external URL occurrences (8 unique: ECB, Circles, Grassroots Economics, two DOIs, Bristol Pound Legacy, Haraj, OLX Pakistan; Haraj and OLX appear twice), copied unchanged from the source; internal links point to files in this repository.
-- **Personal data:** none. Only authors of cited publications (Littera et al.; Stodder, J.) are named, as in the source.
+- **Public credit.** The original scan identified the authors of cited publications. On 16 December 2026 ChatGPT added the authorized concept credit for Serhii Cheromush and a research scope note above the translation. These additions postdate the review. The translated body remains unchanged.
 - **Organizations / possible marks:** MAN WHO / Future Memories, Manna Coffee, DreamMakers Universes, Co:llective, ECB, Circles, Grassroots Economics, Sardex, WIR, Bristol Pound / Bristol Pay, Haraj, OLX Pakistan. All present in the source; nothing added.
 - **Unapproved claims:** none added. No partnerships, endorsements, results, returns or dates beyond the source.
 - **Permissions and settings:** no repository settings, workflows, permissions, `main` or Google Drive originals were touched.
