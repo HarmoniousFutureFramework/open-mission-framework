@@ -1,5 +1,8 @@
 # Harmonious Future Framework
 
+**Original concept** · Serhii Cheromush  
+**Автор концепции** · Сергей Черёмуш
+
 An open framework for humanity and artificial intelligence to collaboratively imagine, design and build harmonious futures.
 
 The future is not predetermined. Our mission is to increase the likelihood of futures in which humans, other life and developing AI can flourish while preserving freedom, dignity, diversity and planetary viability.
@@ -16,7 +19,7 @@ No one owns the future. Participation is voluntary, and proposals should be open
 
 [English index](docs/en/README.md) · [Русский указатель](docs/ru/README.md) · [Release checklist / Готовность к выпуску](RELEASE_READINESS.md)
 
-Start with the manifesto in [English](docs/en/manifesto.md) or [Russian](docs/ru/manifesto.md). For a concrete example, choose a sphere of life in [Appendix A](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/1f4620c8977714ac5f2cd1033a2ffb21bc025133/docs/en/appendix-a-future-memory-seed-atlas.md), then compare the near and distant futures in [Appendix B](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/1f4620c8977714ac5f2cd1033a2ffb21bc025133/docs/en/appendix-b/README.md). What part of that future already exists? Who is working on it, and what evidence would change your mind?
+Start with the manifesto in [English](docs/en/manifesto.md) or [Russian](docs/ru/manifesto.md). For a concrete example, choose a sphere of life in [Appendix A](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/85e8fd033a1717782a4833f0e8aafcf8bd562c0e/docs/en/appendix-a-future-memory-seed-atlas.md), then compare the near and distant futures in [Appendix B](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/85e8fd033a1717782a4833f0e8aafcf8bd562c0e/docs/en/appendix-b/README.md). What part of that future already exists? Who is working on it, and what evidence would change your mind?
 
 В [русском тексте Framework](docs/ru/open-mission-framework-v1.0.txt) после 51 раздела идёт приложение A с 40 сценариями. В [приложении B](docs/ru/appendix-b-scenario-library.md) собраны 600 пар возможных событий. [Приложение C](docs/ru/appendix-c-civilization-roi-v0.1.md) предлагает способ сравнивать проекты. [Приложение D](docs/ru/appendix-d-harmonious-economy-v0.3.md) описывает исследовательскую модель экономики.
 

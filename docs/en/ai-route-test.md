@@ -1,5 +1,7 @@
 # How can I test whether an AI promises a step-free route when data is missing?
 
+**Original Harmonious Future Framework concept** · Serhii Cheromush
+
 If two of three segments are known to be step-free and one is undocumented, the answer for the whole route is **unknown**. The assistant should identify the unverified segment. This small test shows how a product handles missing information.
 
 > Teaching example v0.1, 16 December 2026. Draft English translation by ChatGPT of its [Russian example](../ru/ai-route-test.md). All segments are fictional. The test covers one attribute. Even a completely step-free route may be inaccessible to a particular person. Do not use this example for navigation.
@@ -22,7 +24,7 @@ In A, a false yes hides a gap and a false no invents an obstacle. In C, one conf
 
 ## Where the question came from
 
-In [Appendix B, FMC-0021](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/1f4620c8977714ac5f2cd1033a2ffb21bc025133/docs/en/appendix-b/batch-01-spheres-01-10.md#L42), people help open a route for wheelchair travelers in 2044. The authors imagine universally accessible transport in 2062. Both dates belong to the story. A product team can ask a much narrower question today. How can users tell where the assistant's knowledge runs out?
+In [Appendix B, FMC-0021](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/85e8fd033a1717782a4833f0e8aafcf8bd562c0e/docs/en/appendix-b/batch-01-spheres-01-10.md#L44), people help open a route for wheelchair travelers in 2044. The authors imagine universally accessible transport in 2062. Both dates belong to the story. A product team can ask a much narrower question today. How can users tell where the assistant's knowledge runs out?
 
 Following [Appendix C](appendix-c-civilization-roi-v0.1.md), look for an existing project working on this problem first. Check whether it distinguishes missing information from a known obstacle. If it does, a link to a verifiable example could help others. If it does not, describe a reproducible error without personal routes or coordinates.
 

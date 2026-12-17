@@ -1,6 +1,8 @@
 # Appendix C — Civilization ROI & Project Opportunity Pipeline
 
-> ChatGPT translated the [Russian public edition of v0.1](../ru/appendix-c-civilization-roi-v0.1.md) at `56aef7723c7de598ad99ca8c004b74af993bbf89`. That edition preserves the content, updates an outdated reference in §41 and reconstructs the CROI table from a text export. Rankings and project recommendations are working hypotheses and carry no commitment. [Review #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) raised questions about reproducibility and the reference in §41. This English draft awaits independent review.
+**Original Harmonious Future Framework concept** · Serhii Cheromush
+
+> ChatGPT translated the [Russian public edition of v0.1](../ru/appendix-c-civilization-roi-v0.1.md) at `56aef7723c7de598ad99ca8c004b74af993bbf89`. That edition preserves the content, updates an outdated reference in §41 and reconstructs the CROI table from a text export. Rankings and project recommendations are working hypotheses and carry no commitment. [Review #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) raised questions about reproducibility and the reference in §41. The author confirmed the separate portfolio in §41 on 16 December 2026. This English draft awaits independent review.
 
 From Future Memory to High-Leverage Projects
 
@@ -1210,7 +1212,7 @@ Appendix B preserves 600 scenarios of possible futures.
 
 Appendix C asks which opportunities offer the highest Civilization ROI.
 
-The next layer is the **Active Mission Portfolio**, a separate document. Appendix D covers the Harmonious Economy Framework.
+The next layer is the **Active Mission Portfolio**, planned as a separate document. Appendix D covers the Harmonious Economy Framework.
 
 The portfolio should include only projects actually selected, with the following fields.
 

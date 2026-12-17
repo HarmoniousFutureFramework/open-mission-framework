@@ -1,8 +1,10 @@
 # Harmonious Future Activation Strategy v1.0
 
+**Original Harmonious Future Framework concept** · Serhii Cheromush
+
 **Attention First, Creation Always**
 
-> Working draft. ChatGPT translated the [Russian public draft](../ru/activation-strategy-v1.0.md) at `56aef7723c7de598ad99ca8c004b74af993bbf89`. ChatGPT reconstructed that text on 15 December 2026 from the direction agreed in discussions. It has no verified standalone source and awaits the author's confirmation. The proposed flagship stories, roles, timelines and experiments need testing. This text approves no budget, partnership or participant commitment. The [independent review of the Russian draft](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) does not cover this translation.
+> Working draft. ChatGPT translated the [Russian public draft](../ru/activation-strategy-v1.0.md) at `56aef7723c7de598ad99ca8c004b74af993bbf89`. ChatGPT reconstructed that text on 15 December 2026 from the direction agreed in discussions. No standalone source has been verified. On 16 December 2026 the author accepted the reconstruction with the [GEO strategy](geo-strategy-v0.1.md) as the working basis. The proposed flagship stories, roles, timelines and experiments need testing. This text approves no budget, partnership or participant commitment. The [independent review of the Russian draft](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) does not cover this translation.
 
 > Editorial addition by ChatGPT, 16 December 2026. At the author’s request, the Russian draft and this translation now include discovery through AI search and practical resources for developers. These changes in §§2, 4 and 9–11 fall outside review #4 and await independent review.
 
@@ -64,6 +66,8 @@ A Creative Bible would provide guidance on visual consistency, factual accuracy,
 ## 8. Builder of Builders and the first pilot
 
 First find the people already working to close the Reality Gap and offer specific help. Start a new organization only if existing solutions leave a significant gap. A first practical pilot needs participants who have agreed to take part, a criterion for success, sources of evidence, an owner, a resource limit, safety rules and clear conditions for stopping. Announce a partnership only after all parties agree. Negative results also teach us something valuable.
+
+On 16 December 2026 the author confirmed that Harmonious Economy and Trust-Based Contribution Economy remain research topics. There is no commitment to implement either in the first phase.
 
 ## 9. Measurement
 

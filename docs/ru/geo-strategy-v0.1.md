@@ -1,5 +1,7 @@
 # Как создатели продуктов могут найти Harmonious Future Framework через ИИ
 
+**Автор концепции Harmonious Future Framework** · Сергей Черёмуш
+
 **Стратегия GEO v0.1 · 16 декабря 2026 года · [English](../en/geo-strategy-v0.1.md)**
 
 > Редакционное предложение ChatGPT по запросу автора к [Activation Strategy](activation-strategy-v1.0.md) и [Open Source Strategy](open-source-strategy-v1.0.md). Независимая проверка и решение о выпуске впереди. Площадки, сроки и тесты предложены для обсуждения. Данных об эффективности пока нет.

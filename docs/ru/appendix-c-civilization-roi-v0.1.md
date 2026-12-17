@@ -1,6 +1,8 @@
 # Appendix C — Civilization ROI & Project Opportunity Pipeline
 
-> Публичная редакция исходника v0.1. Таблица CROI восстановлена из текстового экспорта. В §41 портфель проектов выделен в отдельный документ, поскольку Appendix D посвящён экономике. Эта правка требует подтверждения автора. Оценки иллюстративны. Для их воспроизведения не хватает исходных баллов по каждому критерию. Проекты не утверждены. Claude Code (ИИ) проверил текст в версии `19fc9b8`. Замечания приведены в [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4).
+**Автор концепции Harmonious Future Framework** · Сергей Черёмуш
+
+> Публичная редакция исходника v0.1. Таблица CROI восстановлена из текстового экспорта. 16 декабря 2026 года автор подтвердил правку §41. Для отобранных проектов предусмотрен отдельный документ Active Mission Portfolio. Приложение D посвящено экономике. Оценки иллюстративны. Для их воспроизведения не хватает исходных баллов по каждому критерию. Проекты не утверждены. Claude Code (ИИ) проверил текст в версии `19fc9b8`. Замечания приведены в [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4).
 
 From Future Memory to High-Leverage Projects  
 Приложение к Harmonious Future Mission — Open Mission Framework  
@@ -1006,8 +1008,7 @@ Appendix C
 решает:  
 какие opportunities имеют наиболее высокий Civilization ROI?  
 Следующий слой:  
-Active Mission Portfolio (отдельный документ; Appendix D — Harmonious Economy Framework)  
-должен содержать уже только реально выбранные проекты:  
+Active Mission Portfolio. Этот документ предстоит подготовить отдельно от приложения D (Harmonious Economy Framework). В портфель войдут только отобранные проекты со следующими сведениями:  
 Project;  
 Owner;  
 Team;  

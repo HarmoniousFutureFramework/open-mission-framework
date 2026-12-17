@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+### 16 December 2026 · Author decisions and attribution
+
+- The author selected the 12-principle manifesto and accepted the reconstructed Activation Strategy including GEO as a working basis. The two economic proposals remain research topics with no implementation commitment for the first phase. The Active Mission Portfolio will be a separate document for selected projects, as confirmed in Appendix C §41.
+- ChatGPT applied the same three clarifications to the Russian public edition and [English draft](https://github.com/HarmoniousFutureFramework/open-mission-framework/commit/85e8fd033a1717782a4833f0e8aafcf8bd562c0e). FMC-0020 now describes personal AI companions for navigation. FMC-0499 and FMC-0539 specify 18 years. All 600 IDs, their order and 1,200 years match across languages.
+- The authorized credit for the original Framework concept is **Сергей Черёмуш** in Russian and **Serhii Cheromush** in English. The indexes cover the unmodified Russian plain-text source and its embedded Appendix A. Translation and editorial credits remain separate. [Appendix D in English](https://github.com/HarmoniousFutureFramework/open-mission-framework/commit/73afbeef4a40b73f7f9b6f9614e620c90d166641) has a new credit and scope note above the translation.
+- The changes await independent review. These decisions do not clear individual rights or authorize a release.
+
 ### 16 December 2026 · Discovery through AI
 
 - At the author’s request, ChatGPT added a second path for product builders to Activation §§2, 4, 9–11 and Open Source §§02 and 08, in both languages. The editorial changes follow the [previous drafts](https://github.com/HarmoniousFutureFramework/open-mission-framework/tree/304d51af1144ba40608b70711d01799949d57643). The source documents and the scenario library are unchanged.
@@ -18,11 +25,11 @@
 
 - Translated the complete Russian public drafts at `56aef7723c7de598ad99ca8c004b74af993bbf89` into English. [Activation Strategy](https://github.com/HarmoniousFutureFramework/open-mission-framework/commit/47831d4207cfde5e2aa3b602fdd421a51cca3cf8) covers §§1–12, [Open Source Strategy](https://github.com/HarmoniousFutureFramework/open-mission-framework/commit/0623815d1663bcd8688a3cb291568b3fb3774201) covers §§01–08 and [Appendix C](https://github.com/HarmoniousFutureFramework/open-mission-framework/commit/d4363fa3af777969ea491090aa28b0dd2e136fd1) covers §§0–42. These translations still need independent review.
 - Retained the existing English Trust-Based Contribution Economy and updated the review notices in both languages.
-- Added the [Russian transcription](https://github.com/HarmoniousFutureFramework/open-mission-framework/commit/28e80ff8879e706fc18cab2591a10383b2b44b30) of the later 12-principle poster and its [English translation](https://github.com/HarmoniousFutureFramework/open-mission-framework/commit/a87dc130e038567e8c6626f389710b1f1376398f). Kept the earlier 11-principle text separate. The author has yet to select the edition.
+- Added the [Russian transcription](https://github.com/HarmoniousFutureFramework/open-mission-framework/commit/28e80ff8879e706fc18cab2591a10383b2b44b30) of the later 12-principle poster and its [English translation](https://github.com/HarmoniousFutureFramework/open-mission-framework/commit/a87dc130e038567e8c6626f389710b1f1376398f). Kept the earlier 11-principle text separate. The subsequent author decision is recorded above.
 
 ### Reviews on separate branches
 
-- [PR #3](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/3) · ChatGPT compared Claude Code's English Framework, A and B against the Russian texts. The [review record](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/3#pullrequestreview-6382267152) at `1f4620c8977714ac5f2cd1033a2ffb21bc025133` covers 51 sections, 40 scenarios and 600 pairs, including the follow-up on corrected passages. FMC-0020, FMC-0499 and FMC-0539 remain open for the author.
+- [PR #3](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/3) · ChatGPT compared Claude Code's English Framework, A and B against the Russian texts. The [review record](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/3#pullrequestreview-6382267152) at `1f4620c8977714ac5f2cd1033a2ffb21bc025133` covers 51 sections, 40 scenarios and 600 pairs, including the follow-up on corrected passages. The author subsequently settled the three wording choices above.
 - [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) · Claude Code reviewed Russian C, D, both strategies, both editions of the contribution playbook and licensing at `19fc9b8`. The report predates the new English drafts and manifesto.
 - [PR #5](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/5) · ChatGPT compared Claude Code's Appendix D v0.3 with the Russian edition and [rechecked the revisions](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/5#pullrequestreview-6382384598). The subsequent status update at `018bc33187375329a12a38f74e0e6ce0eba7b7ee` leaves the translated body unchanged.
 

@@ -2,6 +2,8 @@ HARMONIOUS FUTURE MISSION / COMMUNITY STRATEGY
 
 # Open Source & Global Community Activation Strategy
 
+**Original Harmonious Future Framework concept** · Serhii Cheromush
+
 > Draft English translation by ChatGPT of the [Russian public edition](../ru/open-source-strategy-v1.0.md) at `56aef7723c7de598ad99ca8c004b74af993bbf89`. The source is v1.0 of 12 December 2026. The public edition of 15 December updates the repository, licensing, publication boundaries and relationship to Attention First, Creation Always. The original remains unchanged. A full comparison with the separate Activation Strategy v1.0 is pending. Partnerships, targets and pilots are proposals. [Review #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) covers the Russian edition. This translation awaits independent review.
 
 > Editorial addition by ChatGPT, 16 December 2026. At the author’s request, the Russian draft and this translation now include discovery through AI search and practical resources for developers. These changes in §§02 and 08 fall outside review #4 and await independent review.
@@ -35,7 +37,7 @@ The Open Mission Framework sets common ground. Spheres of life are permanent. Mi
 - The Manifesto sets out the values and invites people to participate.
 - Appendix A presents 40 initial Future Memories. Appendix B holds a library of 600 scenarios.
 - Appendix C covers Civilization ROI, finding existing Builders and selecting and testing projects.
-- Appendix D sets out the Harmonious Economy Framework v0.3. The Trust-Based Contribution Economy is a separate hypothesis for pilots.
+- Appendix D sets out the Harmonious Economy Framework v0.3. On 16 December 2026 the author confirmed that Harmonious Economy and Trust-Based Contribution Economy remain research topics. There is no commitment to implement either in the first phase.
 - The Civilization Stack includes potential tools such as Co:llective, NeuroNet and Planetary Commons. All are optional.
 
 ### Participation cycle
@@ -213,4 +215,4 @@ HARMONIOUS FUTURE / v1.0
 
 **Attention First, Creation Always.** Prepare the first stories alongside resources for people seeking solutions through AI. The first story should lead to a voluntary action. Explore an existing solution, suggest an idea, join a specific task or help Builders. Through GitHub, builders can discover a method by asking a specific question, test it and suggest improvements. Viewers should be able to participate without using GitHub. The proposed separate public entry point (Hub) should appear alongside the first content. Practical work with existing Builders would begin in parallel. Count accepted contributions and verifiable results. Views, subscriptions and promises alone cannot establish a contribution. Opening the methodology does not transfer rights to the character, visual assets or commercial projects. The separate Activation Strategy covers the detailed 90-day program, flagship selection and first pilot. At the time of this addendum its text still needed to be reconstructed and checked.
 
-> Editorial update. A [reconstructed draft](activation-strategy-v1.0.md) is now available for comparison. Its status as an author-approved text remains unresolved.
+> Editorial update. A [reconstructed draft](activation-strategy-v1.0.md) is now available for comparison. On 16 December 2026 the author accepted this draft with the [GEO strategy](geo-strategy-v0.1.md) as the working basis.
