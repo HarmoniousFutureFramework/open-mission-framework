@@ -6,6 +6,12 @@ The future is not predetermined. Our mission is to increase the likelihood of fu
 
 No one owns the future. Participation is voluntary, and proposals should be open to scrutiny, evidence and revision. We aim to support existing builders and create new initiatives where meaningful gaps remain.
 
+## Building with AI? · Создаёте продукт с ИИ?
+
+[How do I test a route assistant when some data is missing?](docs/en/ai-route-test.md) Try three fictional cases, check the expected answers and suggest a case we missed. The [discovery proposal](docs/en/geo-strategy-v0.1.md) explains how a product question can lead to a contribution.
+
+[Как проверить навигатор, если об участке пути ничего не известно?](docs/ru/ai-route-test.md) Сверьте ответы с [тремя примерами в JSON](docs/examples/FMC-0021.json) и предложите свой случай. [Стратегия GEO](docs/ru/geo-strategy-v0.1.md) описывает, как создатели продуктов могут найти проект через ИИ.
+
 ## Read the drafts · Тексты для обсуждения
 
 [English index](docs/en/README.md) · [Русский указатель](docs/ru/README.md) · [Release checklist / Готовность к выпуску](RELEASE_READINESS.md)

@@ -4,6 +4,8 @@ HARMONIOUS FUTURE MISSION / COMMUNITY STRATEGY
 
 > Draft English translation by ChatGPT of the [Russian public edition](../ru/open-source-strategy-v1.0.md) at `56aef7723c7de598ad99ca8c004b74af993bbf89`. The source is v1.0 of 12 December 2026. The public edition of 15 December updates the repository, licensing, publication boundaries and relationship to Attention First, Creation Always. The original remains unchanged. A full comparison with the separate Activation Strategy v1.0 is pending. Partnerships, targets and pilots are proposals. [Review #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) covers the Russian edition. This translation awaits independent review.
 
+> Editorial addition by ChatGPT, 16 December 2026. At the author’s request, the Russian draft and this translation now include discovery through AI search and practical resources for developers. These changes in §§02 and 08 fall outside review #4 and await independent review.
+
 Version 1.0 | 12 December 2026 | EN
 
 Making the futures worth living more probable.
@@ -53,6 +55,10 @@ No compulsory ideology or currency, no personal rankings and no delegation of au
 ## 02 / GitHub and the participant's path
 
 The working repository is [HarmoniousFutureFramework/open-mission-framework](https://github.com/HarmoniousFutureFramework/open-mission-framework). Google Drive remains the working source for documents. Public editions require approval, a version number and a record of changes.
+
+### How a developer could find the project without knowing its name
+
+GitHub is also a discovery channel. A developer should recognize their problem in the README and go straight to the [AI test](ai-route-test.md). It provides inputs, an expected answer and a way to propose another case. The same material could support a Hub page and, if there is demand, a reviewed sample for Hugging Face. The [GEO strategy](geo-strategy-v0.1.md) covers platform choices, workflow and measurement.
 
 ### Proposed repository structure
 
@@ -205,6 +211,6 @@ HARMONIOUS FUTURE / v1.0
 
 ## 08 / Relationship to the Activation Strategy (added 15 December 2026)
 
-**Attention First, Creation Always.** Begin with inspiring stories and a clear way to enter the mission. The first story should lead to a voluntary action. Explore an existing solution, suggest an idea, join a specific task or help Builders. GitHub supports documentation and technical participation. Viewers should be able to participate without using GitHub. The proposed separate public entry point (Hub) should appear alongside the first content. Practical work with existing Builders would begin in parallel. Count accepted contributions and verifiable results. Views, subscriptions and promises alone cannot establish a contribution. Opening the methodology does not transfer rights to the character, visual assets or commercial projects. The separate Activation Strategy covers the detailed 90-day program, flagship selection and first pilot. At the time of this addendum its text still needed to be reconstructed and checked.
+**Attention First, Creation Always.** Prepare the first stories alongside resources for people seeking solutions through AI. The first story should lead to a voluntary action. Explore an existing solution, suggest an idea, join a specific task or help Builders. Through GitHub, builders can discover a method by asking a specific question, test it and suggest improvements. Viewers should be able to participate without using GitHub. The proposed separate public entry point (Hub) should appear alongside the first content. Practical work with existing Builders would begin in parallel. Count accepted contributions and verifiable results. Views, subscriptions and promises alone cannot establish a contribution. Opening the methodology does not transfer rights to the character, visual assets or commercial projects. The separate Activation Strategy covers the detailed 90-day program, flagship selection and first pilot. At the time of this addendum its text still needed to be reconstructed and checked.
 
 > Editorial update. A [reconstructed draft](activation-strategy-v1.0.md) is now available for comparison. Its status as an author-approved text remains unresolved.

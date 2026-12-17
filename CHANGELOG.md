@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### 16 December 2026 · Discovery through AI
+
+- At the author’s request, ChatGPT added a second path for product builders to Activation §§2, 4, 9–11 and Open Source §§02 and 08, in both languages. The editorial changes follow the [previous drafts](https://github.com/HarmoniousFutureFramework/open-mission-framework/tree/304d51af1144ba40608b70711d01799949d57643). The source documents and the scenario library are unchanged.
+- Added the proposed GEO strategy in [Russian](docs/ru/geo-strategy-v0.1.md) and [English](docs/en/geo-strategy-v0.1.md), a worked example in [Russian](docs/ru/ai-route-test.md) and [English](docs/en/ai-route-test.md) inspired by FMC-0021, and [three synthetic cases](docs/examples/FMC-0021.json). Linked the drafts from the overview and indexes.
+- These additions await independent review and rights clearance. No discovery experiment, platform release or outreach is recorded by this change.
+
 ### Russian public editions
 
 - Established the proposed repository governance, mission introduction and bilingual documentation structure. Added Open Mission Framework v1.0 including Appendix A, Appendix B, Appendices C v0.1 and D v0.3, the contribution playbook v0.1 and both strategy drafts.

@@ -18,7 +18,9 @@ The English links marked **#3** and **#5** open the exact copies reviewed in sep
 | Appendix D · Harmonious Economy v0.3 | [Economy · #5](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/018bc33187375329a12a38f74e0e6ce0eba7b7ee/docs/en/appendix-d-harmonious-economy-v0.3.md) | [Экономика](../ru/appendix-d-harmonious-economy-v0.3.md) | §§0–25, including the worked examples. Research proposal. |
 | Trust-Based Contribution Economy v0.1 | [Concept and playbook](trust-based-contribution-economy-v0.1.md) | [Концепция](../ru/trust-based-contribution-economy-v0.1.md) | Separate research proposal. Both editions were compared in [#4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). |
 | Activation Strategy v1.0 | [Attention First, Creation Always](activation-strategy-v1.0.md) | [Активация](../ru/activation-strategy-v1.0.md) | 12 sections. The Russian draft was reconstructed from discussions and awaits author confirmation. |
-| Open Source Strategy v1.0 | [Open source and community](open-source-strategy-v1.0.md) | [Открытое сообщество](../ru/open-source-strategy-v1.0.md) | §§01–08, including the 15 December addendum. |
+| Open Source Strategy v1.0 | [Open source and community](open-source-strategy-v1.0.md) | [Открытое сообщество](../ru/open-source-strategy-v1.0.md) | §§01–08. Both strategies include 16 December additions. |
+| GEO v0.1 | [AI discovery](geo-strategy-v0.1.md) | [Стратегия](../ru/geo-strategy-v0.1.md) | Two paths to participation, platforms and eight evaluation questions. |
+| FMC-0021 · example v0.1 | [Route test](ai-route-test.md) | [Проверка навигатора](../ru/ai-route-test.md) | Three [fictional JSON cases](../examples/FMC-0021.json). All new GEO drafts await independent review. |
 
 ## Review and reuse
 

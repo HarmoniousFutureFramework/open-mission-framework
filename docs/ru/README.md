@@ -18,7 +18,9 @@
 | Приложение D v0.3 | [Гармоничная экономика](appendix-d-harmonious-economy-v0.3.md) | [Harmonious Economy · #5](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/018bc33187375329a12a38f74e0e6ce0eba7b7ee/docs/en/appendix-d-harmonious-economy-v0.3.md) | Разделы 0–25. Исследовательская модель с примерами расчётов. |
 | Trust-Based Contribution Economy v0.1 | [Концепция и примеры](trust-based-contribution-economy-v0.1.md) | [Concept and playbook](../en/trust-based-contribution-economy-v0.1.md) | Отдельная исследовательская гипотеза. Обе редакции сверены в [#4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). |
 | Activation Strategy v1.0 | [Стратегия активации](activation-strategy-v1.0.md) | [Activation Strategy](../en/activation-strategy-v1.0.md) | 12 разделов. ChatGPT восстановил черновик по обсуждениям. Требуется подтверждение автора. |
-| Open Source Strategy v1.0 | [Открытая миссия и сообщество](open-source-strategy-v1.0.md) | [Open Source Strategy](../en/open-source-strategy-v1.0.md) | Разделы 01–08, включая дополнение от 15 декабря. |
+| Open Source Strategy v1.0 | [Открытая миссия и сообщество](open-source-strategy-v1.0.md) | [Open Source Strategy](../en/open-source-strategy-v1.0.md) | Разделы 01–08. Обе стратегии дополнены 16 декабря. |
+| GEO v0.1 | [Стратегия](geo-strategy-v0.1.md) | [AI discovery](../en/geo-strategy-v0.1.md) | Два пути к участию, площадки и восемь вопросов для проверки. |
+| FMC-0021 · пример v0.1 | [Проверка навигатора](ai-route-test.md) | [Route test](../en/ai-route-test.md) | Три [вымышленных случая в JSON](../examples/FMC-0021.json). Новые материалы по GEO ожидают независимой проверки. |
 
 ## Где посмотреть замечания
 

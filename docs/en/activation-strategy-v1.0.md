@@ -4,13 +4,15 @@
 
 > Working draft. ChatGPT translated the [Russian public draft](../ru/activation-strategy-v1.0.md) at `56aef7723c7de598ad99ca8c004b74af993bbf89`. ChatGPT reconstructed that text on 15 December 2026 from the direction agreed in discussions. It has no verified standalone source and awaits the author's confirmation. The proposed flagship stories, roles, timelines and experiments need testing. This text approves no budget, partnership or participant commitment. The [independent review of the Russian draft](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) does not cover this translation.
 
+> Editorial addition by ChatGPT, 16 December 2026. At the author’s request, the Russian draft and this translation now include discovery through AI search and practical resources for developers. These changes in §§2, 4 and 9–11 fall outside review #4 and await independent review.
+
 ## 1. Purpose
 
 The Harmonious Future Mission creates an open space where people can imagine and build the futures they want together. The first step is to draw attention to what the future could hold and give everyone a clear way to turn interest into action if they choose. Content opens the door. By itself, it tells us little about the mission's success.
 
 ## 2. Attention First, Creation Always
 
-Start with short, emotionally compelling stories about possible futures. Each story should give viewers a way to take the next step. They could explore what already exists, propose an alternative, help a Builder already at work or take on an open task. Practical work begins alongside the stories. There is no need to wait for an arbitrary number of followers.
+Offer two paths from the outset. Share short, compelling stories about possible futures on social media. For people building products with AI, pair the story with a practical resource they can find through their own question and use independently of the story. Each story should give viewers a way to take the next step. They could explore what already exists, propose an alternative, help a Builder already at work or take on an open task. Practical work begins alongside the stories. There is no need to wait for an arbitrary number of followers.
 
 Never present an imagined future as fact or a forecast. A **Future Memory** is a possibility. **In the Making** documents real work backed by sources. A **Lived Memory** is a result others can verify.
 
@@ -23,7 +25,15 @@ Permission to develop the methodology does not confer rights to the character, l
 
 ## 4. A participant's path
 
+**Through a story**
+
 MAN WHO → Future Memories → Harmonious Future Mission → Hub → Existing / New Builders → In the Making → Lived Memory → new stories.
+
+**Through a problem**
+
+Question to an AI assistant → [a test for your product](ai-route-test.md) → independent use → an optional example, correction or contribution to an existing project.
+
+A developer can help without ever seeing the video. They might suggest a case where a navigation assistant mishandles incomplete data. With participants’ consent, a verified observation could inspire the next story.
 
 The proposed Hub would offer a way in for people unfamiliar with GitHub. Participants can join at any stage, including directly through an existing project. GitHub makes work on documentation, tasks and results visible. People should be able to explore the mission without registering or disclosing personal information.
 
@@ -61,6 +71,8 @@ Attention → Inspiration → Connection → Intention → Contribution → Crea
 
 The main early measure is the number of distinct participants who make at least one useful, verifiable contribution that is accepted during the chosen period. Track reach, visits to task pages, voluntary expressions of intent, accepted contributions, repeat participation, time to first contribution, completed experiments and confirmed results separately. Views, likes and registrations do not count as creation. Account for costs, harm, refusals and the quality of contributions. Publish aggregate figures and avoid ranking individuals.
 
+For [GEO](geo-strategy-v0.1.md), track verified citations in answers to questions that omit the project name and check for independent use. Use in another product has value on its own. A participant enters the main count once a contribution is accepted.
+
 ## 10. The first 90 days (proposed plan)
 
 | Days | Priority | Verifiable outcome |
@@ -69,11 +81,13 @@ The main early measure is the number of distinct participants who make at least 
 | 31–60 | Regular releases, community and directory development, direct work with existing Builders | Participants can find a useful way to contribute and follow through on their own. |
 | 61–90 | Choose and run one limited practical pilot, verify and document the result, tell new stories | Evidence, limitations and next steps are published. Only a confirmed result qualifies as a Lived Memory. |
 
+In parallel, prepare one bilingual example and a baseline in the first 30 days. Once publication is authorized, check whether another team can use it. Measure again 30 days after distribution. This tests discovery. The practical pilot in §8 remains a separate undertaking.
+
 These dates are estimates and carry no commitment. Basic rules for safety, rights and accountability must be in place before inviting participants. Expand spending or governance only once the benefit is demonstrated. If the pilot is not ready, reduce its scope or stop it. Never simulate a result.
 
 ## 11. Documents and priorities
 
-- **P0** · Creative Bible, Flagship Future Memories Content Strategy, Hub MVP.
+- **P0** · Creative Bible, Flagship Future Memories Content Strategy, Hub MVP, [first developer example and GEO test plan](geo-strategy-v0.1.md).
 - **P1** · Creative Collective Open Call & Playbook, IP & Licensing, Attention-to-Creation Metrics, First Lived Memory Pilot.
 - **P2** · Community Growth & Partnerships.
 

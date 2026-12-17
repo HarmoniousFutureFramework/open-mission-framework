@@ -7,12 +7,13 @@
 ## Sources and editorial changes
 
 - [x] Compared the Russian Framework v1.0 and its embedded Appendix A with the source text. They match. The separate Appendix B differs only in [FMC-0598](https://github.com/HarmoniousFutureFramework/open-mission-framework/commit/20af846a1f14f03b2649aa903b9e7ea2a8355215). «Спустя 18 лет» preserves 2044 → 2062. See the [change log](CHANGELOG.md).
-- [x] Checked the Russian public editions used by the new translations at `56aef7723c7de598ad99ca8c004b74af993bbf89`. The source files remain unchanged. Later review notices in this branch are editorial notes outside the translated body.
+- [x] Checked the Russian public editions used by the new translations at `56aef7723c7de598ad99ca8c004b74af993bbf89`. The source files remain unchanged. The 16 December GEO edits to both strategies are separate from this translation check.
 - [x] **Appendix C v0.1.** Restored the CROI table from exported text. The Russian public edition separates the Active Mission Portfolio from Appendix D in §41. Scores are illustrative. The component scores and conversion needed to reproduce the ranking are missing.
 - [x] **Appendix D v0.3.** Restored tables, replaced private references with public links or availability notes and corrected the footer from v0.2 to v0.3. Earlier editions mentioned as history retain their dates.
 - [x] **Trust-Based Contribution Economy v0.1.** Generalized internal approval instructions and replaced private references. Retained the existing English translation.
 - [x] **Open Source Strategy v1.0.** The 15 December public update identifies the repository and licensing policy, revises outreach and pilot wording, removes private references and adds §08. **Activation Strategy v1.0** was reconstructed by ChatGPT from discussions on 15 December. No separate authorial source has been verified.
 - [x] **Manifesto.** ChatGPT transcribed the text from the later Russian poster dated 12 November 2026 and translated it. The 11-principle version is separate. Layout was adapted for Markdown. The artwork and symbols are excluded.
+- [ ] **GEO v0.1, 16 December 2026.** Independently check the [Russian proposal](docs/ru/geo-strategy-v0.1.md) and [English translation](docs/en/geo-strategy-v0.1.md), both route examples, the synthetic JSON and changes in Activation §§2, 4, 9–11 and Open Source §§02 and 08. Check that unknowns are preserved and that a single route attribute is never treated as proof of accessibility. No measurements or external publishing have been authorized by these drafts.
 
 ## Evidence of review
 
@@ -48,6 +49,7 @@ The [licensing policy](LICENSING.md) selects CC BY-SA 4.0 for cleared texts and 
 | Contribution playbook v0.1 | Open | Examples and third-party terms. No company participation is implied. |
 | Activation Strategy v1.0 | Open | Author's choice of reconstructed text, permitted credit and rights in any story examples. |
 | Open Source Strategy v1.0 | Open | Public amendments and references to external communities, events and marks. |
+| GEO proposal and FMC-0021 teaching example v0.1 | Open | Confirm attribution, source and adaptation rights in both languages. Review the terms for the synthetic JSON separately before any distribution. |
 | Manifesto | Open | Selected poster text and its translation separately from the artwork. |
 | Editorial notes, indexes and guides | Open | Contributors' authority, credit and change notices. Preserve original notices on the license texts. |
 
