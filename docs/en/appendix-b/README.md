@@ -42,6 +42,8 @@ The public edition preserves all **FMC codes, years and scenario order**. The no
 
 ---
 
+> Celestia is a brand. The text license excludes rights to the mark, logo and proprietary brand assets. See the [licensing policy](../../../LICENSING.md).
+
 ## 1. How to use the library
 
 Appendix B is not intended for the sequential implementation of all 600 ideas. It should be used as a **scenario field**.
