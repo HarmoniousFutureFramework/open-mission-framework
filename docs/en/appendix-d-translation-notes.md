@@ -1,10 +1,14 @@
 # Translation notes — Appendix D, Harmonious Economy Framework v0.3 (English edition)
 
-**Status:** translation by Claude Code (AI), reviewed by a second AI (ChatGPT, PR #5 reviews of 2026-12-16); translation findings addressed (§9); awaiting the maintainer's decision. Not approved, not a release. The Russian edition remains authoritative. These notes are the translator's own record, not the review itself. Model and rights findings from PR #4 are separate.
+**Earlier review status:** translation by Claude Code (AI), reviewed by a second AI (ChatGPT, PR #5 reviews of 2026-12-16); translation findings addressed (§9); awaiting the maintainer's decision. Not approved, not a release. The Russian edition remains authoritative. These notes are the translator's own record, not the review itself. Model and rights findings from PR #4 are separate.
 
 **Source:** `docs/ru/appendix-d-harmonious-economy-v0.3.md` (public edition v0.3, 29 November 2026) at commit `19fc9b8` on `docs/framework-foundation`. No Russian source file was modified.
 
 **Conventions followed:** the same as the earlier English edition of the Framework, Appendix A and Appendix B (work in progress in PR #3, file `docs/en/translation-notes.md` on branch `docs/claude-en-framework`). Separate files are used here so that this change does not conflict with PR #3.
+
+## Editorial changes following review #4
+
+ChatGPT revised the English and Russian public drafts together after the translation review. The review record below describes earlier revisions. Current edits cover §§0, 9–10, 13–14 and 16–24, including table captions, payment boundaries, reserve exclusions, data safeguards, interests, oversight and consent. Section 19 now separates currency circulation from operator closure and reorders [8] and [9]. In §23 an entry marked closed cannot establish offsetting by itself. References [3] and [12] retain distinct historical source labels without claiming that either is the current version. New material needs independent review.
 
 ## 1. File map
 

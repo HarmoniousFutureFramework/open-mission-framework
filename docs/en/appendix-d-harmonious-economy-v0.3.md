@@ -2,9 +2,11 @@
 
 **Original Harmonious Future Framework concept** · Serhii Cheromush
 
+> **Editorial review draft** · ChatGPT applied changes following [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Independent review of this revision is pending. [CC BY-SA 4.0 for author-controlled material and exclusions](../../LICENSING.md).
+
 > **Scope confirmed on 16 December 2026.** Harmonious Economy and Trust-Based Contribution Economy remain research topics. Neither carries an implementation commitment for the first phase.
 
-> **English translation** of the [Russian public edition v0.3](../ru/appendix-d-harmonious-economy-v0.3.md) (`docs/ru/appendix-d-harmonious-economy-v0.3.md`, branch `docs/framework-foundation`). Translator: Claude Code (AI). Status: translation reviewed by a second AI (ChatGPT) with findings addressed; awaiting the maintainer's decision; not approved. The note below about the absence of independent review refers to the content of the Russian source, not to this translation. The Russian edition remains authoritative; where the two differ, the Russian text prevails. Translator's choices and open questions are recorded in [appendix-d-translation-notes.md](appendix-d-translation-notes.md).
+> **English translation** of the [Russian public edition v0.3](../ru/appendix-d-harmonious-economy-v0.3.md) (`docs/ru/appendix-d-harmonious-economy-v0.3.md`, branch `docs/framework-foundation`). Translator: Claude Code (AI). The earlier translation review predates the editorial revisions below. The Russian edition remains authoritative; where the two differ, the Russian text prevails. Translator's choices and open questions are recorded in [appendix-d-translation-notes.md](appendix-d-translation-notes.md).
 >
 > Note carried over from the Russian edition: Public edition v0.3 of 29 November 2026. The source document is kept in Google Drive unchanged. Tables were restored from their text representation, the version label in the footer was corrected, and internal links were replaced with public links or with notices that no public version is available. All proposed experiments, financial illustrations and architectural links are hypotheses, not commitments. No independent review has been carried out.
 
@@ -100,7 +102,7 @@ The Harmonious Future Mission treats the future as a set of possible trajectorie
 
 The Harmonious Economy Framework (HEF) is an open framework for creating autonomous, voluntary and interoperable economic systems. They can be designed by individuals, families, micro-communities, organizations, settlements and federations of communities.
 
-Main hypothesis of v0.2: an autonomous economy can arise naturally around people's needs, capabilities, dreams and voluntary relationships. If AI and open infrastructure help discover mutual benefit, agree on terms and fulfil obligations at lower cost, more desirable futures may become achievable with the same resources. The ability to design monetary systems and distribute the income from their operation is retained, but it is not a prerequisite for participation.
+Main hypothesis retained from v0.2: an autonomous economy can arise naturally around people's needs, capabilities, dreams and voluntary relationships. If AI and open infrastructure help discover mutual benefit, agree on terms and fulfil obligations at lower cost, more desirable futures may become achievable with the same resources. The ability to design monetary systems and distribute the income from their operation is retained, but it is not a prerequisite for participation.
 
 Addition in v0.3: trust can make it possible to start cooperating before any upfront payment and to share value actually received after success. The Trust-Based Contribution Economy is not a mandatory monetary model; it extends HEF with voluntary pledges, voluntary expressions of gratitude, contractual payment by result and a Pay It Forward mechanism. Trust by default is limited to acceptable losses, and verification is brought in in proportion to risk. Detailed practical concept and test scenarios: [Trust-Based Contribution Economy](trust-based-contribution-economy-v0.1.md)
 
@@ -382,7 +384,7 @@ These are different instruments, not interchangeable varieties of money. Their l
 
 Three participants start with balances of zero. They have agreed on an internal unit, CU, accepted only within the network. No dollars are issued; CU carry no promise of exchange for dollars.
 
-| Transaction (100 CU) | Architect | Farmer | Engineer |
+| Balances after transaction (100 CU) | Architect | Farmer | Engineer |
 | --- | --- | --- | --- |
 | Opening balances | 0 | 0 | 0 |
 | The architect receives the farmer's produce | −100 | +100 | 0 |
@@ -413,16 +415,18 @@ HEF proposes a broader principle, Shared Economic Surplus: the distribution of j
 
 ### 10.2. Illustration of income distribution
 
+> **Arithmetic illustration only.** This example creates no entitlement to returns and is excluded from Challenge #001. Renaming a payment does not change its legal nature. In the EU, Articles 40 and 50 of [Regulation 2023/1114](https://eur-lex.europa.eu/eli/reg/2023/1114/oj) prohibit interest for the tokens in scope, including certain benefits tied to holding time. Do not offer this arrangement to participants. Consider it only from level 4 (§20) after jurisdiction-specific review of classification, recipients, permissions and prohibitions.
+
 A community uses a reserve-backed instrument through a permissible legal structure. The average reserve is $100,000; a notional annual yield of 4% gives $4,000. Expenses are $1,000. If all obligations, required reserves and taxes are covered, the distributable remainder in this example is $3,000.
 
 | Recipient | Share | Amount |
 | --- | --- | --- |
-| Basic participant dividend | 30% | $900 |
+| Basic participant allocation | 30% | $900 |
 | Contribution rewards | 40% | $1,200 |
 | Development of shared projects | 20% | $600 |
 | Infrastructure operators | 10% | $300 |
 
-This is an example, not a promise of returns. If there is no positive net income, no dividends are paid. The principal reserve, funds for redeeming obligations and other participants' money are not used as distributable profit.
+This is an example, not a promise of returns. If there is no positive net income, there is no distribution. The principal reserve, funds for redeeming obligations and other participants' money are not used as distributable profit.
 
 ### 10.3. From seigniorage to natural distribution of benefit
 
@@ -436,7 +440,7 @@ This is an example, not a promise of returns. If there is no positive net income
 
 ### 10.4. A simple example of distributing net benefit
 
-If a community of 20 people has $10,000 of monetary benefit genuinely available for distribution for a month, after expenses, taxes and obligations, it may direct 30% to a common dividend ($3,000, i.e. $150 per participant), 50% to rewards for confirmed contribution ($5,000) and 20% to development and an additional reserve ($2,000). The shares are not universal. Participants approve them in advance. Operator costs are accounted for before net benefit is determined, unless otherwise lawfully agreed. In the event of a loss or a lack of liquidity, no monetary dividend arises.
+If a community of 20 people has $10,000 of monetary benefit genuinely available for distribution for a month, after expenses, taxes and obligations, it may direct 30% to a common allocation ($3,000, i.e. $150 per participant), 50% to rewards for confirmed contribution ($5,000) and 20% to development and an additional reserve ($2,000). The shares are not universal. Participants approve them in advance. Operator costs are accounted for before net benefit is determined, unless otherwise lawfully agreed. In the event of a loss or a lack of liquidity, no money is distributed.
 
 The user does not have to understand the seigniorage calculation. They see the source of the money, their share, the payout status and the rules. Full calculations are available for verification. Profit that does not exist must not be distributed, and time savings must not be turned into a promise of monetary payouts.
 
@@ -514,7 +518,7 @@ Commons & Basic Provision
 
 Collective assets — land, equipment, infrastructure, knowledge — can provide shared services and generate income. Ownership and use of them must be kept separate: a right of access to a workshop does not necessarily mean an ownership share in it. Decisions on profit distribution, reinvestment and support for participants are determined by the constitution.
 
-A basic dividend from collective income actually received is possible, regardless of individual contribution. Support in kind is also possible: access to shared equipment, food, education. The source of such support must be sustainable; a guaranteed basic income must not be promised without funding.
+A basic allocation from collective income actually received is possible, regardless of individual contribution. Support in kind is also possible: access to shared equipment, food, education. The source of such support must be sustainable; a guaranteed basic income must not be promised without funding.
 
 Limits of monetization
 
@@ -552,7 +556,7 @@ Interoperability from day one without currency exchange
 
 For the initial version of OEP, agreed formats for an offer, a request, an agreement, confirmation of fulfilment and settlement status are sufficient. Data is transferred between economies with participants' permission and does not require a shared database of their personal lives. Connecting units of settlement, exchange rates, credit limits and clearing is an extension of the protocol, not a condition of its initial usefulness. The network can exist without a universal currency and without a central owner of data.
 
-OEP can support a voluntary PledgeIntent and a contractual conditional agreement, AgreementRef, as different objects. A PledgeIntent is transmitted only with permission and is not a transferable monetary obligation. OCP (UCN) receives permitted confirmation of a result, attribution rules and settlement status; a FundingEvent certifies a genuinely available budget. Voluntary pledges do not take part in clearing as enforceable debts. The protocols use shared identifiers, rule versions and confirmations of authority, but can be applied independently.
+OEP can support a voluntary PledgeIntent and a contractual conditional agreement, AgreementRef, as different objects. A PledgeIntent is transmitted only with permission and is not a transferable monetary obligation. The Open Contribution Protocol (OCP) in UCN receives permitted confirmation of a result, attribution rules and settlement status; a FundingEvent certifies a genuinely available budget. Voluntary pledges do not take part in clearing as enforceable debts. The protocols use shared identifiers, rule versions and confirmations of authority, but can be applied independently.
 
 ## 15. Economy Builder — institutional architecture
 
@@ -592,6 +596,8 @@ HEF describes the open principles and model of the economy. Co:llective potentia
 
 ## 16. Native Economy Architecture — functional diagram
 
+> **Proposed division of responsibility.** UCN keeps records and prepares payment instructions. It does not receive or hold funds. An appropriately authorized external provider executes payments after confirmation by an authorized person.
+
 The architecture must support a simple front end and the independence of pluggable mechanisms. Initially this is an AI-assisted orchestration layer, not a bank of its own, an exchange, a financial institution or a new social network.
 
 Person / organization → Personal / Organizational AI → Discover → Agree → Execute → Verify → Settle / Share Value
@@ -619,6 +625,10 @@ Addition in v0.3: Personal / Organizational AI → I Dream / I Need / I Offer / 
 
 ## 17. Interaction, Matching & Trust Lifecycle
 
+> **Pilot safeguards.** Personal constitutions, beliefs, health, financial circumstances and debts stay with the individual by default. Exclude them from matching without separate explicit consent and a review of whether processing is permissible. Before collection, name the jurisdiction and responsible party, complete a data protection impact assessment (DPIA), document the purpose and minimum fields, and set a retention period and deletion date. Do not collect data while any of those details are missing.
+>
+> Send nothing to external AI providers by default. Before any exception, show the recipient, fields, purpose and retention period and obtain separate consent. Offer an equivalent manual path. Allow consent withdrawal, corrections, deletion of optional records and human reconsideration. For minors, the proposed Hub offers reading only, without registration, profiling, analytics or applications. Defer that mode unless these conditions can be met.
+
 How an agreement arises and is fulfilled
 
 1. Intent: a participant expresses a need, an offer or a dream.
@@ -639,7 +649,9 @@ How an agreement arises and is fulfilled
 
 Multilateral exchange without mandatory issuance
 
-A designer needs training sessions, a trainer needs coffee, an entrepreneur needs a website. With an agreed value of $100 for each result, the three deals can be linked into one cycle. A money transfer is not required if all parties have agreed to the terms and fulfilment has actually been confirmed. If the website costs $150 and the other services $100, a cash top-up, additional performance or a reduced scope must be agreed. AI does not set the price on its own.
+A designer builds a website for an entrepreneur, the entrepreneur supplies coffee to a trainer and the trainer coaches the designer. With an agreed value of $100 for each result, the three deals can be linked into one cycle. A money transfer is not required if all parties have agreed to the terms and fulfilment has actually been confirmed. If the website costs $150 and the other services $100, a cash top-up, additional performance or a reduced scope must be agreed. AI does not set the price on its own.
+
+Check local tax requirements for noncash exchange. Record the date, agreed fair market value and fulfilment of each transaction. For a US example see [IRS Publication 525, Bartering](https://www.irs.gov/publications/p525).
 
 If one party has to perform before the others, a risk arises. Stages, a limit on exposure, a lawful reserve or another agreed means of protection must be provided for. A cycle must not be marked as complete until all its conditions have been met. If a party withdraws before confirmation, the offer is cancelled; after partial fulfilment, the contract rules and the settlement procedure apply.
 
@@ -658,6 +670,8 @@ Control over AI and data
 * Progressive Trust: level 1 — Natural Trust, informal help and small interactions without a mandatory record; level 2 — Recorded Commitment, a short card of a voluntary intention or agreement; level 3 — Verified Agreement, confirmation of the result and the right, settlement, appeal; level 4 — Secured Commitment, a formal contract and, where needed, limits, a reserve, escrow, insurance or a guarantee. The minimum sufficient level is chosen according to the risk, the size of possible losses, the parties' rights and the law, without a public rating. The occurrence of a condition is confirmed by self-declaration in low-risk cases or by an agreed source for more significant ones. If the condition has not occurred, no payment arises; if the intention is non-binding, declining it does not make any payment overdue. When funds are actually received, Pay It Forward can be suggested, without creating obligations before consent.
 
 ## 18. Practical application scenarios
+
+> **Interests.** Examples include projects linked to the Framework initiator. Inclusion establishes no participation or advantage. Disclose ties before choosing a site, recuse interested reviewers and compare an independent alternative. No purchase from these companies is required to participate in the mission or access open texts.
 
 Personal & Family Economy
 
@@ -696,8 +710,8 @@ The Builder of Builders principle requires first studying working systems and su
 | Circles [5] | Personal issuance of 1 CRC per hour, a trust network, group currencies and an annual 7% reduction of balances. | Distributed issuance is technically possible; adoption and real purchasing power need to be tested separately. |
 | Grassroots Economics [6] | Commitment vouchers, Commitment Pools, the open Cosmo-Local Credit infrastructure. | Coordinating promises and resources can start from local needs; redemption terms are critical. |
 | Sardex [7] | A mutual credit network of businesses, local circulation, trust and federated expansion. | Mutual credit requires active organization of exchanges and viable demand. |
+| Bristol Pound [8] | The currency operated from 2012 to 2021. In 2023 the operator, Bristol Pay CIC, announced its closure after unsuccessful fundraising. | Social value does not guarantee a sustainable infrastructure economy. |
 | WIR [9] | A Swiss complementary credit network founded in 1934; research has identified the countercyclical nature of its turnover. | Complementary credit can soften liquidity shortages, but the effect depends on the network's conditions. |
-| Bristol Pound [8] | A local currency and an attempt to develop Bristol Pay; the operator closed in 2023 after insufficient funding. | Social value does not guarantee a sustainable infrastructure economy. |
 
 What could distinguish HEF
 
@@ -708,6 +722,8 @@ Public examples confirm that individual mechanisms exist, but do not prove the e
 Additional reference points in v0.3: Haraj — a commission after a successful sale, with self-declaration (https://haraj.com.sa/en/commission.php); OLX Pakistan — Free Ad Pledge (https://help.olx.com.pk/hc/en-us/articles/35616280567441-Free-Ad-Pledge). These examples should not be equated with fully optional donations. Pay What You Want is a price chosen by the buyer, which can potentially lower barriers but can also cause psychological discomfort. Independent data on the collection rate and sustainability of the Haraj model have not been confirmed; its financial indicators must not be transferred to HEF. The religious context is not a condition of participation: the principles are universal and voluntary.
 
 ## 20. Minimum Viable Economy & Progressive Adoption
+
+> Challenge #001 excludes issuing redeemable reserve instruments and distributing reserve income. Reaching level 4 confers no permission.
 
 Adoption should move from a real need to the simplest sufficient mechanism. The maturity of an economy must not be judged by the number of modules, tokens or activity in an app.
 
@@ -735,6 +751,8 @@ Every new mechanism must solve an observable problem, be simpler or more effecti
 For the Trust-Based Economy, the first version is an ordinary dialogue, a simple intention/agreement card, the fact that a result has been achieved, manual verification where needed and an existing settlement method. There is no need to build a Pledge Engine before a recurring need has been confirmed. Free access is limited to costs approved in advance; future voluntary payments do not fund guaranteed obligations. Scaling only after benefit, economics and freedom of choice have been confirmed.
 
 ## 21. Harmonious Economy Challenge #001
+
+> **Before recruitment.** Record the preregistered protocol link and stopping rules, the informed consent form and the independent ethics decision or reasons why review does not apply. Explain differences in payment conditions between groups and the allocation procedure in advance. Allow withdrawal without penalty or loss of earned compensation. Stop the trial if participants face pressure.
 
 Goal: to test whether the proposed economic architecture increases a small group's ability to carry out a shared project without losing autonomy and without an unjustified increase in financial risk.
 
@@ -771,6 +789,8 @@ Before launch, record additional guidelines: at least 80% of participants unders
 Trust Economy Track within the same Challenge #001: 15–30 adult volunteer participants, one clear service or opportunity. Compare A — a fixed price; B — optional gratitude after benefit; C — a prior voluntary intention to share the result. A contractual Success Fee is tested separately if the sample size and legal readiness allow. Comparable conditions, clear deadlines, an agreed maximum loss, coverage of mandatory expenses, the possibility to decline, anonymous feedback. Measure real benefit, actual receipts and their timing, the cost of serving all participants, performance once the agreed conditions are met, repeat participation, pressure and conflicts. 90 days is an exploratory experiment, not proof of a causal effect. If a significant risk materializes, rights are violated, a payout is unfunded or a limit is exceeded — stop and settle obligations. Do not launch all projects at once.
 
 ## 22. Civilization ROI & Evidence Framework
+
+> Apply the rights, safety and autonomy checks in Appendix C §7 before assessing impact. If a check fails, higher turnover or reach cannot justify continuation.
 
 HEF potentially belongs to the Civilization Multipliers (Appendix C): if it lowers the cost of agreeing and fulfilling economic relationships, it may increase the ability of people and organizations to carry out projects in many spheres of the Harmonious Future. The hypothesis requires evidence, not a high rating by default.
 
@@ -838,11 +858,13 @@ If there is no sustained demand, stop issuance and complete settlements. If risk
 
 Additional limits for an AI-native economy
 
-AI has no right to conclude deals, debit money, publish needs or turn help into debt without explicitly granted authority. If AI offers an assessment of quality or value, it is an explainable recommendation, not a mandatory price. Participants have a manual path to agreement, the ability to challenge a decision and to delete optional data. Obligations between two economies must not be treated as closed by offsetting until there has been actual consent, reconciliation and fulfilment.
+AI has no right to conclude deals, debit money, publish needs or turn help into debt without explicitly granted authority. If AI offers an assessment of quality or value, it is an explainable recommendation, not a mandatory price. Participants have a manual path to agreement, the ability to challenge a decision and to delete optional data. A “closed” ledger entry alone cannot establish offsetting. The parties must consent, reconcile the obligations and fulfil the agreement.
 
 Additional limits: do not replace a mandatory salary or guaranteed payment for work with a promise of future success; do not use religion, guilt, public condemnation or forced disclosure of personal beliefs; do not disguise a mandatory commission as a donation; do not treat future voluntary receipts as secured funds; do not fund old obligations at the expense of new participants. Conditional rewards, charity, profit rights and regulated intermediary services require a legal review for the specific jurisdiction. If the economics are negative, limit the pilot, switch to ordinary or contractual payment, or stop it; if there is psychological pressure, remove the prior pledge and keep gratitude entirely voluntary.
 
 ## 24. Economy Design Canvas
+
+For studies with participants, add fields for the consent form, ethics decision or rationale, preregistration link, data deletion deadline and person responsible for stopping the study.
 
 A working card for designing a new economy. It is filled in by participants together; AI can propose options but does not approve rules on people's behalf.
 
