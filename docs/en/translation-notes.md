@@ -1,6 +1,6 @@
 # Translation notes — English edition of the Open Mission Framework v1.0, Appendix A and Appendix B
 
-**Status:** draft translation by Claude Code (AI). Content independently reviewed by ChatGPT (AI) in PR #3 (see §5d); not formally approved, not a release. The Russian originals remain authoritative. This file is the translator's own record and is **not** itself an independent review.
+**Status:** draft translation by Claude Code (AI). Content independently reviewed by ChatGPT (AI) in PR #3 (see §5d); not formally approved, not a release. The Russian originals remain authoritative. This file records the translator's notes and subsequent editorial updates. See §5e for changes made after that review.
 
 **Source commit:** translated from `312a07da0506b75f9ed1ecfcd6948047396be129` on `docs/framework-foundation`. The branch was later updated from the base up to `56aef77`, whose only change to the translated Russian sources is the FMC-0598 correction (see §5). This PR does not modify any Russian file.
 
@@ -64,7 +64,7 @@ Checked by `python3 docs/en/appendix-b/verify_coverage.py` (structural checks on
 | хозяйства (FMC-0471) | small-scale operations | Could mean farms, households or small businesses; neutral wording chosen after ChatGPT review until the type is specified |
 | общество (FMC-0544) | community | Literally "society"; context suggests a community or neighborhood |
 
-## 5. Ambiguities and source inconsistencies (kept as in source, not corrected)
+## 5. Ambiguities, source inconsistencies and editorial decisions
 
 1. **Pronoun for Man Who — resolved (maintainer decision, 2026-12-15).** Man Who as a universal cultural archetype is referred to as "the person" / "they"; "he" is used only for a specific male character of the fictional universe. Applied: section 13 already used "they"; section 39 changed from "He meets … The story is not about him" to "The person who remembers the future meets … And that person shows … The story is not about that one person" (wording refined after ChatGPT review so that "they" cannot be read as the list of Dreamers … Builders). No specific male character appears in these documents.
 2. **FMC-0598 — editorial correction (maintainer decision, 2026-12-15).** The original source had Near 2044 / Far 2062 but the Far text said "a century later" (через столетие). Years are kept; the Far text now reads "18 years later". The Russian edition on `docs/framework-foundation` carries the same correction ("Спустя 18 лет", commit `20af846`), so EN and RU agree again. This is the only deliberate change to source wording.
@@ -73,8 +73,8 @@ Checked by `python3 docs/en/appendix-b/verify_coverage.py` (structural checks on
 5. **Sphere titles differ between documents in the source.** Appendix B headings use shorter or different titles from main section 6 (e.g., Index 01 "Celestia and air expeditions" vs sphere 1 "Air expeditions and new ways of travel"; Index 07 "…and ancestors" vs "…and connection with ancestors"; Index 40 "Divine: awe, meaning and the inner journey" vs "Awe, meaning, presence and the inner journey"). Kept as in each source.
 6. **Appendix A universalizes some Appendix B wording**, as its own section 0 says. Differences visible after translation, all present in the source: FMC-0001 (Celestia → "a new air expedition vessel"; lunar city → "a settlement beyond Earth"), FMC-0054 ("far side of the Moon" → "beyond terrestrial radio interference"), FMC-0211 ("controlled fusion" → "a new clean energy technology", with an added Open Principle), FMC-0420 (female researcher → "a researcher"), FMC-0541 (girl → "a child"), FMC-0505/0511/0556/0586 (Celestia or the Moon → "another world"/"a different sky"). Not harmonized.
 7. **Generic masculine pronouns** in some Appendix B rows (FMC-0063 keeper, FMC-0360 patient, FMC-0389 artist, FMC-0519 friend) follow the Russian grammatical gender and were kept as "he/his/him". FMC-0465 refers to "человек" (person) and was rendered "their".
-8. **FMC-0020:** "спутники" can mean orbital satellites or travel companions. After a robot navigator in the Near event, "companions" is the likelier reading and is used; "satellites" remains possible until the maintainer clarifies.
-9. **FMC-0499 and FMC-0539:** both say "decades later" while the interval is 18 years (2044 → 2062, 2041 → 2059). Inherited approximation in the source, kept as is; the FMC-0598 decision does not automatically extend to these rows.
+8. **FMC-0020.** The author confirmed that the companions are personal AI assistants for navigation. See §5e.
+9. **FMC-0499 and FMC-0539.** The author confirmed the exact intervals in §5e.
 10. **Appendix B section numbering** in the source mixes heading levels (`## 0–3`, `# 4–5`); kept as in source.
 
 ## 5a. Maintainer decisions applied (2026-12-15)
@@ -104,7 +104,17 @@ Independent content review by ChatGPT (AI) in PR #3, with no formal approval and
 2. Review 2/2: Appendix B, all 600 pairs, head `f955585`. Fixes in §5c.
 3. Re-check of all changed fragments at head `8643ed5`: fixes confirmed; codes, order and both dates match for all 600 pairs; FMC-0598 consistent with the Russian source.
 
-Open editorial choices for the author: FMC-0020 ("companions" vs "satellites") and the approximate "decades later" in FMC-0499 and FMC-0539.
+## 5e. Author decisions of 16 December 2026
+
+ChatGPT applied three changes to the Far events after the review of `1f4620c`. The Russian public edition in PR #2 records the same decisions. The original files in Drive remain unchanged.
+
+| ID | Change | Years preserved |
+| --- | --- | --- |
+| FMC-0020 | Clarified that the personal navigation companions are AI companions. | 2029 → 2074 |
+| FMC-0499 | Replaced “Decades later” with “Eighteen years later”. | 2044 → 2062 |
+| FMC-0539 | Replaced “Decades later” with “Eighteen years later”. | 2041 → 2059 |
+
+The earlier review covers the preceding text. These edits await independent review.
 
 ## 6. Hypotheses and caveats explicitly retained
 
@@ -115,7 +125,7 @@ All hedges and "not a forecast" caveats were kept word for word in meaning, incl
 Scanned both Russian sources and all English files for URLs, e-mail addresses, phone numbers, personal names and organization names.
 
 - **Links:** none found in the sources or translations.
-- **Personal data:** none found. No named private individuals.
+- **Public credit.** After the original scan, ChatGPT added the authorized English name Serhii Cheromush for the Framework concept. Translation and review credits remain separate.
 - **Proper names / possible marks:** `Celestia` (Appendix B section 0, the Index 01 heading and 6 rows: FMC-0001, 0009, 0014, 0362, 0505, 0556), `Man Who` (main sections 13, 14, 39), `Dreamoir` / `Collective Dreamoir` (sections 15, 44). Resolved by maintainer clarification of 2026-12-15 (recorded in `LICENSING.md` on `docs/framework-foundation`): **Celestia** is a brand, so its brand identity, logos and proprietary assets are not automatically licensed, while conceptual descriptions in rights-cleared text may be open; **Dreamoir** is not a brand in this Framework but the name of a book-artifact in which people record dreams to be realized; its name, concept and methodology stay open, with no special licensing exclusion (individual entries and third-party rights stay protected); **Man Who** keeps the existing distinction between open framework descriptions and rights in the character and its creative assets. Per the maintainer, all three terms are kept unchanged in the translation. The translation does not add any licence statement.
 - **Unapproved claims:** none added. The translation introduces no claims of partnerships, endorsements, results or dates beyond the source. Scenario statements remain framed as Future Memories, not forecasts.
 - **Permissions:** no repository settings, workflows, permissions or other documents were touched.

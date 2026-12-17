@@ -8,6 +8,8 @@ FMC IDs, years and order are copied from the source unchanged.
 
 # Appendix B — Batch 02: Spheres 11–20 (FMC-0151 … FMC-0300)
 
+**Original Harmonious Future Framework concept** · Serhii Cheromush
+
 [← Appendix B index](README.md) · English translation of the Russian original; not an approved release.
 
 #### Index 11 - Forests, soils and landscape restoration (15 pairs)

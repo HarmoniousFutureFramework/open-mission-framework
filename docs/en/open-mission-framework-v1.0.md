@@ -12,6 +12,8 @@ no content was added, removed or summarized. English terms used in the original 
 ## Open Mission Framework v1.0
 *Making the futures worth living more probable.*
 
+**Original Harmonious Future Framework concept** · Serhii Cheromush
+
 > **Status:** English translation of the Russian original. Not an approved release. See [translation notes](translation-notes.md).
 
 ---

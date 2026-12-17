@@ -1,5 +1,5 @@
 <!--
-English translation (draft; content independently reviewed by ChatGPT in PR #3, see translation-notes.md §5d; not approved, not a release)
+Draft English translation. See translation-notes.md §§5d–5e for the earlier review and subsequent edits by ChatGPT to FMC-0499 and FMC-0539. These edits await independent review.
 Source: docs/ru/appendix-b-scenario-library.md, section 3, Index 31–40 (FMC-0451 … FMC-0600)
 Source commit: 312a07da0506b75f9ed1ecfcd6948047396be129 (branch docs/framework-foundation)
 Translator: Claude Code (AI). Coverage is machine-checked by docs/en/appendix-b/verify_coverage.py
@@ -8,6 +8,8 @@ FMC-0598: Far text follows the maintainer's editorial correction ("18 years late
 -->
 
 # Appendix B — Batch 04: Spheres 31–40 (FMC-0451 … FMC-0600)
+
+**Original Harmonious Future Framework concept** · Serhii Cheromush
 
 [← Appendix B index](README.md) · English translation of the Russian original; not an approved release.
 
@@ -78,7 +80,7 @@ FMC-0598: Far text follows the maintainer's editorial correction ("18 years late
 | FMC-0496 | 2041: For the first time we took a child on a real scientific expedition | 2059: Multigenerational travel became more accessible and safer |
 | FMC-0497 | 2035: We recorded the family history of older relatives | 2088: Great-grandchildren saw it in a family archive of living memories |
 | FMC-0498 | 2029: We helped create a public space for parents with toddlers | 2074: Cities became more convenient for raising children without social isolation |
-| FMC-0499 | 2044: We held a dinner where everyone told their dream | 2062: Decades later the grandchildren opened a family archive of dreams fulfilled and changed |
+| FMC-0499 | 2044: We held a dinner where everyone told their dream | 2062: Eighteen years later, the grandchildren opened a family archive of dreams fulfilled and changed |
 | FMC-0500 | 2033: We taught a child to grow a plant | 2085: Descendants planted the first trees in an experimental extraterrestrial greenhouse |
 | FMC-0501 | 2040: We spent a screen-free day with the family | 2071: Modern technologies better helped families protect personal time |
 | FMC-0502 | 2036: For the first time we trusted a teenager to plan part of a journey | 2080: Young generations took part in family decisions with respect for their autonomy |
@@ -128,7 +130,7 @@ FMC-0598: Far text follows the maintainer's editorial correction ("18 years late
 | FMC-0536 | 2034: We invited children to talk about the future of their neighborhood | 2077: Their grown-up selves took part in its real transformation |
 | FMC-0537 | 2038: We organized a mentoring program for new residents | 2068: Moving between countries came to mean less loss of social ties |
 | FMC-0538 | 2031: For the first time we openly discussed the community's rules | 2082: Members learned to revise rules without a cult of infallible leaders |
-| FMC-0539 | 2041: We created a small fund to help group members' dreams | 2059: Decades later it was supported by people who had once been helped |
+| FMC-0539 | 2041: We created a small fund to help group members' dreams | 2059: Eighteen years later, it was supported by people who had once been helped |
 | FMC-0540 | 2035: Together we looked at the night sky at the first gathering of the expedition | 2088: Descendants repeated this ritual on another world |
 
 #### Index 37 - Equal opportunity and human dignity (15 pairs)

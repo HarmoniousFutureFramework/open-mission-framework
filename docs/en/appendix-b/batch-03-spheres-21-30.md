@@ -8,6 +8,8 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 
 # Appendix B — Batch 03: Spheres 21–30 (FMC-0301 … FMC-0450)
 
+**Original Harmonious Future Framework concept** · Serhii Cheromush
+
 [← Appendix B index](README.md) · English translation of the Russian original; not an approved release.
 
 #### Index 21 - Robotics and embodied intelligence (15 pairs)

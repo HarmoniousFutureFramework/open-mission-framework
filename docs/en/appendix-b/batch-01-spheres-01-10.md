@@ -1,5 +1,5 @@
 <!--
-English translation (draft; content independently reviewed by ChatGPT in PR #3, see translation-notes.md §5d; not approved, not a release)
+Draft English translation. See translation-notes.md §§5d–5e for the earlier review and subsequent edits by ChatGPT to FMC-0020. These edits await independent review.
 Source: docs/ru/appendix-b-scenario-library.md, section 3, Index 01–10 (FMC-0001 … FMC-0150)
 Source commit: 312a07da0506b75f9ed1ecfcd6948047396be129 (branch docs/framework-foundation)
 Translator: Claude Code (AI). Coverage is machine-checked by docs/en/appendix-b/verify_coverage.py
@@ -7,6 +7,8 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 -->
 
 # Appendix B — Batch 01: Spheres 01–10 (FMC-0001 … FMC-0150)
+
+**Original Harmonious Future Framework concept** · Serhii Cheromush
 
 [← Appendix B index](README.md) · English translation of the Russian original; not an approved release.
 
@@ -38,7 +40,7 @@ FMC IDs, years and order are copied from the source unchanged. Proper names such
 | FMC-0017 | 2031: We crossed the country on a new-generation electric train | 2082: New overland routes connected continents with seamless journeys |
 | FMC-0018 | 2041: We saw the first city that gave the streets back to children | 2059: Most intra-city trips became calm and practically silent |
 | FMC-0019 | 2035: We crossed a desert in a solar-powered off-road vehicle | 2088: Autonomous expedition caravans connected hard-to-reach research stations |
-| FMC-0020 | 2029: For the first time we traveled with a robot navigator | 2074: Personal navigation companions accompanied people on Earth and on other worlds |
+| FMC-0020 | 2029: For the first time we traveled with a robot navigator | 2074: Personal AI companions helped people navigate on Earth and on other worlds |
 | FMC-0021 | 2044: We helped open an accessible route for wheelchair travelers | 2062: New-generation transport became universally accessible by default |
 | FMC-0022 | 2033: We built a temporary bridge after a flood | 2085: Self-assembling bridge systems restored connections between settlements within hours |
 | FMC-0023 | 2040: We tested quiet freight delivery for a national park | 2071: Ecosystem-friendly logistics served nature reserves without highways |

@@ -12,6 +12,8 @@ no content was added, removed or summarized. English terms used in the original 
 ## 40 Initial Scenarios Across 40 Spheres of Harmonious Future
 ### Appendix to the Harmonious Future Mission — Open Mission Framework
 
+**Original Harmonious Future Framework concept** · Serhii Cheromush
+
 > **Status:** English translation of the Russian original. Not an approved release. See [translation notes](translation-notes.md).
 
 ---

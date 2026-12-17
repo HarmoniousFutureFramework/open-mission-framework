@@ -13,6 +13,8 @@ The Russian original remains the authoritative text.
 
 ### Appendix to the Harmonious Future Mission — Open Mission Framework
 
+**Original Harmonious Future Framework concept** · Serhii Cheromush
+
 > **Status:** English translation of the Russian original. Not an approved release. See [translation notes](../translation-notes.md).
 
 ---
@@ -34,9 +36,9 @@ The scenarios here:
 - may contradict each other as alternative branches of the future;
 - may be rewritten, merged, challenged or excluded after research.
 
-The original **FMC codes, years and Near/Far Future wordings are preserved as source canon**. Some scenarios contain names and images from the original creative universe, including Celestia. Their presence reflects the origin of the matrix and **does not mean** that the Open Mission Framework belongs to the corresponding project, requires its implementation or gives it priority.
+The public edition preserves all **FMC codes, years and scenario order**. The note below identifies the changes to the original wording. Some scenarios contain names and images from the original creative universe, including Celestia. Their presence reflects the origin of the matrix and **does not mean** that the Open Mission Framework belongs to the corresponding project, requires its implementation or gives it priority.
 
-> *Translator's note:* the one deliberate change to the source wording is FMC-0598, where "a century later" was editorially corrected to "18 years later" (2044 → 2062) by maintainer decision of 2026-12-15. The Russian source carries the same correction.
+> **Editorial changes.** On 15 December 2026 the maintainer corrected FMC-0598 to “18 years later”. On 16 December the maintainer clarified that FMC-0020 refers to personal AI companions who help people navigate and confirmed the 18-year intervals in FMC-0499 (2044 → 2062) and FMC-0539 (2041 → 2059). ChatGPT applied the latter three edits after the review recorded in §5d of the [translation notes](../translation-notes.md). They await a second reading.
 
 ---
 
