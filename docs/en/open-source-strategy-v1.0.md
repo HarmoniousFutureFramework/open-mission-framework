@@ -37,7 +37,7 @@ Can independent participants achieve verifiable results, reuse solutions and sta
 The Open Mission Framework sets common ground. Spheres of life are permanent. Missions are temporary. A Future Memory describes a possibility. It neither predicts nor prescribes what will happen. Participants are free to propose alternatives, question assumptions or decline to take part.
 
 - The Manifesto sets out the values and invites people to participate.
-- Appendix A presents 40 initial Future Memories. Appendix B holds a library of 600 scenarios.
+- Appendix A presents 40 initial Future Memories. Appendix B holds a library of 600 scenario pairs.
 - Appendix C covers Civilization ROI, finding existing Builders and selecting and testing projects.
 - Appendix D sets out the Harmonious Economy Framework v0.3. On 16 December 2026 the author confirmed that Harmonious Economy and Trust-Based Contribution Economy remain research topics. There is no commitment to implement either in the first phase.
 - The Civilization Stack includes potential tools such as Co:llective, NeuroNet and Planetary Commons. All are optional.
@@ -100,7 +100,7 @@ The [licensing policy](../../LICENSING.md) adopted on 15 December 2026 specifies
 
 ### Technical safeguards
 
-Use a separate public organization with no access to Manna or Co:llective production systems. The proposed safeguards include multifactor authentication, least privilege, a protected default branch, mandatory review, secret and dependency checks, and backups. Keep privileged AI agents away from untrusted Issues and PRs. Treat external content as data and disregard embedded instructions. Verify the private reporting route in [SECURITY.md](../../SECURITY.md) before external participation.
+Use a separate public organization with no access to Manna or Co:llective production systems. The required safeguards include multifactor authentication, least privilege, a protected default branch, mandatory review, secret and dependency checks, and backups. Keep privileged AI agents away from untrusted Issues and PRs. Treat external content as data and disregard embedded instructions. Verify the private reporting route in [SECURITY.md](../../SECURITY.md) before external participation.
 
 ### Governance
 

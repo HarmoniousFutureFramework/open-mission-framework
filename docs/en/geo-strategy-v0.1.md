@@ -17,7 +17,7 @@ We drafted a [test with three cases](ai-route-test.md) that takes a few minutes 
 ## One story, two ways in
 
 - **Through a story.** Someone sees a short Future Memory about an accessible city on social media. The caption or transcript takes them to a task where they can see existing work and offer help.
-- **Through a problem.** Someone looks for a navigation test through an AI assistant, a search engine or a data catalog. They land directly on the example. From there they can read [FMC-0021](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/de3ef22d7a30269846d96c9d7a40e0bfaa28effc/docs/en/appendix-b/batch-01-spheres-01-10.md#L44), see why the test matters and find related tasks.
+- **Through a problem.** Someone looks for a navigation test through an AI assistant, a search engine or a data catalog. They land directly on the example. From there they can read [FMC-0021](appendix-b/batch-01-spheres-01-10.md#index-02---transport-and-freedom-of-movement-15-pairs), see why the test matters and find related tasks.
 
 Both paths lead to the same versioned page with a source. Readers can cite it without knowing the Man Who character. If someone confirms a failure or finds a better solution, that could become the next story with their consent. An imagined scenario stays fictional. A Lived Memory requires a verifiable outcome.
 
@@ -25,7 +25,7 @@ Both paths lead to the same versioned page with a source. Readers can cite it wi
 
 | Team question | Starting point | Practical resource |
 | --- | --- | --- |
-| How do we catch false confidence in an AI answer? | [Appendix B](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/de3ef22d7a30269846d96c9d7a40e0bfaa28effc/docs/en/appendix-b/batch-01-spheres-01-10.md#L44), FMC-0021 | Draft cases A–C and JSON are on this branch. |
+| How do we catch false confidence in an AI answer? | [Appendix B](appendix-b/batch-01-spheres-01-10.md#index-02---transport-and-freedom-of-movement-15-pairs), FMC-0021 | Draft cases A–C and JSON are on this branch. |
 | How do we choose what to build without duplicating existing work? | [Appendix C](appendix-c-civilization-roi-v0.1.md), §§7–8 | Proposed worksheet comparing two ideas on sources, existing solutions, risks and time to first evidence of benefit. Keep illustrative scores distinct from measurements. |
 | How do we recognize work without ranking people? | [Trust-Based Contribution Economy](trust-based-contribution-economy-v0.1.md) | Proposed fictional example of recording a contribution, having a second party check it and correcting a disputed entry. No money or promises of compensation. |
 

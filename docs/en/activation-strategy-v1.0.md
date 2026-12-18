@@ -6,7 +6,7 @@
 
 **Attention First, Creation Always**
 
-> Working draft. ChatGPT translated the [Russian public draft](../ru/activation-strategy-v1.0.md) at `56aef7723c7de598ad99ca8c004b74af993bbf89`. ChatGPT reconstructed that text on 15 December 2026 from the direction agreed in discussions. No standalone source has been verified. On 16 December 2026 the author accepted the reconstruction with the [GEO strategy](geo-strategy-v0.1.md) as the working basis. The proposed flagship stories, roles, timelines and experiments need testing. This text approves no budget, partnership or participant commitment. The [independent review of the Russian draft](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) does not cover this translation.
+> Working draft. ChatGPT translated the [Russian public draft](../ru/activation-strategy-v1.0.md) at `3b18aa4bf36eff107f83eb7442a1e17418a0d31c`. ChatGPT reconstructed that text on 15 December 2026 from the direction agreed in discussions. No standalone source has been verified. On 16 December 2026 the author accepted the reconstruction with the [GEO strategy](geo-strategy-v0.1.md) as the working basis. The proposed flagship stories, roles, timelines and experiments need testing. This text approves no budget, partnership or participant commitment. The [independent review of the Russian draft](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) does not cover this translation.
 
 > Editorial addition by ChatGPT, 16 December 2026. At the author’s request, the Russian draft and this translation now include discovery through AI search and practical resources for developers. These changes in §§2, 4 and 9–11 fall outside review #4 and await independent review.
 
@@ -16,7 +16,7 @@ The Harmonious Future Mission creates an open space where people can imagine and
 
 ## 2. Attention First, Creation Always
 
-Offer two paths from the outset. Share short, compelling stories about possible futures on social media. For people building products with AI, pair the story with a practical resource they can find through their own question and use independently of the story. Each story should give viewers a way to take the next step. They could explore what already exists, propose an alternative, help a Builder already at work or take on an open task. Practical work begins alongside the stories. There is no need to wait for an arbitrary number of followers.
+Offer two paths from the outset. Share short stories about possible futures on social media. For people building products with AI, pair the story with a practical resource they can find through their own question and use independently of the story. Each story should give viewers a way to take the next step. They could explore what already exists, propose an alternative, help a Builder already at work or take on an open task. Practical work begins alongside the stories. There is no need to wait for an arbitrary number of followers.
 
 Never present an imagined future as fact or a forecast. A **Future Memory** is a possibility. **In the Making** documents real work backed by sources. A **Lived Memory** is a result others can verify.
 
@@ -83,7 +83,7 @@ On 16 December 2026 the author confirmed that Harmonious Economy and Trust-Based
 
 ## 9. Measurement
 
-For each story, track reach, completions per start, visits to the task per viewer and actions per task page visitor. Mark missing denominators as unavailable. After 30 days the editor can propose targets based on costs. Use aggregates without hidden tracking.
+For each story, track reach, completions per start, visits to the task per viewer and actions per page visitor. Mark missing denominators as unavailable. After 30 days the editor can propose targets based on costs. Use aggregates without hidden tracking.
 
 Attention → Inspiration → Connection → Intention → Contribution → Creation → Lived Memory.
 
@@ -117,7 +117,7 @@ A few basic rules and people responsible for specific actions are enough to star
 
 ## 12. Relationship to the Framework
 
-The [Open Mission Framework v1.0, including Appendix A](../ru/open-mission-framework-v1.0.txt), [Appendix B](../ru/appendix-b-scenario-library.md), [Appendix C](../ru/appendix-c-civilization-roi-v0.1.md), [Appendix D](../ru/appendix-d-harmonious-economy-v0.3.md) and [Open Source Strategy](../ru/open-source-strategy-v1.0.md) are linked here in their Russian editions.
+[Open Mission Framework v1.0](open-mission-framework-v1.0.md), [Appendix A](appendix-a-future-memory-seed-atlas.md), [Appendix B](appendix-b/README.md), [Appendix C](appendix-c-civilization-roi-v0.1.md), [Appendix D](appendix-d-harmonious-economy-v0.3.md) and [Open Source Strategy](open-source-strategy-v1.0.md).
 
 This strategy adds a practical sequence for attracting and involving people while preserving the principles in those documents. The test of success is whether independent creators can achieve verifiable results without the founder's constant involvement.
 

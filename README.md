@@ -19,7 +19,7 @@ No one owns the future. Participation is voluntary, and proposals should be open
 
 [English index](docs/en/README.md) · [Русский указатель](docs/ru/README.md) · [Release checklist / Готовность к выпуску](RELEASE_READINESS.md)
 
-Start with the manifesto in [English](docs/en/manifesto.md) or [Russian](docs/ru/manifesto.md). For a concrete example, choose a sphere of life in [Appendix A](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/de3ef22d7a30269846d96c9d7a40e0bfaa28effc/docs/en/appendix-a-future-memory-seed-atlas.md), then compare the near and distant futures in [Appendix B](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/de3ef22d7a30269846d96c9d7a40e0bfaa28effc/docs/en/appendix-b/README.md). What part of that future already exists? Who is working on it, and what evidence would change your mind?
+Start with the manifesto in [English](docs/en/manifesto.md) or [Russian](docs/ru/manifesto.md). For a concrete example, choose a sphere of life in [Appendix A](docs/en/appendix-a-future-memory-seed-atlas.md), then compare the near and distant futures in [Appendix B](docs/en/appendix-b/README.md). What part of that future already exists? Who is working on it, and what evidence would change your mind?
 
 В [русском тексте Framework](docs/ru/open-mission-framework-v1.0.md) после 51 раздела идёт приложение A с 40 сценариями. В [приложении B](docs/ru/appendix-b-scenario-library.md) собраны 600 пар возможных событий. [Приложение C](docs/ru/appendix-c-civilization-roi-v0.1.md) предлагает способ сравнивать проекты. [Приложение D](docs/ru/appendix-d-harmonious-economy-v0.3.md) описывает исследовательскую модель экономики.
 

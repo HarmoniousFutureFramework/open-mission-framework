@@ -4,7 +4,7 @@ Source: docs/ru/appendix-b-scenario-library.md, section 3, Index 31–40 (FMC-04
 Source commit: 312a07da0506b75f9ed1ecfcd6948047396be129 (branch docs/framework-foundation)
 Translator: Claude Code (AI). Coverage is machine-checked by docs/en/appendix-b/verify_coverage.py
 FMC IDs, years and order are copied from the source unchanged. Proper names such as Celestia are kept as source canon.
-FMC-0598: Far text follows the maintainer's editorial correction ("18 years later"), now also applied to the Russian source on docs/framework-foundation; see translation-notes.md §5.
+FMC-0598: Far text follows the maintainer's editorial correction ("Eighteen years later"), now also applied to the Russian source on docs/framework-foundation; see translation-notes.md §5.
 -->
 
 # Appendix B — Batch 04: Spheres 31–40 (FMC-0451 … FMC-0600)
@@ -209,6 +209,6 @@ FMC-0598: Far text follows the maintainer's editorial correction ("18 years late
 | FMC-0595 | 2041: For the first time we felt the unity of the team during a difficult crossing | 2059: Generations spoke of this expedition as a school of trust |
 | FMC-0596 | 2035: We listened to the breathing of the forest in the early morning | 2088: Descendants in the biosphere of another world played the sounds of Earth's nature before sleep |
 | FMC-0597 | 2029: For the first time we forgave ourselves for the failure of a big project | 2074: Decades later we remembered it as the turn toward real maturity |
-| FMC-0598 | 2044: We stood by an ancient tree with a feeling of gratitude | 2062: 18 years later our descendants came to it as a living monument to care |
+| FMC-0598 | 2044: We stood by an ancient tree with a feeling of gratitude | 2062: Eighteen years later, our descendants came to it as a living monument to care |
 | FMC-0599 | 2033: Once we saw beauty in the face of a chance fellow traveler | 2085: On a distant journey we realized that the most important discoveries are still connected with people |
 | FMC-0600 | 2040: We wrote a phrase about friends' beautiful dreams coming true | 2071: In the distant future we spoke those words at a celebration of new generations |

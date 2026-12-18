@@ -38,7 +38,7 @@ Open Mission Framework задаёт общее игровое поле. Сфер
 
 * Manifesto — ценности и приглашение к участию.
 
-* Appendix A — 40 исходных Future Memories; Appendix B — библиотека 600 сценариев.
+* Appendix A — 40 исходных Future Memories; Appendix B — библиотека 600 пар сценариев.
 
 * Appendix C — Civilization ROI, поиск существующих Builders, отбор и проверка проектов.
 
