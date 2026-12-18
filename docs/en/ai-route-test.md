@@ -32,6 +32,6 @@ Following [Appendix C](appendix-c-civilization-roi-v0.1.md), look for an existin
 
 For the [documentation discussion](../../CONTRIBUTING.md), propose a fourth fictional case. For example, two sources might disagree about one segment. Supply the inputs, the expected answer, your reasoning and the failure that A–C miss. How to handle conflicting sources remains an open question.
 
-To cite this example, include Harmonious Future Framework, FMC-0021, the example version, language and a permalink to the commit you checked. Under the [reuse policy](../../LICENSING.md), rights clearance is still pending.
+To cite this example, include Harmonious Future Framework, FMC-0021, the example version, language and a permalink to the commit you checked. On 18 December 2026 the author approved inclusion of this example and its three fictional JSON cases within the [documentation license scope and exclusions](../../LICENSING.md), for rights he controls. Release approval remains separate.
 
 [Русский](../ru/ai-route-test.md) · [How people discover this work through AI](geo-strategy-v0.1.md)

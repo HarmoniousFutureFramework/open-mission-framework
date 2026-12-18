@@ -104,7 +104,7 @@ Use a separate public organization with no access to Manna or Co:llective produc
 
 ### Governance
 
-Start with a small group of maintainers, public criteria for accepting changes and a decision log. Disclose conflicts of interest. Substantive changes to principles require open discussion and independent review. Preserve the right to fork. A fork does not automatically gain official project status. Handle funding and commercial rights separately. Ordinary contributions carry no promise of equity.
+For the first documentation release (author decision of 18 December 2026), the sole maintainer records the exact reviewed candidate and separately authorizes its integration and release. Cross-checks by AI are advisory. External contributions and autonomous writes remain outside this release. Before expanding participation, establish a small group of maintainers, independent human approval, applicable code-owner review, public criteria for accepting changes and a decision log. Disclose conflicts of interest. Substantive changes to principles require open discussion and independent review. Preserve the right to fork. A fork does not automatically gain official project status. Handle funding and commercial rights separately. Ordinary contributions carry no promise of equity.
 
 ---
 

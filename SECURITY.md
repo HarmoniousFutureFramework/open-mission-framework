@@ -13,10 +13,10 @@ This is a public documentation repository in which a human maintainer controls e
 1. Private vulnerability reporting is enabled, and a named person responds to reports.
 2. Secret scanning and push protection are enabled.
 3. One ruleset covers `main` and `docs/framework-foundation`. It requires a pull request and resolved conversations and blocks force pushes and deletion. The bypass list stays empty.
-4. Only the maintainer has write or administrator access. Multifactor authentication is required. Installed apps are reviewed, and unneeded ones are removed.
+4. Only the maintainer has human write or administrator access. The maintainer uses multifactor authentication. Installed integrations are reviewed for necessary access.
 5. No workflow runs with write permissions or secrets on pull requests from forks. The default workflow token is read-only.
 6. AI assistants work only as described in [AGENTS.md](AGENTS.md).
 
-Required approvals and code owner review are enforced once a second person with write access can review. Until then, a required approval would block every merge, because GitHub does not count an author's approval of their own pull request.
+For the first documentation release, the sole maintainer records an exact-revision decision after advisory cross-AI review. GitHub does not count an author’s approval of their own pull request. The first release does not accept external contributions or enable autonomous repository writes. Before accepting external contributions, enforce independent human approval and applicable code-owner review on both protected target branches. Before autonomous writes, establish distinct repository-scoped identities with minimum permissions and no administrative authority or bypass.
 
 These are checks for the maintainer. A policy file cannot enable reporting, enforce branch rules or restrict tokens. See [GitHub’s reporting guidance](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately) and [code owner guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners).
