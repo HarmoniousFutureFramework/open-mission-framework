@@ -13,8 +13,8 @@
 
 ## Follow-up on `f12f2fadef44496f91ca5de9aa7c7313dd14c9f1`
 
-- [ ] Keep release on hold until a maintainer verifies private reporting, branch rules on both branches, required independent approval, code owner review, secret scanning, push protection and separate agent identities. Record evidence privately before resolving K1. For PR #2, require a separate human reviewer with sufficient repository permissions. CODEOWNERS is read from the target branch, so its proposed adoption in PR #2 cannot establish a code-owner approval requirement for that same PR. Verify future routing on the target branches after adoption.
-- [ ] Have a second reader compare the complete English Activation and Open Source strategies with Russian. Check the paired editorial addition on blind assessment in Appendix C §30 separately. Structural checks cannot establish fidelity.
+- [ ] **K1, revised scope.** Keep release on hold until the maintainer confirms the [minimum repository safeguards](SECURITY.md#minimum-repository-safeguards) and records the evidence privately. Separate agent accounts and autonomous agents are outside the current scope (maintainer decision, 18 December 2026). Assistants follow the supervised mode in [AGENTS.md](AGENTS.md). Required approvals and code owner review are deferred until a second person with write access can review. Resolve the K1 thread only after the settings are confirmed through the GitHub API.
+- [x] Claude Code read the complete English Activation and Open Source strategies against the Russian editions at `a3cb11a2c6de628320c037b4f5a6f5b259199d5c`. This is independent of their translator. All sections, lists, figures and dates match. No change of meaning was found. The paired blind-assessment addition in Appendix C §30 has the same content in both languages. An AI reading is not maintainer acceptance.
 - [ ] For each work marked **Separate check**, record the exact revision, contributor, source, permission and exclusions privately. Omit any uncleared work and dependent examples from the release candidate and recheck navigation.
 
 ## Sources and editorial changes
@@ -82,7 +82,7 @@ These are AI reviews, including comments made under a shared account. They confe
 
 - [Russian Markdown with Appendix A](docs/ru/open-mission-framework-v1.0.md) and [unchanged source](docs/ru/open-mission-framework-v1.0.txt).
 - [English B at de3ef22](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/de3ef22d7a30269846d96c9d7a40e0bfaa28effc/docs/en/appendix-b/README.md) and [English D at e491689](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/e49168939d3be7c6821e39d1293260a3e7eff5fe/docs/en/appendix-d-harmonious-economy-v0.3.md). Historical review references above intentionally identify older versions.
-- [ ] Verify independent human review, branch enforcement, code ownership, isolated credentials and the private reporting route before external contributions. See [security policy](SECURITY.md). No agent may change settings under this documentation assignment.
+- [ ] Confirm the [minimum repository safeguards](SECURITY.md#minimum-repository-safeguards) before external contributions, including branch enforcement and the private reporting route. No agent may change settings under this documentation assignment.
 
 ## Before requesting approval
 
