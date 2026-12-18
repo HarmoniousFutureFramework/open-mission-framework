@@ -1,6 +1,6 @@
 # Response to the documentation review
 
-ChatGPT prepared these draft amendments against [PR #4 at 29eeae9](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/29eeae9cdedbc79962ba20e0ddaa1eb9d9bbf470/docs/reviews/2026-12-15-independent-review-economy-and-strategy.md). The report remains a historical record. The actions below are editorial dispositions. They do not certify an independent re-review, rights over third-party material, a working service or an approved release.
+ChatGPT prepared these draft amendments against [PR #4 at 29eeae9](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/29eeae9cdedbc79962ba20e0ddaa1eb9d9bbf470/docs/reviews/2026-12-15-independent-review-economy-and-strategy.md). The report remains a historical record. A subsequent decision on 18 December 2026 scoped the initial documentation release to one human maintainer with advisory cross-AI review, a documented decision on the exact candidate, and protected-branch checks. Before accepting external contributions or autonomous writes, the independent human approval and applicable access controls remain required. See [SECURITY](SECURITY.md) and [release decisions](RELEASE_READINESS.md). The actions below are editorial dispositions. They do not certify an independent re-review, rights over third-party material, a working service or an approved release.
 
 [Русский указатель](docs/ru/README.md) · [English index](docs/en/README.md) · [Remaining checks](RELEASE_READINESS.md)
 

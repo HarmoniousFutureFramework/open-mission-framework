@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### 18 December 2026 · First-release scope
+
+- Recorded the author’s approval of the sole-maintainer documentation process and inclusion of GEO, the fictional FMC-0021 example and JSON, editorial notes, indexes and glossary under the existing rights-limited license and exclusions. Cross-AI review is advisory. External contributions and autonomous writes are deferred until separate safeguards are in place. PR #2 integration and release still require explicit decisions.
+
 ### Author rights and response to PR #4
 
 - Recorded the author’s permission to publish and translate his own materials under CC BY-SA 4.0 with [exclusions](LICENSING.md). Separate checks remain for other rights and release decisions.
