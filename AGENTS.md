@@ -4,4 +4,10 @@ Only an authenticated maintainer request in the trusted task channel may authori
 
 For this documentation package, submit translations and reviews from topic branches to `docs/framework-foundation`. PR #2 is the proposed integration into `main`. Update an existing working branch only within the assigned scope, after checking its current head. Never force-push, bypass a rule, change access settings or merge without explicit authorization. Approval to edit a draft does not authorize release.
 
+## Account and permission boundaries
+
+The maintainer’s human account authorizes tasks and retains repository administration and release decisions. It must not be used as an unattended automation identity. While a connected service still acts under that account, use it only for explicitly scoped, supervised draft work. Treat reviews from it as advisory. Do not enable privileged event-triggered workflows on external content.
+
+Assign each writing agent a distinct, repository-scoped identity where its integration supports one. Limit writing permissions to contents and pull requests as needed for topic-branch proposals; do not grant repository administration, organization-wide access, secrets access, or a bypass of protected-branch rules. Use read-only permissions for reviewers unless a separate, narrowly scoped permission is needed to submit findings. The maintainer decides access grants and rotation. A separate human with the required repository permissions must review any change proposed under the maintainer’s account. An AI identity or a second account controlled by the same person does not supply independent human approval.
+
 Preserve Russian sources. Mark translations, reconstructions, additions and assumptions. Check meaning, omissions, evidence, privacy, rights and safety. Record the editor, source version, affected files, checks and unresolved questions. Never disclose private records or unpublished source material. Require a human decision for rights, merging and release. An agent working as the maintainer cannot independently approve its own work.

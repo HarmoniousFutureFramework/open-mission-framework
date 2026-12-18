@@ -13,7 +13,7 @@
 
 ## Follow-up on `f12f2fadef44496f91ca5de9aa7c7313dd14c9f1`
 
-- [ ] Keep release on hold until a maintainer verifies private reporting, branch rules on both branches, required independent approval, code owner review, secret scanning, push protection and separate agent identities. Record evidence privately before resolving K1.
+- [ ] Keep release on hold until a maintainer verifies private reporting, branch rules on both branches, required independent approval, code owner review, secret scanning, push protection and separate agent identities. Record evidence privately before resolving K1. For PR #2, require a separate human reviewer with sufficient repository permissions. CODEOWNERS is read from the target branch, so its proposed adoption in PR #2 cannot establish a code-owner approval requirement for that same PR. Verify future routing on the target branches after adoption.
 - [ ] Have a second reader compare the complete English Activation and Open Source strategies with Russian. Check the paired editorial addition on blind assessment in Appendix C §30 separately. Structural checks cannot establish fidelity.
 - [ ] For each work marked **Separate check**, record the exact revision, contributor, source, permission and exclusions privately. Omit any uncleared work and dependent examples from the release candidate and recheck navigation.
 

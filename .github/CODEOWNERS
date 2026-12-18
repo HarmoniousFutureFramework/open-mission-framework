@@ -1,4 +1,5 @@
 # Proposed review routing. GitHub uses the base branch's file after adoption.
+* @DrDreamBig
 /docs/ @DrDreamBig
 /AGENTS.md @DrDreamBig
 /CLAUDE.md @DrDreamBig
