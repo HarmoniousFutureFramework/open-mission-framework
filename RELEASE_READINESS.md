@@ -4,6 +4,12 @@
 
 **Unreleased · documentation review.** Checks below refer to specific drafts. A checked box records work performed. Only the maintainer can authorize a release. The working branch is `docs/framework-foundation` in [PR #2](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/2).
 
+## Follow-up on `f12f2fadef44496f91ca5de9aa7c7313dd14c9f1`
+
+- [ ] Keep release on hold until a maintainer verifies private reporting, branch rules on both branches, required independent approval, code owner review, secret scanning, push protection and separate agent identities. Record evidence privately before resolving K1.
+- [ ] Have a second reader compare the complete English Activation and Open Source strategies with Russian. Check the paired editorial addition on blind assessment in Appendix C §30 separately. Structural checks cannot establish fidelity.
+- [ ] For each work marked **Separate check**, record the exact revision, contributor, source, permission and exclusions privately. Omit any uncleared work and dependent examples from the release candidate and recheck navigation.
+
 ## Sources and editorial changes
 
 - [x] Compared the Russian Framework v1.0 and its embedded Appendix A with the source text. They match. The first editorial change to Appendix B was in [FMC-0598](https://github.com/HarmoniousFutureFramework/open-mission-framework/commit/20af846a1f14f03b2649aa903b9e7ea2a8355215). «Спустя 18 лет» preserves 2044 → 2062. The [change log](CHANGELOG.md) also lists the three later changes and the public concept credit.

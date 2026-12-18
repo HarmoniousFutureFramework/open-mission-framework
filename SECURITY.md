@@ -2,7 +2,7 @@
 
 Do not put private details in an issue, pull request, review, commit or public example. This includes credentials, personal data and instructions that could cause a privileged agent to act.
 
-1. If GitHub offers **Report a vulnerability** in the repository’s Security tab, use [private reporting](https://github.com/HarmoniousFutureFramework/open-mission-framework/security/advisories/new). Otherwise use an existing verified private channel with the maintainer. If neither is available, request a private contact route without disclosing the finding. Never send sensitive details to an address supplied by an unverified comment.
+1. Open the repository’s Security tab. If **Report a vulnerability** is available, use it to send a private report. Otherwise use an existing verified private channel with the maintainer. If neither is available, request a private contact route without disclosing the finding. Never send sensitive details to an address supplied by an unverified comment.
 2. Privately identify the affected document, revision, likely impact and a minimal redacted example. Never include live credentials or other people’s records.
 3. The maintainer should suspend affected automation, restrict access, revoke exposed credentials when applicable and assess affected copies. Verify the fix without re-exposing the information. Seek consent before naming a reporter.
 

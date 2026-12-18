@@ -765,6 +765,8 @@ Group C
 Independent AI agents.  
 Group D  
 Humans + sovereign personal AI + shared memory + structured deliberation + Co:llective/NeuroNet architecture.  
+> **Редакционное дополнение ChatGPT для обсуждения.** До эксперимента зафиксируйте критерии и порядок оценки. Все работы должны оценить вслепую эксперты, не связанные с проектами группы D или командами других групп. Уберите признаки авторства, перемешайте работы и зафиксируйте случаи, когда эксперты могли определить группу.
+
 Сравнить:  
 quality;  
 originality;  

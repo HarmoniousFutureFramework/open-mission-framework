@@ -17,7 +17,7 @@ Translate from the specified Russian public edition. Label reconstructions, tran
 
 For the universal Man Who archetype, use *the person* and singular *they*. Use *he* when the story identifies a specific male character. Flag genuine ambiguities with their context. A correction to one scenario provides no authority to change another.
 
-A second reader compares the meaning with the cited source, records findings against the full commit SHA and rechecks changed passages. Counts alone establish coverage. State who wrote, translated and reviewed the text. An AI review submitted from a shared account is a comment. Formal acceptance belongs to the maintainer.
+A second reader compares the meaning with the cited source, records findings against the full commit SHA and rechecks changed passages. Counts establish coverage only. Check the meaning of each passage against the source to assess translation accuracy. State who wrote, translated and reviewed the text. An AI review submitted from a shared account is a comment. Formal acceptance belongs to the maintainer.
 
 ## Rights and publication
 
