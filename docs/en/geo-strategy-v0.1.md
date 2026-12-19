@@ -4,7 +4,7 @@
 
 **GEO strategy v0.1 · 16 December 2026 · [Русский](../ru/geo-strategy-v0.1.md)**
 
-> ChatGPT drafted the [Russian proposal](../ru/geo-strategy-v0.1.md) at the author's request and translated it into English. It complements the [Activation Strategy](activation-strategy-v1.0.md) and [Open Source Strategy](open-source-strategy-v1.0.md). Independent review and release approval are pending. Platforms, dates and tests are proposals. We have no performance data yet.
+> ChatGPT drafted the [Russian proposal](../ru/geo-strategy-v0.1.md) at the author's request and translated it into English. It complements the [Activation Strategy](activation-strategy-v1.0.md) and [Open Source Strategy](open-source-strategy-v1.0.md). Claude Code cross-read the bilingual drafts and example at `3b7cae616822c280c0fa76cbce86582befde60dd`; release approval is pending. Platforms, dates and tests are proposals. This strategy presents no verified effectiveness results.
 
 ## Where discovery starts
 

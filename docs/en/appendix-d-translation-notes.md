@@ -15,12 +15,12 @@ ChatGPT revised the English and Russian public drafts together after the transla
 | Russian source | English file | Notes |
 | --- | --- | --- |
 | `docs/ru/appendix-d-harmonious-economy-v0.3.md`, all of it (title block, Contents, sections 0–25, footer) | [`appendix-d-harmonious-economy-v0.3.md`](appendix-d-harmonious-economy-v0.3.md) | Same order, headings, numbering and tables; nothing merged, dropped or summarized |
-| (new) | [`tools/verify_appendix_d_coverage.py`](tools/verify_appendix_d_coverage.py) | Machine check of structural completeness |
+| (new) | [historical review helper](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/8f895608f2ab87a70ae4d58b68fab9752a25c8c1/docs/en/tools/verify_appendix_d_coverage.py) (excluded from proposed release) | Machine check of structural completeness |
 | (new) | this file | Translator's notes |
 
 ## 2. Completeness check
 
-Checked with `python3 docs/en/tools/verify_appendix_d_coverage.py` (structure only; it cannot judge meaning). Result: **OK**.
+Historical check with `python3 docs/en/tools/verify_appendix_d_coverage.py` in the earlier review revision (structure only; it cannot judge meaning). Result: **OK**. The script is not part of the proposed documentation release.
 
 | Item | Russian | English | Check |
 | --- | --- | --- | --- |

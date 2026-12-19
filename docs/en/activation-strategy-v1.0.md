@@ -2,13 +2,13 @@
 
 **Original Harmonious Future Framework concept** · Serhii Cheromush
 
-> **Editorial review draft** · ChatGPT applied changes following [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Independent review of this revision is pending. [CC BY-SA 4.0 for author-controlled material and exclusions](../../LICENSING.md).
+> **Editorial review draft** · ChatGPT applied changes following [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Cross-AI review of the earlier bilingual revision is recorded in the [release checklist](../../RELEASE_READINESS.md); later edits and maintainer acceptance remain subject to review. [CC BY-SA 4.0 for author-controlled material and exclusions](../../LICENSING.md).
 
 **Attention First, Creation Always**
 
-> Working draft. ChatGPT translated the [Russian public draft](../ru/activation-strategy-v1.0.md) at `3b18aa4bf36eff107f83eb7442a1e17418a0d31c`. ChatGPT reconstructed that text on 15 December 2026 from the direction agreed in discussions. No standalone source has been verified. On 16 December 2026 the author accepted the reconstruction with the [GEO strategy](geo-strategy-v0.1.md) as the working basis. The proposed flagship stories, roles, timelines and experiments need testing. This text approves no budget, partnership or participant commitment. The [independent review of the Russian draft](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) does not cover this translation.
+> Working draft. ChatGPT translated the [Russian public draft](../ru/activation-strategy-v1.0.md) at `3b18aa4bf36eff107f83eb7442a1e17418a0d31c`. ChatGPT reconstructed that text on 15 December 2026 from the direction agreed in discussions. No standalone source has been verified. On 16 December 2026 the author accepted the reconstruction with the [GEO strategy](geo-strategy-v0.1.md) as the working basis. The proposed flagship stories, roles, timelines and experiments need testing. This text approves no budget, partnership or participant commitment. The [independent review of the Russian draft](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) does not cover this translation; see the later cross-reading in the release checklist.
 
-> Editorial addition by ChatGPT, 16 December 2026. At the author’s request, the Russian draft and this translation now include discovery through AI search and practical resources for developers. These changes in §§2, 4 and 9–11 fall outside review #4 and await independent review.
+> Editorial addition by ChatGPT, 16 December 2026. At the author’s request, the Russian draft and this translation now include discovery through AI search and practical resources for developers. These changes in §§2, 4 and 9–11 fall outside review #4; Claude Code subsequently compared both strategy texts at `a3cb11a2c6de628320c037b4f5a6f5b259199d5c`.
 
 ## 1. Purpose
 

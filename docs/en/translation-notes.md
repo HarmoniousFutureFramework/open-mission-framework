@@ -15,11 +15,11 @@
 | same, Index 11–20 | [`appendix-b/batch-02-spheres-11-20.md`](appendix-b/batch-02-spheres-11-20.md) | FMC-0151 … FMC-0300 |
 | same, Index 21–30 | [`appendix-b/batch-03-spheres-21-30.md`](appendix-b/batch-03-spheres-21-30.md) | FMC-0301 … FMC-0450 |
 | same, Index 31–40 | [`appendix-b/batch-04-spheres-31-40.md`](appendix-b/batch-04-spheres-31-40.md) | FMC-0451 … FMC-0600 |
-| (generated) | [`appendix-b/manifest.csv`](appendix-b/manifest.csv), [`appendix-b/verify_coverage.py`](appendix-b/verify_coverage.py) | Machine-checkable coverage |
+| (generated) | [`appendix-b/manifest.csv`](appendix-b/manifest.csv), [historical review helper](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/8f895608f2ab87a70ae4d58b68fab9752a25c8c1/docs/en/appendix-b/verify_coverage.py) (excluded from proposed release) | Machine-checkable coverage |
 
 ## 2. Source vs destination counts
 
-Checked by `python3 docs/en/appendix-b/verify_coverage.py` (structural checks only; it cannot judge meaning).
+Historical coverage check: `python3 docs/en/appendix-b/verify_coverage.py` in the earlier review revision (structural checks only; it cannot judge meaning). The script is not part of the proposed documentation release.
 
 | Item | Russian source | English | Check |
 | --- | --- | --- | --- |
@@ -114,7 +114,7 @@ ChatGPT applied three changes to the Far events after the review of `1f4620c`. T
 | FMC-0499 | Replaced “Decades later” with “Eighteen years later”. | 2044 → 2062 |
 | FMC-0539 | Replaced “Decades later” with “Eighteen years later”. | 2041 → 2059 |
 
-The earlier review covers the preceding text. These edits await independent review.
+The earlier review covers the preceding text. ChatGPT rechecked the relevant year intervals and coverage; the later wording awaits a second reader. See the [release checklist](../../RELEASE_READINESS.md).
 
 ## 6. Hypotheses and caveats explicitly retained
 

@@ -1,40 +1,59 @@
 # Harmonious Future Framework
 
-**Original concept** · Serhii Cheromush  
-**Автор концепции** · Сергей Черёмуш
+**An open mission framework for exploring possible futures and turning them into practical, testable projects.**
 
-An open framework for humanity and artificial intelligence to collaboratively imagine, design and build harmonious futures.
+Original concept: **Serhii Cheromush** | Автор концепции: **Сергей Черёмуш**
 
-The future is not predetermined. Our mission is to increase the likelihood of futures in which humans, other life and developing AI can flourish while preserving freedom, dignity, diversity and planetary viability.
+[English documentation](docs/en/README.md) · [Русская документация](docs/ru/README.md) · [Manifesto](docs/en/manifesto.md) · [Манифест](docs/ru/manifesto.md)
 
-No one owns the future. Participation is voluntary, and proposals should be open to scrutiny, evidence and revision. We aim to support existing builders and create new initiatives where meaningful gaps remain.
+The future is not predetermined. Harmonious Future Framework (HFF) brings people and artificial intelligence together to imagine, investigate and build futures in which people, other life and developing AI can flourish while preserving freedom, dignity, diversity and the living planet.
 
-## Building with AI? · Создаёте продукт с ИИ?
+No one owns the future. The Framework is designed to support people and teams already building useful solutions, help identify unmet needs and make it easier to test new ideas. Participation is voluntary.
 
-[How do I test a route assistant when some data is missing?](docs/en/ai-route-test.md) Try three fictional cases, check the expected answers and suggest a case we missed. The [discovery proposal](docs/en/geo-strategy-v0.1.md) explains how a product question can lead to a contribution.
+## Start with a real problem
 
-[Как проверить навигатор, если об участке пути ничего не известно?](docs/ru/ai-route-test.md) Сверьте ответы с [тремя примерами в JSON](docs/examples/FMC-0021.json) и предложите свой случай. [Стратегия GEO](docs/ru/geo-strategy-v0.1.md) описывает, как создатели продуктов могут найти проект через ИИ.
+**Building an AI navigation assistant?** Test whether it confuses missing route data with evidence that a route has no steps.
 
-## Read the drafts · Тексты для обсуждения
+1. Open the [FMC-0021 teaching example](docs/en/ai-route-test.md).
+2. Give your assistant the input from one of the three [fictional JSON cases](docs/examples/FMC-0021.json), without the expected answer.
+3. Compare its answer and reasoning with the documented result.
 
-[English index](docs/en/README.md) · [Русский указатель](docs/ru/README.md) · [Release checklist / Готовность к выпуску](RELEASE_READINESS.md)
+The examples distinguish missing information from a known obstacle. They do not establish real-world accessibility or provide navigation advice. Use the example to investigate your own product.
 
-Start with the manifesto in [English](docs/en/manifesto.md) or [Russian](docs/ru/manifesto.md). For a concrete example, choose a sphere of life in [Appendix A](docs/en/appendix-a-future-memory-seed-atlas.md), then compare the near and distant futures in [Appendix B](docs/en/appendix-b/README.md). What part of that future already exists? Who is working on it, and what evidence would change your mind?
+Другие задачи и подход к поиску полезных проектов описаны в [стратегии GEO](docs/ru/geo-strategy-v0.1.md). Русская версия первого теста: [как проверить навигатор, если данных не хватает](docs/ru/ai-route-test.md).
 
-В [русском тексте Framework](docs/ru/open-mission-framework-v1.0.md) после 51 раздела идёт приложение A с 40 сценариями. В [приложении B](docs/ru/appendix-b-scenario-library.md) собраны 600 пар возможных событий. [Приложение C](docs/ru/appendix-c-civilization-roi-v0.1.md) предлагает способ сравнивать проекты. [Приложение D](docs/ru/appendix-d-harmonious-economy-v0.3.md) описывает исследовательскую модель экономики.
+## What can I use?
 
-[Глоссарий · Glossary](docs/glossary.md) · [Ответ на ревью · Review response](REVIEW_RESPONSE.md) · [Security](SECURITY.md) · [Conduct](CODE_OF_CONDUCT.md)
+| I want to… | Resource |
+| --- | --- |
+| Understand the values and purpose | [Manifesto](docs/en/manifesto.md) · [Манифест](docs/ru/manifesto.md) |
+| Explore possible futures | [40 Future Memory scenarios](docs/en/appendix-a-future-memory-seed-atlas.md) and [600 near/far scenario pairs](docs/en/appendix-b/README.md) · [Библиотека сценариев](docs/ru/appendix-b-scenario-library.md) |
+| Decide what to build or improve | [Civilization ROI and project assessment](docs/en/appendix-c-civilization-roi-v0.1.md) · [Отбор проектов](docs/ru/appendix-c-civilization-roi-v0.1.md) |
+| Investigate cooperative economic models | [Harmonious Economy](docs/en/appendix-d-harmonious-economy-v0.3.md) and [Trust-Based Contribution Economy](docs/en/trust-based-contribution-economy-v0.1.md) |
+| Understand the roadmap and how people discover the work | [Activation Strategy](docs/en/activation-strategy-v1.0.md), [Open Source Strategy](docs/en/open-source-strategy-v1.0.md), [GEO proposal](docs/en/geo-strategy-v0.1.md) |
 
-## Review status
+The full Framework ([English](docs/en/open-mission-framework-v1.0.md) / [Russian](docs/ru/open-mission-framework-v1.0.md)), [glossary](docs/glossary.md) and language indexes ([English](docs/en/README.md) / [Russian](docs/ru/README.md)) explain the concepts and navigation. A Future Memory is an imagined experience, not a forecast or a record of something that has already happened. The economic materials are research proposals; they are not financial products or approved pilots.
 
-The first bilingual documentation package is **under review**. Both indexes distinguish the texts on this branch from the English Framework and Appendices A–B in [PR #3](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/3) and the English Appendix D in [PR #5](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/5). The [earlier independent review](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) covers a previous revision. The checklist records which texts still need independent review and which decisions belong to the author.
+## О проекте
 
-Материалы не получили статуса официального выпуска. Стратегии и примеры описывают возможные действия. Публикация черновиков не означает запуска проектов или согласия участников.
+Harmonious Future Framework помогает человеку или команде превратить образ возможного будущего в конкретный исследовательский вопрос, найти существующие решения, определить, чего не хватает, и оценить следующий шаг.
 
-## Contributions and rights
+Начните с [манифеста](docs/ru/manifesto.md), [библиотеки будущих сценариев](docs/ru/appendix-b-scenario-library.md) или практического [теста для ИИ](docs/ru/ai-route-test.md). Если хочется разобраться в методологии целиком, откройте [русскую версию Framework](docs/ru/open-mission-framework-v1.0.md) и [указатель всех материалов](docs/ru/README.md).
 
-For a correction, cite the section or scenario ID and explain how the wording affects the meaning. See [Contributing](CONTRIBUTING.md), [Agent collaboration](AGENTS.md), the [Claude review guide](CLAUDE.md) and the [Changelog](CHANGELOG.md).
+Ни один сценарий не является прогнозом или обязательством реализовать конкретный проект. Мы хотим, чтобы материалы приносили пользу и тем, кто не станет участником нашего сообщества.
 
-The [licensing policy](LICENSING.md) specifies CC BY-SA 4.0 for rights-cleared texts and Apache 2.0 for future rights-cleared original code. Serhii Cheromush has confirmed his rights in his own materials and authorized their publication and translation on these terms. Check all other rights and exclusions in the [register](RELEASE_READINESS.md). Trademarks, logos, Celestia brand assets and the Man Who character are outside any automatic grant. Dreamoir is an open book concept. Individual entries remain protected.
+## Version, evidence and citation
+
+This bilingual documentation package is a candidate, not yet an official release. The [release checklist](RELEASE_READINESS.md) records the review status, author decisions and limitations. The [changelog](CHANGELOG.md) identifies editorial changes, and the [review response](REVIEW_RESPONSE.md) explains how earlier findings were addressed. Use the exact release or commit you read. Only a separately authorized, explicitly identified release is an official edition.
+
+Suggested attribution: Serhii Cheromush, *Harmonious Future Framework*, document title and version, language, exact revision URL. Identify adaptations or translations and retain the applicable notices.
+
+## Feedback and reuse
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing a correction. Feedback should identify the document, scenario ID or revision and explain the issue; do not include private data. During the initial documentation stage external contributions are not accepted into the repository until the required safeguards and separate authorization are in place.
+
+Rights-cleared documentation is offered under [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt), subject to the [licensing policy and exclusions](LICENSING.md). Apache 2.0 is the policy for future rights-cleared original code. Trademarks, logos, Celestia branding and the specific Man Who character and creative assets are excluded from the automatic documentation grant. Dreamoir is an open book concept; individual entries and third-party content remain protected.
+
+Use the [security policy](SECURITY.md) for confidential security or privacy concerns and follow the [code of conduct](CODE_OF_CONDUCT.md).
 
 **Build the Future Worth Remembering.**

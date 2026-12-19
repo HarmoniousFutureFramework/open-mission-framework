@@ -4,13 +4,13 @@
 
 [Русский указатель](../ru/README.md) · [Project overview](../../README.md) · [Release checklist](../../RELEASE_READINESS.md)
 
-These are working drafts. Start with the [manifesto](manifesto.md) for the principles or the [Framework](open-mission-framework-v1.0.md) for the full argument. A Future Memory describes a possible experience. Its date gives the story a setting.
+These are bilingual release-candidate drafts, not an approved release. Start with the [manifesto](manifesto.md) for the principles or the [Framework](open-mission-framework-v1.0.md) for the full argument. A Future Memory describes a possible experience. Its date gives the story a setting.
 
 [Glossary](../glossary.md) · [Russian source with Appendix A](../ru/open-mission-framework-v1.0.txt) · [Response to review](../../REVIEW_RESPONSE.md)
 
 ## Read both editions
 
-The English translations from PRs #3 and #5 are now integrated into this working branch. Three edits in Appendix B follow the previous review. Each Russian link identifies the public text used for comparison.
+The English translations from PRs #3 and #5 and the follow-up amendments in PRs #6 and #8 are integrated into the working branch. Each Russian link identifies the public text used for comparison.
 
 | Work | English | Russian | Scope and status |
 | --- | --- | --- | --- |
@@ -24,10 +24,10 @@ The English translations from PRs #3 and #5 are now integrated into this working
 | Activation Strategy v1.0 | [Attention First, Creation Always](activation-strategy-v1.0.md) | [Активация](../ru/activation-strategy-v1.0.md) | 12 sections. The author accepted the reconstructed Russian draft with GEO as the working basis. |
 | Open Source Strategy v1.0 | [Open source and community](open-source-strategy-v1.0.md) | [Открытое сообщество](../ru/open-source-strategy-v1.0.md) | §§01–08. Both strategies include 16 December additions. |
 | GEO v0.1 | [AI discovery](geo-strategy-v0.1.md) | [Стратегия](../ru/geo-strategy-v0.1.md) | Two paths to participation, platforms and eight evaluation questions. |
-| FMC-0021 · example v0.1 | [Route test](ai-route-test.md) | [Проверка навигатора](../ru/ai-route-test.md) | Three [fictional JSON cases](../examples/FMC-0021.json). All new GEO drafts await independent review. |
+| FMC-0021 · example v0.1 | [Route test](ai-route-test.md) | [Проверка навигатора](../ru/ai-route-test.md) | Three [fictional JSON cases](../examples/FMC-0021.json). Claude Code cross-read the example and GEO drafts in PR #8. |
 
 ## Review and reuse
 
-ChatGPT compared Claude Code's [Framework and Appendices A–B](translation-notes.md) and [Appendix D](appendix-d-translation-notes.md) with the Russian public editions. The [#3](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/3) and [#5](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/5) discussions record the findings and follow-up checks. Claude Code's [earlier review](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) predates the English strategies, Appendix C translation and manifesto drafts. These still need independent review.
+ChatGPT compared Claude Code's [Framework and Appendices A–B](translation-notes.md) and [Appendix D](appendix-d-translation-notes.md) with the Russian public editions. The [#3](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/3) and [#5](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/5) discussions record the findings and follow-up checks. Claude Code's [earlier review](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) predates the English strategies, Appendix C translation and manifesto drafts. Subsequent cross-AI readings of the strategies (at `a3cb11a2`), Appendix C, manifesto and GEO (at `3b7cae61`, [PR #8](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/8)) are recorded in the [release checklist](../../RELEASE_READINESS.md). The later Appendix B wording and revised economic-policy passages still need a second reading where not already checked. All reviews are advisory; maintainer acceptance is pending.
 
 The proposed timelines, projects and experiments carry no authorization to start work. See the [contribution guide](../../CONTRIBUTING.md) and [licensing policy](../../LICENSING.md) before submitting or reusing material. Serhii Cheromush confirmed rights in his own material and authorized its publication and translation under CC BY-SA 4.0 with the stated exclusions. Other rights and release approval remain open.

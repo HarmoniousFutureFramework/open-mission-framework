@@ -2,9 +2,9 @@
 
 **Original Harmonious Future Framework concept** · Serhii Cheromush
 
-> **Editorial review draft** · ChatGPT applied changes following [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Independent review of this revision is pending. [CC BY-SA 4.0 for author-controlled material and exclusions](../../LICENSING.md).
+> **Editorial review draft** · ChatGPT applied changes following [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Cross-AI review of the earlier bilingual revision is recorded in the [release checklist](../../RELEASE_READINESS.md); later edits and maintainer acceptance remain subject to review. [CC BY-SA 4.0 for author-controlled material and exclusions](../../LICENSING.md).
 
-> ChatGPT translated the [Russian public edition of v0.1](../ru/appendix-c-civilization-roi-v0.1.md) at `f12f2fadef44496f91ca5de9aa7c7313dd14c9f1`, with the paired editorial addition in §30 below. That edition preserves the content, updates an outdated reference in §41 and reconstructs the CROI table from a text export. Rankings and project recommendations are working hypotheses and carry no commitment. [Review #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) raised questions about reproducibility and the reference in §41. The author confirmed the separate portfolio in §41 on 16 December 2026. This English draft awaits independent review.
+> ChatGPT translated the [Russian public edition of v0.1](../ru/appendix-c-civilization-roi-v0.1.md) at `f12f2fadef44496f91ca5de9aa7c7313dd14c9f1`, with the paired editorial addition in §30 below. That edition preserves the content, updates an outdated reference in §41 and reconstructs the CROI table from a text export. Rankings and project recommendations are working hypotheses and carry no commitment. [Review #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) raised questions about reproducibility and the reference in §41. The author confirmed the separate portfolio in §41 on 16 December 2026. Claude Code compared all 43 sections with the Russian edition at `3b7cae616822c280c0fa76cbce86582befde60dd`; PR #8 mirrors two editorial limitations in Russian.
 
 From Future Memory to High-Leverage Projects
 

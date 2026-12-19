@@ -4,11 +4,11 @@ HARMONIOUS FUTURE MISSION / COMMUNITY STRATEGY
 
 **Original Harmonious Future Framework concept** · Serhii Cheromush
 
-> **Editorial review draft v1.0.1** · ChatGPT applied changes following [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Independent review of this revision is pending. [CC BY-SA 4.0 for author-controlled material and exclusions](../../LICENSING.md).
+> **Editorial review draft v1.0.1** · ChatGPT applied changes following [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Cross-AI review of the earlier bilingual revision is recorded in the [release checklist](../../RELEASE_READINESS.md); later edits and maintainer acceptance remain subject to review. [CC BY-SA 4.0 for author-controlled material and exclusions](../../LICENSING.md).
 
-> Draft English translation by ChatGPT of the [Russian public edition](../ru/open-source-strategy-v1.0.md) at `f12f2fadef44496f91ca5de9aa7c7313dd14c9f1`. The source is v1.0 of 12 December 2026. The public edition of 15 December updates the repository, licensing, publication boundaries and relationship to Attention First, Creation Always. The original remains unchanged. A full comparison with the separate Activation Strategy v1.0 is pending. Partnerships, targets and pilots are proposals. [Review #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) covers the Russian edition. This translation awaits independent review.
+> Draft English translation by ChatGPT of the [Russian public edition](../ru/open-source-strategy-v1.0.md) at `f12f2fadef44496f91ca5de9aa7c7313dd14c9f1`. The source is v1.0 of 12 December 2026. The public edition of 15 December updates the repository, licensing, publication boundaries and relationship to Attention First, Creation Always. The original remains unchanged. The public schedule and scope were aligned with the Activation Strategy; both bilingual strategies were subsequently cross-read. Partnerships, targets and pilots are proposals. [Review #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) covers the Russian edition. See the later cross-reading in the release checklist.
 
-> Editorial addition by ChatGPT, 16 December 2026. At the author’s request, the Russian draft and this translation now include discovery through AI search and practical resources for developers. These changes in §§02 and 08 fall outside review #4 and await independent review.
+> Editorial addition by ChatGPT, 16 December 2026. At the author’s request, the Russian draft and this translation now include discovery through AI search and practical resources for developers. These changes in §§02 and 08 fall outside review #4; Claude Code subsequently compared both strategy texts at `a3cb11a2c6de628320c037b4f5a6f5b259199d5c`.
 
 Source v1.0 (12 December 2026) · Public edition v1.0.1 · EN
 
