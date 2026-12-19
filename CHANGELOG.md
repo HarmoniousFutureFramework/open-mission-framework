@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+### 19 December 2026 · English-first localization
+
+- At the maintainer's request, ChatGPT separated the English and Russian project overviews, documentation indexes, glossary and licensing-policy explanation. English is the default language for public navigation and repository communication; the Russian edition remains complete and accessible through language links. Official license texts, rights scope, original documents, scenario narratives, numerical examples, IDs and versioned Framework documents are unchanged.
+- Preserved the previous language indexes and their bilingual source mappings, editorial notes and review statements as historical snapshots under [English editorial history](docs/en/editorial-history.md) and [Russian editorial history](docs/ru/editorial-history.md). Earlier audit and translation notes remain evidence, including source-language quotations. No new release or promotion is authorized by this change.
+
 ### 19 December 2026 · Release candidate preparation
 
 - Updated the overview and bilingual indexes for the integrated translations and review evidence, distinguishing earlier cross-AI readings from later unreviewed wording and maintainer acceptance. The original narratives, numerical examples, scenario IDs and years are unchanged.
