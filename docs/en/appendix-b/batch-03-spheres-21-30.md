@@ -2,7 +2,7 @@
 English translation (draft; content independently reviewed by ChatGPT in PR #3, see translation-notes.md §5d; not approved, not a release)
 Source: docs/ru/appendix-b-scenario-library.md, section 3, Index 21–30 (FMC-0301 … FMC-0450)
 Source commit: 312a07da0506b75f9ed1ecfcd6948047396be129 (branch docs/framework-foundation)
-Translator: Claude Code (AI). Coverage is machine-checked by docs/en/appendix-b/verify_coverage.py
+Translator: Claude Code (AI). Coverage checked against the manifest; historical review helper excluded from the proposed release (see README.md).
 FMC IDs, years and order are copied from the source unchanged. Proper names such as Celestia are kept as source canon.
 -->
 

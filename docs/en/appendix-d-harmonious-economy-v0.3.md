@@ -2,13 +2,13 @@
 
 **Original Harmonious Future Framework concept** · Serhii Cheromush
 
-> **Editorial review draft** · ChatGPT applied changes following [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Independent review of this revision is pending. [CC BY-SA 4.0 for author-controlled material and exclusions](../../LICENSING.md).
+> **Editorial review draft** · ChatGPT applied changes following [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Earlier translation review is recorded in [PR #5](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/5); Claude Code subsequently cross-read the later paired economic-policy amendments in [PR #9 review](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/9#pullrequestreview-6423092857) at `a6253d9`. Maintainer acceptance remains pending. [CC BY-SA 4.0 for author-controlled material and exclusions](../../LICENSING.md).
 
 > **Scope confirmed on 16 December 2026.** Harmonious Economy and Trust-Based Contribution Economy remain research topics. Neither carries an implementation commitment for the first phase.
 
 > **English translation** of the [Russian public edition v0.3](../ru/appendix-d-harmonious-economy-v0.3.md) (`docs/ru/appendix-d-harmonious-economy-v0.3.md`, branch `docs/framework-foundation`). Translator: Claude Code (AI). The earlier translation review predates the editorial revisions below. The Russian edition remains authoritative; where the two differ, the Russian text prevails. Translator's choices and open questions are recorded in [appendix-d-translation-notes.md](appendix-d-translation-notes.md).
 >
-> Note carried over from the Russian edition: Public edition v0.3 of 29 November 2026. The source document is kept in Google Drive unchanged. Tables were restored from their text representation, the version label in the footer was corrected, and internal links were replaced with public links or with notices that no public version is available. All proposed experiments, financial illustrations and architectural links are hypotheses, not commitments. No independent review has been carried out.
+> Note carried over from the Russian edition: Public edition v0.3 of 29 November 2026. The source document is kept in Google Drive unchanged. Tables were restored from their text representation, the version label in the footer was corrected, and internal links were replaced with public links or with notices that no public version is available. All proposed experiments, financial illustrations and architectural links are hypotheses, not commitments. Claude Code (AI) reviewed the earlier Russian edition in PR #4; ChatGPT (AI) reviewed the earlier English translation in PR #5. These reviews do not certify the revised economic model.
 
 HARMONIOUS FUTURE MISSION  /  APPENDIX D
 

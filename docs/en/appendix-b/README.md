@@ -38,7 +38,7 @@ The scenarios here:
 
 The public edition preserves all **FMC codes, years and scenario order**. The note below identifies the changes to the original wording. Some scenarios contain names and images from the original creative universe, including Celestia. Their presence reflects the origin of the matrix and **does not mean** that the Open Mission Framework belongs to the corresponding project, requires its implementation or gives it priority.
 
-> **Editorial changes.** On 15 December 2026 the maintainer corrected FMC-0598 to “18 years later”. On 16 December the maintainer clarified that FMC-0020 refers to personal AI companions who help people navigate and confirmed the 18-year intervals in FMC-0499 (2044 → 2062) and FMC-0539 (2041 → 2059). ChatGPT applied the latter three edits after the review recorded in §5d of the [translation notes](../translation-notes.md). They await a second reading.
+> **Editorial changes.** On 15 December 2026 the maintainer corrected FMC-0598 to “18 years later”. On 16 December the maintainer clarified that FMC-0020 refers to personal AI companions who help people navigate and confirmed the 18-year intervals in FMC-0499 (2044 → 2062) and FMC-0539 (2041 → 2059). ChatGPT applied the latter three edits after the review recorded in §5d of the [translation notes](../translation-notes.md). ChatGPT self-checked the year consistency of the three 18-year intervals at `a3cb11a2`. Claude Code subsequently cross-read all four corrected entries at `a6253d9c07cdb12873c0110faef7bab236416fb0` ([PR #9 review](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/9#pullrequestreview-6423092857)). Maintainer acceptance remains pending.
 
 ---
 
@@ -127,11 +127,7 @@ Sphere index (titles as used in the source's Appendix B headings):
 | 39 | Play, sport, adventure and free time | 04 |
 | 40 | Divine: awe, meaning and the inner journey | 04 |
 
-**Coverage manifest:** [manifest.csv](manifest.csv) lists all 600 FMC IDs with sphere index, Near year, Far year and the English file that holds each one. It is generated from the Russian source and checked by [verify_coverage.py](verify_coverage.py):
-
-```
-python3 docs/en/appendix-b/verify_coverage.py
-```
+**Coverage manifest:** [manifest.csv](manifest.csv) lists all 600 FMC IDs with sphere index, Near year, Far year and the English file that holds each one. It was generated from the Russian source and checked with the historical [review helper](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/8f895608f2ab87a70ae4d58b68fab9752a25c8c1/docs/en/appendix-b/verify_coverage.py). The helper is retained in the earlier review revision, outside the proposed documentation release; see the [release checklist](../../../RELEASE_READINESS.md).
 
 ---
 

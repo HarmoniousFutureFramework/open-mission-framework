@@ -4,7 +4,7 @@
 
 **Стратегия GEO v0.1 · 16 декабря 2026 года · [English](../en/geo-strategy-v0.1.md)**
 
-> Редакционное предложение ChatGPT по запросу автора к [Activation Strategy](activation-strategy-v1.0.md) и [Open Source Strategy](open-source-strategy-v1.0.md). Независимая проверка и решение о выпуске впереди. Площадки, сроки и тесты предложены для обсуждения. Данных об эффективности пока нет.
+> Редакционное предложение ChatGPT по запросу автора к [Activation Strategy](activation-strategy-v1.0.md) и [Open Source Strategy](open-source-strategy-v1.0.md). Claude Code сверил обе редакции и пример на ревизии `3b7cae616822c280c0fa76cbce86582befde60dd`; решение о выпуске впереди. Площадки, сроки и тесты предложены для обсуждения. В этой стратегии нет подтверждённых результатов эффективности.
 
 ## С чего начинается знакомство
 

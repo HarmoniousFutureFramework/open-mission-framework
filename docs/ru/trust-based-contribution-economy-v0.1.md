@@ -2,7 +2,7 @@
 
 **Автор концепции Harmonious Future Framework** · Сергей Черёмуш
 
-> **Редакционная версия для ревью** · ChatGPT внёс уточнения по замечаниям [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Независимая проверка этой версии ещё предстоит. [CC BY-SA 4.0 для авторских материалов и исключения](../../LICENSING.md).
+> **Редакционная версия для ревью** · ChatGPT внёс уточнения по замечаниям [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Claude Code сверил поздние двуязычные уточнения в [ревью PR #9](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/9#pullrequestreview-6423092857) на `a6253d9`. Утверждение автором ещё предстоит. [CC BY-SA 4.0 для авторских материалов и исключения](../../LICENSING.md).
 
 > Публичная редакция v0.1. Исходный документ сохранён без изменений. Внутренние ссылки заменены ссылками на публичные редакции или пометкой об отсутствии публичной версии. Внутреннее указание о согласовании разработки обобщено. Все пилоты остаются предложениями. Компании не принимали обязательств в рамках этого документа. Claude Code (ИИ) сверил русскую и английскую редакции на `19fc9b8`. См. [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4).
 

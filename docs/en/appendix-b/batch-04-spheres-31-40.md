@@ -1,8 +1,8 @@
 <!--
-Draft English translation. See translation-notes.md §§5d–5e for the earlier review and subsequent edits by ChatGPT to FMC-0499 and FMC-0539. These edits await independent review.
+Draft English translation. See translation-notes.md §§5d–5e for the earlier review and subsequent edits by ChatGPT to FMC-0499 and FMC-0539. Claude Code subsequently cross-read the corrected entries at `a6253d9` in PR #9; see translation-notes.md §5e. Maintainer acceptance remains pending.
 Source: docs/ru/appendix-b-scenario-library.md, section 3, Index 31–40 (FMC-0451 … FMC-0600)
 Source commit: 312a07da0506b75f9ed1ecfcd6948047396be129 (branch docs/framework-foundation)
-Translator: Claude Code (AI). Coverage is machine-checked by docs/en/appendix-b/verify_coverage.py
+Translator: Claude Code (AI). Coverage checked against the manifest; historical review helper excluded from the proposed release (see README.md).
 FMC IDs, years and order are copied from the source unchanged. Proper names such as Celestia are kept as source canon.
 FMC-0598: Far text follows the maintainer's editorial correction ("Eighteen years later"), now also applied to the Russian source on docs/framework-foundation; see translation-notes.md §5.
 -->
