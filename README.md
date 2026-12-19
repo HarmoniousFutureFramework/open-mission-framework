@@ -10,6 +10,8 @@ The future is not predetermined. Harmonious Future Framework (HFF) brings people
 
 No one owns the future. The Framework is designed to support people and teams already building useful solutions, help identify unmet needs and make it easier to test new ideas. Participation is voluntary.
 
+Harmonious Future Framework helps a person or team turn a vision of a possible future into a concrete research question, find existing solutions, identify what is missing and evaluate the next step.
+
 ## Start with a real problem
 
 **Building an AI navigation assistant?** Test whether it confuses missing route data with evidence that a route has no steps.
@@ -32,7 +34,7 @@ Other research questions and approaches to finding useful projects are described
 | Investigate cooperative economic models | [Harmonious Economy](docs/en/appendix-d-harmonious-economy-v0.3.md) and [Trust-Based Contribution Economy](docs/en/trust-based-contribution-economy-v0.1.md) |
 | Understand the roadmap and how people discover the work | [Activation Strategy](docs/en/activation-strategy-v1.0.md), [Open Source Strategy](docs/en/open-source-strategy-v1.0.md), [GEO proposal](docs/en/geo-strategy-v0.1.md) |
 
-Read the [full Framework](docs/en/open-mission-framework-v1.0.md), [glossary](docs/en/glossary.md) and [documentation index](docs/en/README.md). A Future Memory is an imagined experience, not a forecast or a record of something that has already happened. The economic materials are research proposals; they are not financial products or approved pilots. We want the materials to be useful even to people who do not join the community.
+Read the [full Framework](docs/en/open-mission-framework-v1.0.md), [glossary](docs/en/glossary.md) and [documentation index](docs/en/README.md). A Future Memory is an imagined experience, not a forecast or a record of something that has already happened. No scenario constitutes a commitment to implement a specific project. Plans, examples and timelines create no commitments. The economic materials are research proposals; they are not financial products or approved pilots. We want the materials to be useful even to people who do not join the community.
 
 ## Version, evidence and citation
 
