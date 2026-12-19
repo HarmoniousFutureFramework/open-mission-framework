@@ -51,3 +51,7 @@ Rights-cleared documentation is offered under [CC BY-SA 4.0](LICENSES/CC-BY-SA-4
 Use the [security policy](SECURITY.md) for confidential security or privacy concerns and follow the [code of conduct](CODE_OF_CONDUCT.md).
 
 **Build the Future Worth Remembering.**
+
+## AI-readable documentation
+
+For direct access to the fixed v1.0.0 sources, use the [AI source index](llms.txt), the [English reading corpus](docs/llms-full.txt), the [Russian reading corpus](docs/llms-full-ru.txt), and the [53-file manifest](docs/ai-access/v1.0.0/manifest.json). The [static documentation entry point](docs/index.html) is prepared for separate Pages deployment; the source release is unchanged.

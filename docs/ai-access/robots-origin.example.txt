@@ -1,0 +1,5 @@
+# EXAMPLE ONLY. Apply at the verified origin root only after reviewing other sites on that origin.
+# No extra model-training permission is granted by this file.
+# Google-Extended preferences combine some grounding and training; decide separately.
+# For the project site, reference the sitemap in Search Console.
+Sitemap: https://harmoniousfutureframework.github.io/open-mission-framework/sitemap.xml

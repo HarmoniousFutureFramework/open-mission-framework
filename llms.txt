@@ -1,0 +1,67 @@
+# Harmonious Future Framework
+
+> Open bilingual documentation for exploring possible futures and turning them into testable projects. Original concept: Serhii Cheromush. Official reference: https://github.com/HarmoniousFutureFramework/open-mission-framework/releases/tag/v1.0.0. Source commit: aa5e063270464a6c6b6502a29ee84040c587bd99.
+
+This is a reading mirror of the official documentation release v1.0.0, not a new edition. Some source files retain pre-release status and advisory review notes; the separately published release establishes official version status. Independent human peer review is not claimed. Scenarios are imagined possibilities, not forecasts; examples and timelines create no commitments. Rights-cleared documentation only is CC BY-SA 4.0; agreed exclusions and third-party rights remain in effect. Apache 2.0 is the policy for future separately cleared original code, not a blanket grant. No model retrieval or citation is guaranteed.
+
+The following direct raw links point to the immutable source commit. The proposed Pages mirror and combined corpora require separate deployment approval. No downstream AI service is required to fetch nested links automatically.
+
+## English edition
+- [Project overview](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/README.md)
+- [Manifesto · 12 principles](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/manifesto.md)
+- [Open Mission Framework v1.0](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/open-mission-framework-v1.0.md)
+- [Appendix A · 40 Future Memory scenarios](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-a-future-memory-seed-atlas.md)
+- [Appendix B · 600 scenario pairs: index](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/README.md)
+- [Appendix B · Spheres 01–10](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/batch-01-spheres-01-10.md)
+- [Appendix B · Spheres 11–20](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/batch-02-spheres-11-20.md)
+- [Appendix B · Spheres 21–30](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/batch-03-spheres-21-30.md)
+- [Appendix B · Spheres 31–40](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/batch-04-spheres-31-40.md)
+- [Appendix C · Civilization ROI v0.1](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-c-civilization-roi-v0.1.md)
+- [Appendix D · Harmonious Economy v0.3](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-d-harmonious-economy-v0.3.md)
+- [Trust-Based Contribution Economy v0.1](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/trust-based-contribution-economy-v0.1.md)
+- [Activation Strategy v1.0](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/activation-strategy-v1.0.md)
+- [Open Source Strategy v1.0](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/open-source-strategy-v1.0.md)
+- [GEO strategy v0.1](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/geo-strategy-v0.1.md)
+- [FMC-0021 · Teaching example](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/ai-route-test.md)
+- [Glossary](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/glossary.md)
+- [Licensing policy and exclusions](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/LICENSING.md)
+- [Original documentation index](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/README.md)
+- [Editorial history](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/editorial-history.md)
+- [Translation notes](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/translation-notes.md)
+- [Appendix D translation notes](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-d-translation-notes.md)
+
+## Russian edition
+- [О проекте](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/README.ru.md)
+- [Манифест · 12 принципов](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/manifesto.md)
+- [Open Mission Framework v1.0 и приложение A · 40 сценариев](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/open-mission-framework-v1.0.md)
+- [Приложение B · 600 пар сценариев](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/appendix-b-scenario-library.md)
+- [Приложение C · Цивилизационная отдача v0.1](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/appendix-c-civilization-roi-v0.1.md)
+- [Приложение D · Гармоничная экономика v0.3](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/appendix-d-harmonious-economy-v0.3.md)
+- [Экономика вклада на основе доверия v0.1](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/trust-based-contribution-economy-v0.1.md)
+- [Стратегия активации v1.0](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/activation-strategy-v1.0.md)
+- [Стратегия открытого исходного кода v1.0](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/open-source-strategy-v1.0.md)
+- [GEO-стратегия v0.1](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/geo-strategy-v0.1.md)
+- [FMC-0021 · Учебный пример](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/ai-route-test.md)
+- [Глоссарий](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/glossary.md)
+- [Лицензионная политика и исключения](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/licensing.md)
+- [Исходный указатель](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/README.md)
+- [Редакционная история](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/editorial-history.md)
+
+## Source data and license texts
+- [docs/examples/FMC-0021.json](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/examples/FMC-0021.json)
+- [docs/en/appendix-b/manifest.csv](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/manifest.csv)
+- [docs/ru/open-mission-framework-v1.0.txt](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/open-mission-framework-v1.0.txt)
+- [LICENSING.md](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/LICENSING.md)
+- [LICENSES/CC-BY-SA-4.0.txt](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/LICENSES/CC-BY-SA-4.0.txt)
+- [LICENSES/Apache-2.0.txt](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/LICENSES/Apache-2.0.txt)
+- [RELEASE_READINESS.md](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/RELEASE_READINESS.md)
+- [REVIEW_RESPONSE.md](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/REVIEW_RESPONSE.md)
+- [CHANGELOG.md](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/CHANGELOG.md)
+- [CONTRIBUTING.md](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/CONTRIBUTING.md)
+- [SECURITY.md](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/SECURITY.md)
+- [CODE_OF_CONDUCT.md](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/CODE_OF_CONDUCT.md)
+
+## Proposed public reading mirror (available only after deployment)
+- [English reading corpus](https://harmoniousfutureframework.github.io/open-mission-framework/llms-full.txt)
+- [Russian reading corpus](https://harmoniousfutureframework.github.io/open-mission-framework/llms-full-ru.txt)
+- [Full 53-file manifest](https://harmoniousfutureframework.github.io/open-mission-framework/ai-access/v1.0.0/manifest.json)

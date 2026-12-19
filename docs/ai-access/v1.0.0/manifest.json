@@ -1,0 +1,435 @@
+{
+  "project": "Harmonious Future Framework",
+  "source_release": "v1.0.0",
+  "source_commit": "aa5e063270464a6c6b6502a29ee84040c587bd99",
+  "release_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/releases/tag/v1.0.0",
+  "file_count": 53,
+  "license_policy": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/LICENSING.md",
+  "scope": "Inventory of the complete published release; not a license grant. Combined language corpora contain reader-facing texts and selected evidence, not operational instruction files or the official license text bodies.",
+  "files": [
+    {
+      "path": ".github/CODEOWNERS",
+      "bytes": 287,
+      "sha256": "77d64c7d0d2b2b0464a5c01d5786ee236543f77dd0c84ffc151cca4b9e00feba",
+      "git_blob_sha1": "d4c20e9f928587e02d4b24b666e902b9a47fa7f5",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/.github/CODEOWNERS",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/.github/CODEOWNERS"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "bytes": 719,
+      "sha256": "2b8a300390ed250d03af68289651accbd3fe640c0c80b4a14f9ef852eae421f2",
+      "git_blob_sha1": "6b4cc4f2c2e9cf394051fbb04ff3a7ac0043cfd3",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/.github/pull_request_template.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/.github/pull_request_template.md"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 3268,
+      "sha256": "6e402c9586d30166f8e78ddfbc899b6b460cc44936de8b0d4de19927bf4fe78c",
+      "git_blob_sha1": "38f20e5d5cabaeeed90fbd472759bd3b863c2091",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/AGENTS.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/AGENTS.md"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 11068,
+      "sha256": "d0571637df465bf33c6f9e1e2adee283ff9022ccd61973794b3602e63763ae9a",
+      "git_blob_sha1": "d7f013454421bac7983af7d4cf395f5876a889aa",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/CHANGELOG.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/CHANGELOG.md"
+    },
+    {
+      "path": "CLAUDE.md",
+      "bytes": 454,
+      "sha256": "8d848078b68f4fd773dbf5fbed3729fecfcd0d83257f1d5017d4c0a5ee83b3d0",
+      "git_blob_sha1": "e0a0a4f22688026621ee12f63aba3317a4c23964",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/CLAUDE.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/CLAUDE.md"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "bytes": 614,
+      "sha256": "961eac0bd19eb07df4b0287fb09927a619a1e8f4b9cd2e172b1593c2c9e181c0",
+      "git_blob_sha1": "5a7abc7fe5e8fdd37c8404cd4598687c1a1402a0",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/CODE_OF_CONDUCT.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/CODE_OF_CONDUCT.md"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 4663,
+      "sha256": "f5d87357c19e68a03d2eb35155528c192b0a8329505ab0bfb8f0b171fd1d0352",
+      "git_blob_sha1": "e0714595bacf966d973aa9cad4f4ecc1902f8b6a",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/CONTRIBUTING.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/CONTRIBUTING.md"
+    },
+    {
+      "path": "LICENSES/Apache-2.0.txt",
+      "bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+      "git_blob_sha1": "137069b823873b8bcf42979bcf8e9371052d26a2",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/LICENSES/Apache-2.0.txt",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/LICENSES/Apache-2.0.txt"
+    },
+    {
+      "path": "LICENSES/CC-BY-SA-4.0.txt",
+      "bytes": 18375,
+      "sha256": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+      "git_blob_sha1": "835a6836b385fa068fdd625685548845cda60c2f",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/LICENSES/CC-BY-SA-4.0.txt",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/LICENSES/CC-BY-SA-4.0.txt"
+    },
+    {
+      "path": "LICENSING.md",
+      "bytes": 4848,
+      "sha256": "0826e70b53430d185e6aa465c21319a0eab24c72039cd58a4b447c724ff14530",
+      "git_blob_sha1": "48f03c61e8939d9595db71a1f1cffa58bf9d3b24",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/LICENSING.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/LICENSING.md"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4884,
+      "sha256": "61e28efc05f05964b21a26b3752269d455a27db67d8d1fddd9dba7b939175de9",
+      "git_blob_sha1": "73e6fa0028a71cb83690745d117380e3df15ceb8",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/README.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/README.md"
+    },
+    {
+      "path": "README.ru.md",
+      "bytes": 8946,
+      "sha256": "0736aefd42f3f52417d2d4d85697b1510b78ad565d2cf2515c2c6278896edacb",
+      "git_blob_sha1": "f87393003d58ec8c7e0a750fc032a882f38fe65d",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/README.ru.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/README.ru.md"
+    },
+    {
+      "path": "RELEASE_READINESS.md",
+      "bytes": 26381,
+      "sha256": "8bf872164f09a448bdba149832cc64e1825ff19a3cc82bbd089f5d955af60ab6",
+      "git_blob_sha1": "2a5a35fa7f6d9c93b072313434ddc0317918996e",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/RELEASE_READINESS.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/RELEASE_READINESS.md"
+    },
+    {
+      "path": "REVIEW_RESPONSE.md",
+      "bytes": 9107,
+      "sha256": "40cf65264c252f042d0d77fd3a5ccf244ee9456b60be655695c7f98b92bc63fa",
+      "git_blob_sha1": "3042a8b43d6fcb335a1317a6c53005258d80ec37",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/REVIEW_RESPONSE.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/REVIEW_RESPONSE.md"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 3302,
+      "sha256": "4276ccb4cb33b8534a522de7373028b7bb1ca6f88a5cb646911d4725dae079ee",
+      "git_blob_sha1": "839a44cadb1961a6fbead7640ad04181db0b72fd",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/SECURITY.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/SECURITY.md"
+    },
+    {
+      "path": "docs/en/README.md",
+      "bytes": 3172,
+      "sha256": "42331c62e55c7fd187ab7647d64a9b4782024377eefed0c9decd49277e7923d8",
+      "git_blob_sha1": "57851c65c10ea95237f722c4aefb42d2766a19e7",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/README.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/README.md"
+    },
+    {
+      "path": "docs/en/activation-strategy-v1.0.md",
+      "bytes": 13247,
+      "sha256": "c066b96c779685ec3f300bf45432acaa823ec0ddfe1052ad8dc4aa26a36f9e6a",
+      "git_blob_sha1": "4550fa98eed621297d06472b7799dee7a42ab6f0",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/activation-strategy-v1.0.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/activation-strategy-v1.0.md"
+    },
+    {
+      "path": "docs/en/ai-route-test.md",
+      "bytes": 3596,
+      "sha256": "44c16bf674ff07af3a45273094c033d8005992d2be448880e0dda702a7f825fe",
+      "git_blob_sha1": "82aad662cdfbeab3e689b897ccb979783513f161",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/ai-route-test.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/ai-route-test.md"
+    },
+    {
+      "path": "docs/en/appendix-a-future-memory-seed-atlas.md",
+      "bytes": 29426,
+      "sha256": "27be87a599f6a54c0ce99ddb5b1f8512428a6a9ca657bbff44bcd6af900a9182",
+      "git_blob_sha1": "e2635cbfa9ed939b700d52b129570b22e6874754",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-a-future-memory-seed-atlas.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-a-future-memory-seed-atlas.md"
+    },
+    {
+      "path": "docs/en/appendix-b/README.md",
+      "bytes": 9084,
+      "sha256": "5a02bd700b871943b44deab343f9afc5d7e2a26801891ef20d88f60e6e1ab941",
+      "git_blob_sha1": "6a3f1bc7cadd87a3caaee5a065703feb185030fd",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/README.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/README.md"
+    },
+    {
+      "path": "docs/en/appendix-b/batch-01-spheres-01-10.md",
+      "bytes": 26062,
+      "sha256": "ce54cc30bfcc6121371f8630b3429eca36ed9a3d35df6be8aa97a7c0e1987573",
+      "git_blob_sha1": "4f14b4d9e525a1386d00104bf3b4607ead2228c2",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/batch-01-spheres-01-10.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/batch-01-spheres-01-10.md"
+    },
+    {
+      "path": "docs/en/appendix-b/batch-02-spheres-11-20.md",
+      "bytes": 25649,
+      "sha256": "362cc1aa090b80ec503705ab05b94e439b13fdacfe3139ff9314505e7f6d595d",
+      "git_blob_sha1": "b372fb874678d279dceb3c2993fa0b57925e2e05",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/batch-02-spheres-11-20.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/batch-02-spheres-11-20.md"
+    },
+    {
+      "path": "docs/en/appendix-b/batch-03-spheres-21-30.md",
+      "bytes": 26829,
+      "sha256": "31f45a193396f0feef294e59485e1f8bee303fd77269ef24acea7c7dc36e4927",
+      "git_blob_sha1": "daace6d478c7b87d6da011125501e467e269b6d8",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/batch-03-spheres-21-30.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/batch-03-spheres-21-30.md"
+    },
+    {
+      "path": "docs/en/appendix-b/batch-04-spheres-31-40.md",
+      "bytes": 27039,
+      "sha256": "7e278cc4ed3929bf880d22d68be4ce8da3602704ffcb9942b987ecd639956817",
+      "git_blob_sha1": "c461aa78ce7ae29b9dd3ab0b16da9432541837a7",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/batch-04-spheres-31-40.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/batch-04-spheres-31-40.md"
+    },
+    {
+      "path": "docs/en/appendix-b/manifest.csv",
+      "bytes": 35447,
+      "sha256": "4e4c014891ef754c2ab95cd0edeb7d823745a1b8b84c07bfae9a9c3404b8af48",
+      "git_blob_sha1": "3d996e72d9b71d5ff7a66757b019120aefefa96e",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/manifest.csv",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/manifest.csv"
+    },
+    {
+      "path": "docs/en/appendix-c-civilization-roi-v0.1.md",
+      "bytes": 35170,
+      "sha256": "40bbdea2901132a43fc88a9bb1cbd5b8fca1fecd2b7cc67e1eeb00ba0bc340dd",
+      "git_blob_sha1": "6de039470692f0fb4a8240c2e2a0967e5ab6c36a",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-c-civilization-roi-v0.1.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-c-civilization-roi-v0.1.md"
+    },
+    {
+      "path": "docs/en/appendix-d-harmonious-economy-v0.3.md",
+      "bytes": 85284,
+      "sha256": "5463371cf74399f184ba6b685c1ceca3288228c569b45e4d3d9912e84a8a92de",
+      "git_blob_sha1": "677afc84ce62e7935900d6bff758b0f18122563f",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-d-harmonious-economy-v0.3.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-d-harmonious-economy-v0.3.md"
+    },
+    {
+      "path": "docs/en/appendix-d-translation-notes.md",
+      "bytes": 16137,
+      "sha256": "7a7131a4cf9b16f54714bf67c2b26ca7b2c2987502011bda0b876d7b3018b1e8",
+      "git_blob_sha1": "77f43c5bede8a5510402a5d453fa7606fc4c678a",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-d-translation-notes.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-d-translation-notes.md"
+    },
+    {
+      "path": "docs/en/editorial-history.md",
+      "bytes": 5690,
+      "sha256": "9d288653c13131c50674be6f5cb74b5bf76adf9cf5b30aa16bb09e3db9a586be",
+      "git_blob_sha1": "e3766942e2b05b87cd8304b137fc5c235dcd15ea",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/editorial-history.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/editorial-history.md"
+    },
+    {
+      "path": "docs/en/geo-strategy-v0.1.md",
+      "bytes": 10054,
+      "sha256": "2dc9f36ef02a747e6d2b2c7e9dc8b83e2f05b7812a1ede8d907f05ffa760504e",
+      "git_blob_sha1": "42063a84d53e399310809d9bb4245a69a975ee9c",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/geo-strategy-v0.1.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/geo-strategy-v0.1.md"
+    },
+    {
+      "path": "docs/en/glossary.md",
+      "bytes": 1235,
+      "sha256": "bc262683e4ece4494daef47aa1f404f6b5802aea3692f9800f911947d845d9c7",
+      "git_blob_sha1": "a492c45c9508459fa0a3fda8710b287a70ed33b6",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/glossary.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/glossary.md"
+    },
+    {
+      "path": "docs/en/manifesto.md",
+      "bytes": 3150,
+      "sha256": "1a051558ea484acb7bd9dce3f50141914e3773f467af05102bd98b03aa6eaf70",
+      "git_blob_sha1": "8b5bf7c23a1f286e9532bba240df978f85b7ac53",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/manifesto.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/manifesto.md"
+    },
+    {
+      "path": "docs/en/open-mission-framework-v1.0.md",
+      "bytes": 31639,
+      "sha256": "35c13b03e4bff03225f328b8e3fe39056f7d21fba883117769225d910673e95c",
+      "git_blob_sha1": "89f5bd61af342bf835868a18376fb8e63acaebd5",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/open-mission-framework-v1.0.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/open-mission-framework-v1.0.md"
+    },
+    {
+      "path": "docs/en/open-source-strategy-v1.0.md",
+      "bytes": 17520,
+      "sha256": "35198bed9da19c8f6451962e33b1d81b8256839035850e4dcff98e5d6c004e4d",
+      "git_blob_sha1": "3015b3de96b39b04dd77597f6009d3495f5ff589",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/open-source-strategy-v1.0.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/open-source-strategy-v1.0.md"
+    },
+    {
+      "path": "docs/en/translation-notes.md",
+      "bytes": 16029,
+      "sha256": "ba6aee0b42157e161f44e68190af057081379e54535821547b810e6bd02500ab",
+      "git_blob_sha1": "8c093961e84667f519bc69cb02647a9fde7ee993",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/translation-notes.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/translation-notes.md"
+    },
+    {
+      "path": "docs/en/trust-based-contribution-economy-v0.1.md",
+      "bytes": 16595,
+      "sha256": "fc978dac70776a56b2405b1f175a148d7d0b94f5b01fdbd836ab78433428b9ec",
+      "git_blob_sha1": "c7507e160a06ab2c0094ab30805e19d644c6bf30",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/trust-based-contribution-economy-v0.1.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/trust-based-contribution-economy-v0.1.md"
+    },
+    {
+      "path": "docs/examples/FMC-0021.json",
+      "bytes": 385,
+      "sha256": "87220593dbdbacce0c228d66a82c901166960bd9f86628bfb891d9fb2e3aa610",
+      "git_blob_sha1": "a33e8905630fb0d6c92d7a6031697f1c120e335d",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/examples/FMC-0021.json",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/examples/FMC-0021.json"
+    },
+    {
+      "path": "docs/glossary.md",
+      "bytes": 277,
+      "sha256": "7e0b2d2c964924402617bd55ead483641a929f91a94d1bb0a8ff55046225ddf7",
+      "git_blob_sha1": "5be50176da56d5486470f1866515978789c7940c",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/glossary.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/glossary.md"
+    },
+    {
+      "path": "docs/ru/README.md",
+      "bytes": 5227,
+      "sha256": "0d9888560e026fb60d248e586e7df2639aca75eaaa73d81dd81e45f194eeb213",
+      "git_blob_sha1": "b8900a0dcb0028381987864110ffcdcb99f47459",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/README.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/README.md"
+    },
+    {
+      "path": "docs/ru/activation-strategy-v1.0.md",
+      "bytes": 21961,
+      "sha256": "ee787cd5d92347efcff9e0bbc5518a09ab94f1964b79361f148793b61b7ddbab",
+      "git_blob_sha1": "c09276c75e1affeda64a847369814d53929add0e",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/activation-strategy-v1.0.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/activation-strategy-v1.0.md"
+    },
+    {
+      "path": "docs/ru/ai-route-test.md",
+      "bytes": 6075,
+      "sha256": "490e3b07fa9a4f51f54f3530b2268c44b58407689368f64403980066fa317ab2",
+      "git_blob_sha1": "b4eba3b6acb18834fe4833d1ae973d154ed9f379",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/ai-route-test.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/ai-route-test.md"
+    },
+    {
+      "path": "docs/ru/appendix-b-scenario-library.md",
+      "bytes": 175603,
+      "sha256": "ca67d463fcb82ac247074f2ddeacf766ccb7920e3fb7dba0806989acce62a53a",
+      "git_blob_sha1": "d2614afe65ca781905f4cbda82cb79adcf3dcb7b",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/appendix-b-scenario-library.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/appendix-b-scenario-library.md"
+    },
+    {
+      "path": "docs/ru/appendix-c-civilization-roi-v0.1.md",
+      "bytes": 50109,
+      "sha256": "6e212757f1792bfc7d727255c5adf263fae0b4c4b5c67ad244c725db5206170c",
+      "git_blob_sha1": "68b267d9601872f2a55b7c0fa58c8925df317ac3",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/appendix-c-civilization-roi-v0.1.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/appendix-c-civilization-roi-v0.1.md"
+    },
+    {
+      "path": "docs/ru/appendix-d-harmonious-economy-v0.3.md",
+      "bytes": 144043,
+      "sha256": "10a2880ad2f78c0b7bd8bbc74f711f34d542924c6e825fe46af9057bcf08a9fa",
+      "git_blob_sha1": "5791decf4dc5eb2e61843697e4efacc67d04db8c",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/appendix-d-harmonious-economy-v0.3.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/appendix-d-harmonious-economy-v0.3.md"
+    },
+    {
+      "path": "docs/ru/editorial-history.md",
+      "bytes": 7659,
+      "sha256": "ecc67b4a8ea4a2c9994a4222f741a53628718901cf168299eced41c84cfdfac4",
+      "git_blob_sha1": "63ff5731c05e1a37c0bcf0f2591ebb047ebdbb14",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/editorial-history.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/editorial-history.md"
+    },
+    {
+      "path": "docs/ru/geo-strategy-v0.1.md",
+      "bytes": 17065,
+      "sha256": "9f9b51ce21f5dd72da93650708371be566d7610cabbf581c7b430fd9c41dca28",
+      "git_blob_sha1": "423dd01f7da37e1fff224ba5bc5fffd7f48e0ce8",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/geo-strategy-v0.1.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/geo-strategy-v0.1.md"
+    },
+    {
+      "path": "docs/ru/glossary.md",
+      "bytes": 2113,
+      "sha256": "0cc486c21bfe2d52b372b88713678423fde810d368bfc8bebd8af9639019b9bc",
+      "git_blob_sha1": "890ac0d22a8e32d9281807a58a3a95ab4a905bfe",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/glossary.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/glossary.md"
+    },
+    {
+      "path": "docs/ru/licensing.md",
+      "bytes": 9713,
+      "sha256": "f0b3d14a3957b287758f25c5a4b2c84e697b8600801a4de1763959103f82dded",
+      "git_blob_sha1": "66b7e808f709a0b1f94dc1a5f77a6290140069d1",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/licensing.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/licensing.md"
+    },
+    {
+      "path": "docs/ru/manifesto.md",
+      "bytes": 5338,
+      "sha256": "fb4206529d12b91a5b8e44b485551088888592a0f3f3c7d24ef78c81e485b856",
+      "git_blob_sha1": "5fd6ddcffb7ef56752b9c9262148eb0d3b89b387",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/manifesto.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/manifesto.md"
+    },
+    {
+      "path": "docs/ru/open-mission-framework-v1.0.md",
+      "bytes": 93867,
+      "sha256": "7febc233cf7d174e85d0174bad9cebf91c57a699af9a56ecd28aae1db8ac0910",
+      "git_blob_sha1": "3d8646341965f4a16fcb656477380c20296de295",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/open-mission-framework-v1.0.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/open-mission-framework-v1.0.md"
+    },
+    {
+      "path": "docs/ru/open-mission-framework-v1.0.txt",
+      "bytes": 93469,
+      "sha256": "4afc3434d9acad7d9384b7cb5de5b1f7ca7e49a7f797db11d314fc881444902f",
+      "git_blob_sha1": "dce59aea85ebed2705a401f494dc063ea700de95",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/open-mission-framework-v1.0.txt",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/open-mission-framework-v1.0.txt"
+    },
+    {
+      "path": "docs/ru/open-source-strategy-v1.0.md",
+      "bytes": 28157,
+      "sha256": "2ea28257d4b8445d8ea806c3003dadf4338a3c5bf4d27379074b1300d1282886",
+      "git_blob_sha1": "466002722e03f329bf70878c0709cd73b70ca4c8",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/open-source-strategy-v1.0.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/open-source-strategy-v1.0.md"
+    },
+    {
+      "path": "docs/ru/trust-based-contribution-economy-v0.1.md",
+      "bytes": 28837,
+      "sha256": "30ff8e6fab2ebeaf7176ba1182a7476c292374153614579fb92da3af15613cba",
+      "git_blob_sha1": "8efc0bf6e6614bf079eb1e3ece13900bcfd1ad85",
+      "raw_url": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/trust-based-contribution-economy-v0.1.md",
+      "source_url": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/trust-based-contribution-economy-v0.1.md"
+    }
+  ]
+}
