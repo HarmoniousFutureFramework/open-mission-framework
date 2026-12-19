@@ -25,7 +25,7 @@ Both paths lead to the same versioned page with a source. Readers can cite it wi
 
 | Team question | Starting point | Practical resource |
 | --- | --- | --- |
-| How do we catch false confidence in an AI answer? | [Appendix B](appendix-b/batch-01-spheres-01-10.md#index-02---transport-and-freedom-of-movement-15-pairs), FMC-0021 | Draft cases A–C and JSON are on this branch. |
+| How do we catch false confidence in an AI answer? | [Appendix B](appendix-b/batch-01-spheres-01-10.md#index-02---transport-and-freedom-of-movement-15-pairs), FMC-0021 | Draft cases A–C and JSON are in this repository. |
 | How do we choose what to build without duplicating existing work? | [Appendix C](appendix-c-civilization-roi-v0.1.md), §§7–8 | Proposed worksheet comparing two ideas on sources, existing solutions, risks and time to first evidence of benefit. Keep illustrative scores distinct from measurements. |
 | How do we recognize work without ranking people? | [Trust-Based Contribution Economy](trust-based-contribution-economy-v0.1.md) | Proposed fictional example of recording a contribution, having a second party check it and correcting a disputed entry. No money or promises of compensation. |
 

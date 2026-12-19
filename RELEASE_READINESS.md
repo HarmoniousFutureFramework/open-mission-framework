@@ -95,7 +95,7 @@ These are AI reviews, including comments made under a shared account. They confe
 
 ## Before requesting approval
 
-- [ ] Complete the remaining cross-reading of English Appendix C, both manifesto drafts, GEO and any revised editorial material; retain the recorded Claude Code reading of the English strategies and Appendix C §30. Resolve the remaining findings in #3–#5 against the exact candidate revisions.
+- [x] Claude Code completed the cross-reading at `3b7cae616822c280c0fa76cbce86582befde60dd`: English Appendix C §§0–42 against Russian, both GEO drafts, both route tests and the FMC-0021 JSON. No change of meaning was found. The English §13 notes on unrecoverable component scores and on proposals in §§14–35 are now mirrored in Russian. GEO now says the cases are in this repository rather than on a branch. The 12-principle manifesto translation was read in full on 18 December and is unchanged. These readings are independent of the ChatGPT translations. They are not maintainer acceptance.
 - [x] Record a disposition for the critical and high-priority findings in #4 in the [review response](REVIEW_RESPONSE.md).
 - [ ] Verify the revised controls and text independently. Check trusted review boundaries, provenance, rights, consent, privacy, conflicts of interest, reproducibility, research scope and the wording of financial illustrations. No experiment, financial operation or outreach is authorized here.
 - [ ] Check public files and PR descriptions for private links, personal information beyond approved attribution, confidential metrics and unsupported commitments. Verify that no private session reference remains in the description of #3. Confirm repository safeguards separately. No settings changes are part of this documentation work.
