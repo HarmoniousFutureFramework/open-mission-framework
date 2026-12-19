@@ -2,6 +2,8 @@
 
 [Russian-language translation](docs/ru/licensing.md)
 
+English is the reference language for this project's explanatory licensing policy if the Russian translation differs, as confirmed by the author on 19 December 2026. This convention does not modify the official license texts, the rights granted, the scope of the grant or the agreed exclusions.
+
 **Author permission recorded.** Serhii Cheromush confirmed rights in his own Framework materials and authorized publication and translation of those materials under [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) with the exclusions below. This covers the rights he controls in his own contributions. It does not establish ownership of every file, independently contributed translation, illustration, dataset or AI output. Approval of a specific release and permission to merge are separate.
 
 **Additional author decision · 18 December 2026.** The author approved inclusion in the first documentation release of the GEO proposal, FMC-0021 teaching example and its three fictional JSON cases, and editorial notes, indexes and glossary, in both applicable languages, under the same CC BY-SA 4.0 scope and exclusions. This permission covers only rights he controls, including his contribution to AI-assisted material. Preserve AI-assistance notices and third-party attribution. The synthetic example consists of fictional illustrative inputs and expected answers with no real route records; this decision grants no rights in external datasets. Helper scripts and other software remain outside this documentation grant and require separate clearance under the future-code policy. Inclusion in the proposed package does not authorize publication or merging.
