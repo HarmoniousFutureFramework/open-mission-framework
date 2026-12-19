@@ -6,7 +6,7 @@ Original concept: **Serhii Cheromush**
 
 Start with the [manifesto](manifesto.md) for the principles, the [Framework](open-mission-framework-v1.0.md) for the full argument, or the [teaching example](ai-route-test.md) to explore a practical question.
 
-A Future Memory describes a possible experience. Its date gives the story a setting. Proposed timelines, projects and experiments carry no authorization to start work.
+A Future Memory describes a possible experience. Its date gives the story a setting. Plans, examples and timelines create no commitments. Proposed timelines, projects and experiments carry no authorization to start work.
 
 ## Documentation
 
@@ -19,7 +19,7 @@ A Future Memory describes a possible experience. Its date gives the story a sett
 | Appendix C · Civilization ROI v0.1 | [Project assessment](appendix-c-civilization-roi-v0.1.md) | Sections 0–42. Illustrative assessment scores. |
 | Appendix D · Harmonious Economy v0.3 | [Economy](appendix-d-harmonious-economy-v0.3.md) | Sections 0–25, including worked examples. Research proposal. |
 | Trust-Based Contribution Economy v0.1 | [Concept and playbook](trust-based-contribution-economy-v0.1.md) | Separate research proposal. |
-| Activation Strategy v1.0 | [Activation](activation-strategy-v1.0.md) | 12 sections. Proposed activation roadmap. |
+| Activation Strategy v1.0 | [Activation](activation-strategy-v1.0.md) | 12 sections. Reconstructed by ChatGPT and accepted by the author as a working basis, including GEO. Proposed activation roadmap. |
 | Open Source Strategy v1.0 | [Open source and community](open-source-strategy-v1.0.md) | Sections 01–08. |
 | GEO v0.1 | [AI discovery](geo-strategy-v0.1.md) | Two paths to participation, platforms and eight evaluation questions. |
 | FMC-0021 · teaching example v0.1 | [Route test](ai-route-test.md) | Three [fictional JSON cases](../examples/FMC-0021.json). |
