@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Translation notes | Harmonious Future Framework</title><meta name="description" content="Translation notes — Harmonious Future Framework v1.0.0"><meta name="robots" content="index,follow"><link rel="canonical" href="https://harmoniousfutureframework.github.io/open-mission-framework/ai-access/v1.0.0/en/translation-notes.html"><link rel="stylesheet" href="../../style.css"></head>
+<body><header><nav aria-label="Navigation"><strong><a href="index.html">Harmonious Future Framework</a></strong><a href="../ru/index.html" lang="ru">Русский</a><a href="https://github.com/HarmoniousFutureFramework/open-mission-framework/releases/tag/v1.0.0">GitHub · v1.0.0</a></nav></header>
+<main><h1>Translation notes</h1><aside>This is a reading mirror of the official documentation release v1.0.0, not a new edition. Some source files retain pre-release status and advisory review notes; the separately published release establishes official version status. Independent human peer review is not claimed. Scenarios are imagined possibilities, not forecasts; examples and timelines create no commitments. Rights-cleared documentation only is CC BY-SA 4.0; agreed exclusions and third-party rights remain in effect. Apache 2.0 is the policy for future separately cleared original code, not a blanket grant. No model retrieval or citation is guaranteed.</aside><p class="source"><a href="https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/translation-notes.md">Original source</a> · <a href="https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/translation-notes.md">Direct Markdown</a> · <code>8c093961e84667f519bc69cb02647a9fde7ee993</code></p><article><h1 id="translation-notes--english-edition-of-the-open-mission-framework-v10-appendix-a-and-appendix-b">Translation notes — English edition of the Open Mission Framework v1.0, Appendix A and Appendix B</h1>
+<p><strong>Status:</strong> draft translation by Claude Code (AI). Content independently reviewed by ChatGPT (AI) in PR #3 (see §5d); not formally approved, not a release. The Russian originals remain authoritative. This file records the translator's notes and subsequent editorial updates. See §5e for changes made after that review.</p>
+<p><strong>Source commit:</strong> translated from <code>312a07da0506b75f9ed1ecfcd6948047396be129</code> on <code>docs/framework-foundation</code>. The branch was later updated from the base up to <code>56aef77</code>, whose only change to the translated Russian sources is the FMC-0598 correction (see §5). This PR does not modify any Russian file.</p>
+<h2 id="1-file-map">1. File map</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Russian source</th>
+<th>English file</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>docs/ru/open-mission-framework-v1.0.txt</code>, sections 0–50</td>
+<td><a href="https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/open-mission-framework-v1.0.md"><code>open-mission-framework-v1.0.md</code></a></td>
+<td>Plain-text layout converted to Markdown headings, lists and bold labels</td>
+</tr>
+<tr class="even">
+<td><code>docs/ru/open-mission-framework-v1.0.txt</code>, Appendix A (from the line <code>APPENDIX A</code>)</td>
+<td><a href="https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-a-future-memory-seed-atlas.md"><code>appendix-a-future-memory-seed-atlas.md</code></a></td>
+<td>Split into its own file; same order and numbering</td>
+</tr>
+<tr class="odd">
+<td><code>docs/ru/appendix-b-scenario-library.md</code>, sections 0–2, 4, 5, closing</td>
+<td><a href="https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/README.md"><code>appendix-b/README.md</code></a></td>
+<td>Index, batch table, sphere table, manifest pointer</td>
+</tr>
+<tr class="even">
+<td><code>docs/ru/appendix-b-scenario-library.md</code>, section 3, Index 01–10</td>
+<td><a href="https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/batch-01-spheres-01-10.md"><code>appendix-b/batch-01-spheres-01-10.md</code></a></td>
+<td>FMC-0001 … FMC-0150</td>
+</tr>
+<tr class="odd">
+<td>same, Index 11–20</td>
+<td><a href="https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/batch-02-spheres-11-20.md"><code>appendix-b/batch-02-spheres-11-20.md</code></a></td>
+<td>FMC-0151 … FMC-0300</td>
+</tr>
+<tr class="even">
+<td>same, Index 21–30</td>
+<td><a href="https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/batch-03-spheres-21-30.md"><code>appendix-b/batch-03-spheres-21-30.md</code></a></td>
+<td>FMC-0301 … FMC-0450</td>
+</tr>
+<tr class="odd">
+<td>same, Index 31–40</td>
+<td><a href="https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/batch-04-spheres-31-40.md"><code>appendix-b/batch-04-spheres-31-40.md</code></a></td>
+<td>FMC-0451 … FMC-0600</td>
+</tr>
+<tr class="even">
+<td>(generated)</td>
+<td><a href="https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/en/appendix-b/manifest.csv"><code>appendix-b/manifest.csv</code></a>, <a href="https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/8f895608f2ab87a70ae4d58b68fab9752a25c8c1/docs/en/appendix-b/verify_coverage.py">historical review helper</a> (excluded from proposed release)</td>
+<td>Machine-checkable coverage</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="2-source-vs-destination-counts">2. Source vs destination counts</h2>
+<p>Historical coverage check: <code>python3 docs/en/appendix-b/verify_coverage.py</code> in the earlier review revision (structural checks only; it cannot judge meaning). The script is not part of the proposed documentation release.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Russian source</th>
+<th>English</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Main framework numbered sections</td>
+<td>0–50 (51)</td>
+<td>0–50 (51)</td>
+<td>automatic</td>
+</tr>
+<tr class="even">
+<td>Spheres listed in main section 6</td>
+<td>40</td>
+<td>40</td>
+<td>automatic</td>
+</tr>
+<tr class="odd">
+<td>Appendix A scenarios (FM-A01…FM-A40)</td>
+<td>40</td>
+<td>40, same Source IDs and Near/Far years</td>
+<td>automatic</td>
+</tr>
+<tr class="even">
+<td>Appendix A sections 0–7 and 10 thematic groups (I–X)</td>
+<td>present</td>
+<td>present</td>
+<td>manual</td>
+</tr>
+<tr class="odd">
+<td>Appendix B spheres (Index 01–40)</td>
+<td>40 × 15</td>
+<td>40 × 15</td>
+<td>automatic</td>
+</tr>
+<tr class="even">
+<td>Appendix B unique FMC IDs</td>
+<td>600 (FMC-0001…0600)</td>
+<td>600, same order and sphere</td>
+<td>automatic</td>
+</tr>
+<tr class="odd">
+<td>Appendix B future events (Near + Far)</td>
+<td>1,200</td>
+<td>1,200, years identical</td>
+<td>automatic</td>
+</tr>
+<tr class="even">
+<td>Appendix B rows left untranslated (Cyrillic remaining)</td>
+<td>—</td>
+<td>0</td>
+<td>automatic</td>
+</tr>
+<tr class="odd">
+<td>Time horizons per scenario</td>
+<td>Near Future + Far Future</td>
+<td>both kept</td>
+<td>automatic (years)</td>
+</tr>
+<tr class="even">
+<td>Truth Protocol categories (section 18)</td>
+<td>11</td>
+<td>11</td>
+<td>manual</td>
+</tr>
+<tr class="odd">
+<td>Anti-Capture forms (section 35)</td>
+<td>7</td>
+<td>7</td>
+<td>manual</td>
+</tr>
+<tr class="even">
+<td>Prioritization dimensions (section 23)</td>
+<td>11</td>
+<td>11</td>
+<td>manual</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="3-conventions">3. Conventions</h2>
+<ul>
+<li>English terms already used in the Russian original (Future Memory, Lived Memory, Builders, Reality Gap, Truth Protocol, Man Who, Dreamoir, etc.) are kept exactly as written. Only the Russian text around them was translated.</li>
+<li>Appendix B table headers read "English translation" where the Russian source reads "original wording" (changed after ChatGPT review 2/2).</li>
+<li>Appendix B events keep the source's first-person "We …" voice and past tense ("future memories").</li>
+<li>Formatting only: the <code>.txt</code> source's plain lines and <code>________________</code> separators became Markdown headings, lists and <code>---</code>. No section was merged, dropped or summarized.</li>
+<li>Each English file starts with a header naming its source file, source commit and translator.</li>
+</ul>
+<h2 id="4-terminology-choices-a-reviewer-should-check">4. Terminology choices a reviewer should check</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Russian</th>
+<th>English used</th>
+<th>Alternatives / reason</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>субъектность</td>
+<td>agency</td>
+<td>"subjecthood" is closer to the philosophical term but unusual in English; used in sections 2, 8, 27 and FM-A22</td>
+</tr>
+<tr class="even">
+<td>Человек сохраняет субъектность</td>
+<td>The human retains agency</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>государственная инфраструктура (sec. 26)</td>
+<td>public (state) infrastructure</td>
+<td>"government infrastructure"</td>
+</tr>
+<tr class="even">
+<td>телесная реальность (sec. 27)</td>
+<td>bodily (physical) reality</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>благоговение</td>
+<td>awe</td>
+<td>"reverence"</td>
+</tr>
+<tr class="even">
+<td>созерцание / созерцательный</td>
+<td>contemplation / contemplative</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>взаимопомощь</td>
+<td>mutual aid</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>восстановление справедливости</td>
+<td>restoring fairness</td>
+<td>"restorative justice" is a narrower legal term, used only where the source says восстановительное правосудие (FMC-0457)</td>
+</tr>
+<tr class="odd">
+<td>носители языков жестов (FMC-0100)</td>
+<td>users of sign languages</td>
+<td>"native signers"</td>
+</tr>
+<tr class="even">
+<td>пластическое искусство (FMC-0564)</td>
+<td>the plastic arts</td>
+<td>Rendered as "new forms of the plastic arts" after ChatGPT review. Alternative reading: movement-based art (Russian "пластика" often means expressive movement)</td>
+</tr>
+<tr class="odd">
+<td>образование нового поколения (sec. 8)</td>
+<td>new-generation education</td>
+<td>Russian allows both "education of the new generation" (learners' age) and "next-generation education"; wording chosen after ChatGPT review to keep both readings</td>
+</tr>
+<tr class="even">
+<td>доступнее (FM-A24)</td>
+<td>more widely accessible</td>
+<td>Broader than "more affordable"; changed after ChatGPT review. Appendix B FMC-0347 is reviewed separately</td>
+</tr>
+<tr class="odd">
+<td>спорить фактами (FM-A28)</td>
+<td>debate ideas using evidence</td>
+<td>"argue with facts" could be read as "argue against facts"; changed after ChatGPT review</td>
+</tr>
+<tr class="even">
+<td>хозяйства (FMC-0471)</td>
+<td>small-scale operations</td>
+<td>Could mean farms, households or small businesses; neutral wording chosen after ChatGPT review until the type is specified</td>
+</tr>
+<tr class="odd">
+<td>общество (FMC-0544)</td>
+<td>community</td>
+<td>Literally "society"; context suggests a community or neighborhood</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="5-ambiguities-source-inconsistencies-and-editorial-decisions">5. Ambiguities, source inconsistencies and editorial decisions</h2>
+<ol type="1">
+<li><strong>Pronoun for Man Who — resolved (maintainer decision, 2026-12-15).</strong> Man Who as a universal cultural archetype is referred to as "the person" / "they"; "he" is used only for a specific male character of the fictional universe. Applied: section 13 already used "they"; section 39 changed from "He meets … The story is not about him" to "The person who remembers the future meets … And that person shows … The story is not about that one person" (wording refined after ChatGPT review so that "they" cannot be read as the list of Dreamers … Builders). No specific male character appears in these documents.</li>
+<li><strong>FMC-0598 — editorial correction (maintainer decision, 2026-12-15).</strong> The original source had Near 2044 / Far 2062 but the Far text said "a century later" (через столетие). Years are kept; the Far text now reads "18 years later". The Russian edition on <code>docs/framework-foundation</code> carries the same correction ("Спустя 18 лет", commit <code>20af846</code>), so EN and RU agree again. This is the only deliberate change to source wording.</li>
+<li><strong>FMC-0153:</strong> "вернуть ручей в бывшее бетонное русло". Rendered "return a stream to a channel once lined with concrete". The source does not say how the channel was restored, and the translation does not imply a specific method.</li>
+<li><strong>FM-A02:</strong> "безопасным пространством для детей и людей" (literally "for children and people"). After ChatGPT review rendered as "a safe space for everyone, including children", which keeps the scope without narrowing it to pedestrians.</li>
+<li><strong>Sphere titles differ between documents in the source.</strong> Appendix B headings use shorter or different titles from main section 6 (e.g., Index 01 "Celestia and air expeditions" vs sphere 1 "Air expeditions and new ways of travel"; Index 07 "…and ancestors" vs "…and connection with ancestors"; Index 40 "Divine: awe, meaning and the inner journey" vs "Awe, meaning, presence and the inner journey"). Kept as in each source.</li>
+<li><strong>Appendix A universalizes some Appendix B wording</strong>, as its own section 0 says. Differences visible after translation, all present in the source: FMC-0001 (Celestia → "a new air expedition vessel"; lunar city → "a settlement beyond Earth"), FMC-0054 ("far side of the Moon" → "beyond terrestrial radio interference"), FMC-0211 ("controlled fusion" → "a new clean energy technology", with an added Open Principle), FMC-0420 (female researcher → "a researcher"), FMC-0541 (girl → "a child"), FMC-0505/0511/0556/0586 (Celestia or the Moon → "another world"/"a different sky"). Not harmonized.</li>
+<li><strong>Generic masculine pronouns</strong> in some Appendix B rows (FMC-0063 keeper, FMC-0360 patient, FMC-0389 artist, FMC-0519 friend) follow the Russian grammatical gender and were kept as "he/his/him". FMC-0465 refers to "человек" (person) and was rendered "their".</li>
+<li><strong>FMC-0020.</strong> The author confirmed that the companions are personal AI assistants for navigation. See §5e.</li>
+<li><strong>FMC-0499 and FMC-0539.</strong> The author confirmed the exact intervals in §5e.</li>
+<li><strong>Appendix B section numbering</strong> in the source mixes heading levels (<code>## 0–3</code>, <code># 4–5</code>); kept as in source.</li>
+</ol>
+<h2 id="5a-maintainer-decisions-applied-2026-12-15">5a. Maintainer decisions applied (2026-12-15)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Topic</th>
+<th>Decision</th>
+<th>Applied in</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Man Who pronoun</td>
+<td>Archetype: the person / they; specific male character of the fictional universe: he</td>
+<td><code>open-mission-framework-v1.0.md</code> §39</td>
+</tr>
+<tr class="even">
+<td>Celestia</td>
+<td>Brand; brand identity and visual assets reserved separately; term kept unchanged</td>
+<td>§7 below</td>
+</tr>
+<tr class="odd">
+<td>Dreamoir</td>
+<td>Not a brand: the name of a book-artifact where people record dreams to be realized; name, concept and methodology stay open; term kept unchanged</td>
+<td>§7 below</td>
+</tr>
+<tr class="even">
+<td>FMC-0598</td>
+<td>Keep years 2044 → 2062; "a century later" → "18 years later" as an editorial correction</td>
+<td><code>appendix-b/batch-04-spheres-31-40.md</code></td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="5b-fixes-after-chatgpt-review-12-framework-and-appendix-a-reviewed-head-d50241c">5b. Fixes after ChatGPT review 1/2 (Framework and Appendix A, reviewed head <code>d50241c</code>)</h2>
+<ul>
+<li>Restored the last line of Appendix A, missing from the first draft: <em>An invitation to turn imagination into measurable reality.</em> The source file ends without a trailing newline, so the line was dropped when the source was read by line range. The header range is now 1180–1881. <code>verify_coverage.py</code> now checks that the closing source lines are present.</li>
+<li>Fixed the Appendix A path in the header of <code>open-mission-framework-v1.0.md</code>.</li>
+<li>§39, §8, FM-A02, FM-A24, FM-A28: wording changed as recorded in §4 and §5.</li>
+</ul>
+<h2 id="5c-fixes-after-chatgpt-review-22-appendix-b-reviewed-head-f955585">5c. Fixes after ChatGPT review 2/2 (Appendix B, reviewed head <code>f955585</code>)</h2>
+<p>Wording changed in FMC-0020, 0031, 0062, 0082, 0153, 0169, 0191, 0212, 0249, 0299, 0331, 0346, 0347, 0355, 0420, 0429, 0447, 0471, 0527, 0564 and 0600. Notable points: 0031 "we led" (we were the guides), 0331 and 0355 now express a greater number rather than greater severity, 0347 "accessible" to match FM-A24, 0420 drops the added "(female)" marker (the pronoun "Her" keeps the gender), 0429 makes appeal to a human explicit. Table headers now read "English translation". FMC-0598 note in the Appendix B index §0.</p>
+<h2 id="5d-review-history">5d. Review history</h2>
+<p>Independent content review by ChatGPT (AI) in PR #3, with no formal approval and no release decision:</p>
+<ol type="1">
+<li>Review 1/2: Framework and Appendix A, head <code>d50241c</code>. Fixes in §5b.</li>
+<li>Review 2/2: Appendix B, all 600 pairs, head <code>f955585</code>. Fixes in §5c.</li>
+<li>Re-check of all changed fragments at head <code>8643ed5</code>: fixes confirmed; codes, order and both dates match for all 600 pairs; FMC-0598 consistent with the Russian source.</li>
+</ol>
+<h2 id="5e-author-decisions-of-16-december-2026">5e. Author decisions of 16 December 2026</h2>
+<p>ChatGPT applied three changes to the Far events after the review of <code>1f4620c</code>. The Russian public edition in PR #2 records the same decisions. The original files in Drive remain unchanged.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Change</th>
+<th>Years preserved</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>FMC-0020</td>
+<td>Clarified that the personal navigation companions are AI companions.</td>
+<td>2029 → 2074</td>
+</tr>
+<tr class="even">
+<td>FMC-0499</td>
+<td>Replaced “Decades later” with “Eighteen years later”.</td>
+<td>2044 → 2062</td>
+</tr>
+<tr class="odd">
+<td>FMC-0539</td>
+<td>Replaced “Decades later” with “Eighteen years later”.</td>
+<td>2041 → 2059</td>
+</tr>
+</tbody>
+</table>
+</div><p>The earlier review covers the preceding text. ChatGPT self-checked its amendments for year intervals and coverage. Claude Code subsequently cross-read FMC-0020, FMC-0499, FMC-0539 and FMC-0598 at <code>a6253d9c07cdb12873c0110faef7bab236416fb0</code> (<a href="https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/9#pullrequestreview-6423092857">PR #9 review</a>); no change of meaning was reported. Maintainer acceptance remains pending. See the <a href="https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/RELEASE_READINESS.md">release checklist</a>.</p>
+<h2 id="6-hypotheses-and-caveats-explicitly-retained">6. Hypotheses and caveats explicitly retained</h2>
+<p>All hedges and "not a forecast" caveats were kept word for word in meaning, including: main sections 5 (BEYOND REALITY), 7, 8 ("not an eternal constitution"), 12, 18 (Truth Protocol, "A Future Memory must never be disguised as a prediction"), 20, 23 ("A single aggregated magic score is undesirable"), 30 (rejected ideas count as success), 32, 34, 46; Appendix A sections 0, 1 ("Dates are narrative anchors"), 3, 7 and FM-A15 Open Principle; Appendix B sections 0–2 and 4. Scenario-level hedges kept: FMC-0136 / FM-A10 ("without claiming full translation"), FMC-0371 ("without claims to have solved all mysteries"), FMC-0149, FMC-0292, FMC-0298, FMC-0300, FMC-0409, FMC-0459.</p>
+<h2 id="7-privacy-links-and-claims-scan">7. Privacy, links and claims scan</h2>
+<p>Scanned both Russian sources and all English files for URLs, e-mail addresses, phone numbers, personal names and organization names.</p>
+<ul>
+<li><strong>Links:</strong> none found in the sources or translations.</li>
+<li><strong>Public credit.</strong> After the original scan, ChatGPT added the authorized English name Serhii Cheromush for the Framework concept. Translation and review credits remain separate.</li>
+<li><strong>Proper names / possible marks:</strong> <code>Celestia</code> (Appendix B section 0, the Index 01 heading and 6 rows: FMC-0001, 0009, 0014, 0362, 0505, 0556), <code>Man Who</code> (main sections 13, 14, 39), <code>Dreamoir</code> / <code>Collective Dreamoir</code> (sections 15, 44). Resolved by maintainer clarification of 2026-12-15 (recorded in <code>LICENSING.md</code> on <code>docs/framework-foundation</code>): <strong>Celestia</strong> is a brand, so its brand identity, logos and proprietary assets are not automatically licensed, while conceptual descriptions in rights-cleared text may be open; <strong>Dreamoir</strong> is not a brand in this Framework but the name of a book-artifact in which people record dreams to be realized; its name, concept and methodology stay open, with no special licensing exclusion (individual entries and third-party rights stay protected); <strong>Man Who</strong> keeps the existing distinction between open framework descriptions and rights in the character and its creative assets. Per the maintainer, all three terms are kept unchanged in the translation. The translation does not add any licence statement.</li>
+<li><strong>Unapproved claims:</strong> none added. The translation introduces no claims of partnerships, endorsements, results or dates beyond the source. Scenario statements remain framed as Future Memories, not forecasts.</li>
+<li><strong>Permissions:</strong> no repository settings, workflows, permissions or other documents were touched.</li>
+</ul>
+<h2 id="8-not-done-in-this-change-by-scope">8. Not done in this change (by scope)</h2>
+<ul>
+<li>No change to <code>docs/en/README.md</code>, <code>docs/ru/*</code>, root README/CHANGELOG/AGENTS/CLAUDE, or <code>main</code>.</li>
+<li>No licence file or licence headers added; licensing is governed by <code>LICENSING.md</code> on the base branch.</li>
+<li>No self-review presented as independent review.</li>
+</ul>
+</article></main>
+<footer><a href="https://github.com/HarmoniousFutureFramework/open-mission-framework/releases/tag/v1.0.0">v1.0.0</a> · <a href="https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/LICENSING.md">Licensing / Лицензия</a> · Serhii Cheromush</footer></body></html>
