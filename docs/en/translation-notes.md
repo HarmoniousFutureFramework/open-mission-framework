@@ -114,7 +114,7 @@ ChatGPT applied three changes to the Far events after the review of `1f4620c`. T
 | FMC-0499 | Replaced “Decades later” with “Eighteen years later”. | 2044 → 2062 |
 | FMC-0539 | Replaced “Decades later” with “Eighteen years later”. | 2041 → 2059 |
 
-The earlier review covers the preceding text. ChatGPT rechecked the relevant year intervals and coverage; the later wording awaits a second reader. See the [release checklist](../../RELEASE_READINESS.md).
+The earlier review covers the preceding text. ChatGPT self-checked its amendments for year intervals and coverage. Claude Code subsequently cross-read FMC-0020, FMC-0499, FMC-0539 and FMC-0598 at `a6253d9c07cdb12873c0110faef7bab236416fb0` ([PR #9 review](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/9#pullrequestreview-6423092857)); no change of meaning was reported. Maintainer acceptance remains pending. See the [release checklist](../../RELEASE_READINESS.md).
 
 ## 6. Hypotheses and caveats explicitly retained
 

@@ -5,6 +5,7 @@
 ### 19 December 2026 · Release candidate preparation
 
 - Updated the overview and bilingual indexes for the integrated translations and review evidence, distinguishing earlier cross-AI readings from later unreviewed wording and maintainer acceptance. The original narratives, numerical examples, scenario IDs and years are unchanged.
+- Recorded Claude Code’s control review of PR #9 at `a6253d9c07cdb12873c0110faef7bab236416fb0`, updated the stale translation review notices, added Russian navigation and license-linked attribution, and recorded the maintainer’s administrative confirmations for K1. No narrative, scenario date, calculation or research-policy body changed. K1 remains open pending the exact-revision maintainer decision.
 - Proposed excluding the two verification scripts from the first documentation tree because software was not included in the author's documentation grant. Historical check references remain pinned to the prior revision. The official release, its exact version and final integration remain pending.
 
 ### 18 December 2026 · First-release scope

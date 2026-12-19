@@ -2,7 +2,7 @@
 
 **Original Harmonious Future Framework concept** · Serhii Cheromush
 
-> **Editorial review draft** · ChatGPT applied changes following [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Earlier translation review is recorded in [PR #5](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/5); the later paired economic-policy edits still require a second reading where not already checked. [CC BY-SA 4.0 for author-controlled material and exclusions](../../LICENSING.md).
+> **Editorial review draft** · ChatGPT applied changes following [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Earlier translation review is recorded in [PR #5](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/5); Claude Code subsequently cross-read the later paired economic-policy amendments in [PR #9 review](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/9#pullrequestreview-6423092857) at `a6253d9`. Maintainer acceptance remains pending. [CC BY-SA 4.0 for author-controlled material and exclusions](../../LICENSING.md).
 
 > **Scope confirmed on 16 December 2026.** Harmonious Economy and Trust-Based Contribution Economy remain research topics. Neither carries an implementation commitment for the first phase.
 

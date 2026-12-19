@@ -2,7 +2,7 @@
 
 **Original Harmonious Future Framework concept** · Serhii Cheromush
 
-> **Editorial review draft** · ChatGPT applied changes following [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Independent review of this revision is pending. [CC BY-SA 4.0 for author-controlled material and exclusions](../../LICENSING.md).
+> **Editorial review draft** · ChatGPT applied changes following [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Claude Code subsequently cross-read the later paired amendments in [PR #9 review](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/9#pullrequestreview-6423092857) at `a6253d9`. Maintainer acceptance remains pending. [CC BY-SA 4.0 for author-controlled material and exclusions](../../LICENSING.md).
 
 > English translation of the [Russian public edition v0.1](../ru/trust-based-contribution-economy-v0.1.md). The original source document remains unchanged. The Russian edition replaces internal links with public references or notices where no public version is available. It generalizes internal instructions on development approvals. The proposed pilots carry no corporate commitments. Claude Code (AI) compared both editions at `19fc9b8` and reported its findings in [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4).
 

@@ -8,7 +8,7 @@
 
 ## Editorial changes following review #4
 
-ChatGPT revised the English and Russian public drafts together after the translation review. The review record below describes earlier revisions. Current edits cover §§0, 9–10, 13–14 and 16–24, including table captions, payment boundaries, reserve exclusions, data safeguards, interests, oversight and consent. Section 19 now separates currency circulation from operator closure and reorders [8] and [9]. In §23 an entry marked closed cannot establish offsetting by itself. References [3] and [12] retain distinct historical source labels without claiming that either is the current version. New material needs independent review.
+ChatGPT revised the English and Russian public drafts together after the translation review. The review record below describes earlier revisions. Current edits cover §§0, 9–10, 13–14 and 16–24, including table captions, payment boundaries, reserve exclusions, data safeguards, interests, oversight and consent. Section 19 now separates currency circulation from operator closure and reorders [8] and [9]. In §23 an entry marked closed cannot establish offsetting by itself. References [3] and [12] retain distinct historical source labels without claiming that either is the current version. Claude Code subsequently cross-read the later paired economic-policy amendments at `a6253d9c07cdb12873c0110faef7bab236416fb0` ([PR #9 review](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/9#pullrequestreview-6423092857)). This advisory review does not validate the proposed economy or grant release approval.
 
 ## 1. File map
 
