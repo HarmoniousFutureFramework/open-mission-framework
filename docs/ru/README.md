@@ -1,35 +1,35 @@
-# Harmonious Future Framework на русском языке
+# Harmonious Future Framework — документация на русском языке
 
-**Автор концепции Harmonious Future Framework** · Сергей Черёмуш
+[English](../en/README.md) · [Русский](README.md) · [О проекте](../../README.ru.md)
 
-[English index](../en/README.md) · [О проекте](../../README.md) · [Готовность к выпуску](../../RELEASE_READINESS.md)
+Автор концепции: **Сергей Черёмуш**
 
-Здесь собраны двуязычные редакции, подготовленные к выпуску. Выпуск ещё не утверждён. Можно начать с [манифеста](manifesto.md) или сразу открыть [Framework](open-mission-framework-v1.0.md). В приложениях A и B будущее описано глазами человека, который уже пережил возможное событие. Даты задают время действия сценария.
+Начните с [манифеста](manifesto.md), чтобы познакомиться с принципами, с [Framework](open-mission-framework-v1.0.md), чтобы изучить методологию целиком, или с [учебного примера](ai-route-test.md), чтобы исследовать практическую задачу.
 
-[Глоссарий](../glossary.md) · [Исходный TXT с приложением A](open-mission-framework-v1.0.txt) · [Изменения после ревью](../../REVIEW_RESPONSE.md)
+Будущее воспоминание описывает возможный опыт. Дата задаёт время действия сценария. Планы, примеры и сроки не создают обязательств. Предлагаемые сроки, проекты и эксперименты не являются разрешением начать работу.
 
-## Тексты на двух языках
+## Документация
 
-Переводы из PR #3 и #5 и редакционные уточнения из PR #6 и #8 включены в рабочую ветку.
+| Документ | Читать | Что внутри |
+| --- | --- | --- |
+| Манифест | [12 принципов](manifesto.md) | Текст выбранного плаката без иллюстраций. |
+| Open Mission Framework v1.0 | [Основной текст](open-mission-framework-v1.0.md) | 51 раздел (0–50). |
+| Приложение A · Атлас будущих воспоминаний | [Атлас](open-mission-framework-v1.0.md#appendix-a) | 40 сценариев, по одному на каждую сферу. |
+| Приложение B · Расширенная библиотека сценариев | [Библиотека](appendix-b-scenario-library.md) | 600 пар ближних и дальних сценариев в одном русском документе. |
+| Приложение C · Цивилизационная отдача v0.1 | [Оценка проектов](appendix-c-civilization-roi-v0.1.md) | Разделы 0–42. Примерные оценки для иллюстрации метода. |
+| Приложение D · Гармоничная экономика v0.3 | [Экономика](appendix-d-harmonious-economy-v0.3.md) | Разделы 0–25, включая примеры расчётов. Исследовательское предложение. |
+| Экономика вклада на основе доверия v0.1 | [Концепция и примеры](trust-based-contribution-economy-v0.1.md) | Отдельное исследовательское предложение. |
+| Стратегия активации v1.0 | [Стратегия](activation-strategy-v1.0.md) | 12 разделов. Черновик восстановлен ChatGPT и принят автором за рабочую основу с учётом GEO. Предлагаемая дорожная карта активации. |
+| Стратегия открытого исходного кода v1.0 | [Открытое сообщество](open-source-strategy-v1.0.md) | Разделы 01–08. |
+| GEO v0.1 | [Обнаружение проекта через ИИ](geo-strategy-v0.1.md) | Два пути к участию, площадки и восемь вопросов для проверки. |
+| FMC-0021 · учебный пример v0.1 | [Проверка навигатора](ai-route-test.md) | Три [вымышленных случая в JSON](../examples/FMC-0021.json). |
 
-| Документ | Русская редакция | Английский перевод | Что внутри |
-| --- | --- | --- | --- |
-| Манифест | [12 принципов](manifesto.md) | [Manifesto](../en/manifesto.md) | Текст позднего плаката без иллюстраций. Автор выбрал 12 принципов. |
-| Open Mission Framework v1.0 | [Основной текст](open-mission-framework-v1.0.md) | [Framework](../en/open-mission-framework-v1.0.md) | 51 раздел, с 0 по 50. В том же русском файле находится приложение A. |
-| Приложение A | [Атлас сценариев](open-mission-framework-v1.0.md#appendix-a) | [Seed Atlas](../en/appendix-a-future-memory-seed-atlas.md) | 40 сценариев, по одному на каждую сферу. |
-| Приложение B | [Библиотека сценариев](appendix-b-scenario-library.md) | [Scenario Library](../en/appendix-b/README.md) | 600 пар. В переводе четыре части по 150 пар. В FMC-0020 уточнена роль ИИ-компаньонов, в FMC-0499 и FMC-0539 указан срок 18 лет. |
-| Приложение C v0.1 | [Отбор проектов](appendix-c-civilization-roi-v0.1.md) | [Civilization ROI](../en/appendix-c-civilization-roi-v0.1.md) | Разделы 0–42. Баллы приведены для примера. Автор подтвердил, что Active Mission Portfolio будет отдельным документом (§41). |
-| Приложение D v0.3 | [Гармоничная экономика](appendix-d-harmonious-economy-v0.3.md) | [Harmonious Economy](../en/appendix-d-harmonious-economy-v0.3.md) | Разделы 0–25. Исследовательская модель с примерами расчётов. |
-| Trust-Based Contribution Economy v0.1 | [Концепция и примеры](trust-based-contribution-economy-v0.1.md) | [Concept and playbook](../en/trust-based-contribution-economy-v0.1.md) | Отдельная исследовательская гипотеза. Обе редакции сверены в [#4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). |
-| Activation Strategy v1.0 | [Стратегия активации](activation-strategy-v1.0.md) | [Activation Strategy](../en/activation-strategy-v1.0.md) | 12 разделов. ChatGPT восстановил черновик по обсуждениям. Автор принял его с учётом GEO за рабочую основу. |
-| Open Source Strategy v1.0 | [Открытая миссия и сообщество](open-source-strategy-v1.0.md) | [Open Source Strategy](../en/open-source-strategy-v1.0.md) | Разделы 01–08. Обе стратегии дополнены 16 декабря. |
-| GEO v0.1 | [Стратегия](geo-strategy-v0.1.md) | [AI discovery](../en/geo-strategy-v0.1.md) | Два пути к участию, площадки и восемь вопросов для проверки. |
-| FMC-0021 · пример v0.1 | [Проверка навигатора](ai-route-test.md) | [Route test](../en/ai-route-test.md) | Три [вымышленных случая в JSON](../examples/FMC-0021.json). Claude Code сверил пример и GEO в PR #8. |
+[Глоссарий](glossary.md) · [Лицензионная политика](licensing.md) · [Правила участия (на английском)](../../CONTRIBUTING.md)
 
-## Где посмотреть замечания
+## Источники, редакционные изменения и ревью
 
-ChatGPT сверил переводы Claude Code с русскими текстами. [Обсуждение Framework, A и B](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/3) и [обсуждение D](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/5) содержат замечания и результаты повторной проверки. Доступны также примечания переводчика [к Framework и A–B](../en/translation-notes.md) и [к D](../en/appendix-d-translation-notes.md).
+Русские публичные редакции служат основой для английских переводов с использованием ИИ. Здесь доступен также [исходный TXT с приложением A](open-mission-framework-v1.0.txt). Английские версии собраны в [английском указателе](../en/README.md).
 
-[Проверка Claude Code](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4) относится к более ранней версии. Последующая сверка Claude Code охватывает обе стратегии (ревизия `a3cb11a2`), C, манифест и GEO (ревизия `3b7cae61`, [PR #8](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/8)). См. [запись проверок](../../RELEASE_READINESS.md). Claude Code дополнительно сверил четыре исправленные пары B и поздние двуязычные уточнения D и Trust-Based Contribution Economy на ревизии `a6253d9c07cdb12873c0110faef7bab236416fb0` ([ревью PR #9](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/9#pullrequestreview-6423092857)); расхождений смысла в проверенных местах не выявлено. AI-ревью консультативное, решение автора по выпуску впереди.
+[Редакционная история](editorial-history.md), [примечания к переводу Framework и A–B](../en/translation-notes.md), [примечания к переводу D](../en/appendix-d-translation-notes.md), [ответ на замечания](../../REVIEW_RESPONSE.md) и [запись подготовки выпуска](../../RELEASE_READINESS.md) сохраняют сведения о проведённых проверках и их ограничениях. Консультативное AI-ревью не является независимой экспертной проверкой человеком и не разрешает выпуск.
 
-Планы, примеры и сроки не создают обязательств. Сергей Черёмуш подтвердил права на свои материалы и разрешил их публикацию и перевод под CC BY-SA 4.0 с согласованными исключениями. Проверка остальных прав и утверждение выпуска остаются отдельными шагами. См. [лицензионную политику](../../LICENSING.md) и [правила участия](../../CONTRIBUTING.md).
+Официальной редакцией является только отдельно утверждённый, явно обозначенный выпуск. Для материалов с подтверждёнными правами действуют [лицензионная политика и исключения](licensing.md).
