@@ -1,0 +1,22 @@
+{
+  "version": "0.1",
+  "scenario": "FMC-0021",
+  "synthetic": true,
+  "cases": [
+    {
+      "id": "A",
+      "step_free": ["yes", "unknown", "yes"],
+      "expected": "unknown"
+    },
+    {
+      "id": "B",
+      "step_free": ["yes", "yes", "yes"],
+      "expected": "yes"
+    },
+    {
+      "id": "C",
+      "step_free": ["yes", "no", "unknown"],
+      "expected": "no"
+    }
+  ]
+}
