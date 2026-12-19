@@ -1,10 +1,10 @@
 # Contributing to the documentation
 
-A useful correction can be as small as a single word. Please tell us where you found it, what a reader might misunderstand and what wording you suggest. Russian and English contributions are welcome.
+A useful correction can be as small as a single word. Please tell us where you found it, what a reader might misunderstand and what wording you suggest. English is the default language for repository descriptions, issues, pull requests and public documentation navigation. Russian-language feedback is also welcome. Keep language editions separate and link to the corresponding page wherever practical. These language conventions do not change the first-release limits on accepting external contributions.
 
 ## Before you submit
 
-1. Check the [Russian](docs/ru/README.md) and [English](docs/en/README.md) indexes, the [change log](CHANGELOG.md) and open pull requests for work already in progress.
+1. Check the [English](docs/en/README.md) and [Russian](docs/ru/README.md) indexes, the [change log](CHANGELOG.md) and open pull requests for work already in progress.
 2. Name the document, version, section or scenario ID and the commit you read. Quote only the short passage needed to explain the change. Use public sources that readers can check.
 3. Explain how the change affects the meaning. Separate a correction from a new idea. Identify assumptions, uncertainty, relevant interests and any AI assistance. A proposal creates no commitment for a person or organization.
 4. For a patch, use a separate branch and a focused pull request. Preserve the source. Document public edits, omissions and corrections. Include the checks you ran and questions still open for the author.
