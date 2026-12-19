@@ -4,6 +4,8 @@
 
 ### 18 December 2026 · First-release scope
 
+- Recorded the maintainer’s confirmation of MFA and initial responsibility for private security reports, with supervised assistance as needed and no continuous monitoring or fixed response time. Claude Code completed the remaining cross-reading of Appendix C, manifesto and GEO; PR #8 mirrors two English Appendix C §13 editorial notices in Russian and adjusts both GEO drafts to refer to the repository. No original sources were changed.
+
 - Recorded the author’s approval of the sole-maintainer documentation process and inclusion of GEO, the fictional FMC-0021 example and JSON, editorial notes, indexes and glossary under the existing rights-limited license and exclusions. Cross-AI review is advisory. External contributions and autonomous writes are deferred until separate safeguards are in place. PR #2 integration and release still require explicit decisions.
 
 ### Author rights and response to PR #4
