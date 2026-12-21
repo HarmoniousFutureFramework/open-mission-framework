@@ -2,52 +2,37 @@
 
 [English](README.md) · [Русский](README.ru.md)
 
-**An open mission framework for exploring possible futures and turning them into practical, testable projects.**
+**An open framework for people and AI to imagine possible harmonious futures and turn them into practical, testable work.**
 
 Original concept: **Serhii Cheromush**
 
-The future is not predetermined. Harmonious Future Framework (HFF) brings people and artificial intelligence together to imagine, investigate and build futures in which people, other life and developing AI can flourish while preserving freedom, dignity, diversity and the living planet.
+The future is not predetermined. People can pursue different dreams and still cooperate where their knowledge, needs and resources complement each other. HFF helps turn those opportunities into useful, voluntary contributions, evidence and reproducible results, with dignity, freedom of choice and the living planet intact.
 
-No one owns the future. The Framework is designed to support people and teams already building useful solutions, help identify unmet needs and make it easier to test new ideas. Participation is voluntary.
+## HFF 2.0 — proposed edition
 
-Harmonious Future Framework helps a person or team turn a vision of a possible future into a concrete research question, find existing solutions, identify what is missing and evaluate the next step.
+**This branch proposes the second documentation edition. It is not an official release.** v1.0.0 remains the historical released edition until a separate decision. Read the [version status](docs/v2/VERSION-STATUS.md) and [review and release checklist](docs/v2/REVIEW-TRACE.md).
 
-## Start with a real problem
+Start with the [one-page method and 90-minute session](docs/en/v2/README.md). Begin with your dream, an unmet need, a resource you can offer or an existing team. No membership or specific platform is required.
 
-**Building an AI navigation assistant?** Test whether it confuses missing route data with evidence that a route has no steps.
+| I want to… | Start here |
+|---|---|
+| Run a practical collaboration | [Method](docs/en/v2/method.md) · [Toolkit](docs/v2/toolkit/README.md) |
+| Understand and challenge the design | [23 criteria](docs/en/v2/criteria.md) · [260 provisional answers (RU)](docs/ru/v2/questions-and-answers.md) · [Simulation disclosure](docs/en/v2/simulation.md) |
+| Test the method | [Evaluation and first 100 days](docs/en/v2/evaluation.md) · [fictional teaching cycles](docs/v2/examples/README.md) |
+| Explore possible futures | [40 domains and 600 bilingual scenario pairs](docs/v2/data/README.md) |
+| Propose a correction or new idea | [Governance and participation](docs/en/v2/governance.md) |
+| Explore related approaches or initiator case | [Research map](docs/en/v2/related-work.md) · [DreamMakers context](docs/en/v2/dreammakers.md) |
 
-1. Open the [FMC-0021 teaching example](docs/en/ai-route-test.md).
-2. Give your assistant the input from one of the three [fictional JSON cases](docs/examples/FMC-0021.json), without the expected answer.
-3. Compare its answer and reasoning with the documented result.
+**DreamMakers are people who realize their big goals and dreams, help others do the same, and create harmonious futures.** HFF is an open initiative of DreamMakers; participation in DreamMakers or use of an initiator's product is not a condition of using HFF.
 
-The examples distinguish missing information from a known obstacle. They do not establish real-world accessibility or provide navigation advice. Use the example to investigate your own product.
+Proposals, questions and synthetic answers are invitations to real co-authorship, not opinions or endorsements of actual people. We welcome corrections and additional questions and answers, alternative visions, negative results and independent tests.
 
-Other research questions and approaches to finding useful projects are described in the [GEO strategy](docs/en/geo-strategy-v0.1.md).
+## Prior released edition
 
-## What can I use?
+[Historical v1.0.0](https://github.com/HarmoniousFutureFramework/open-mission-framework/tree/v1.0.0) and [prior documentation index](docs/en/README.md). Its manifesto, future memories, scenario library, CROI, economic proposals and activation/GEO strategies remain historical resources, not mandatory commitments or current grant rankings. Future Memories are imagined experiences rather than forecasts.
 
-| I want to… | Resource |
-| --- | --- |
-| Understand the values and purpose | [Manifesto](docs/en/manifesto.md) |
-| Explore possible futures | [40 Future Memory scenarios](docs/en/appendix-a-future-memory-seed-atlas.md) and [600 near/far scenario pairs](docs/en/appendix-b/README.md) |
-| Decide what to build or improve | [Civilization ROI and project assessment](docs/en/appendix-c-civilization-roi-v0.1.md) |
-| Investigate cooperative economic models | [Harmonious Economy](docs/en/appendix-d-harmonious-economy-v0.3.md) and [Trust-Based Contribution Economy](docs/en/trust-based-contribution-economy-v0.1.md) |
-| Understand the roadmap and how people discover the work | [Activation Strategy](docs/en/activation-strategy-v1.0.md), [Open Source Strategy](docs/en/open-source-strategy-v1.0.md), [GEO proposal](docs/en/geo-strategy-v0.1.md) |
+## Rights, citation and contribution
 
-Read the [full Framework](docs/en/open-mission-framework-v1.0.md), [glossary](docs/en/glossary.md) and [documentation index](docs/en/README.md). A Future Memory is an imagined experience, not a forecast or a record of something that has already happened. No scenario constitutes a commitment to implement a specific project. Plans, examples and timelines create no commitments. The economic materials are research proposals; they are not financial products or approved pilots. We want the materials to be useful even to people who do not join the community.
-
-## Version, evidence and citation
-
-Only a separately authorized, explicitly identified release is an official edition. Check the [release record and preparation checklist](RELEASE_READINESS.md), [changelog](CHANGELOG.md) and [editorial history](docs/en/editorial-history.md) for review status, author decisions, editorial changes and limitations. Cite the exact release or commit you read.
-
-Suggested attribution: Serhii Cheromush, *Harmonious Future Framework*, document title and version, language, exact revision URL. Include the applicable license and its link ([CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) for rights-cleared documentation; see [exclusions](LICENSING.md)). Identify adaptations or translations and retain the applicable notices.
-
-## Feedback and reuse
-
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing a correction. Feedback should identify the document, scenario ID or revision and explain the issue; do not include private data. During the initial documentation stage external contributions are not accepted into the repository until the required safeguards and separate authorization are in place.
-
-Rights-cleared documentation is offered under [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt), subject to the [licensing policy and exclusions](LICENSING.md). Apache 2.0 is the policy for future rights-cleared original code. Trademarks, logos, Celestia branding and the specific Man Who character and creative assets are excluded from the automatic documentation grant. Dreamoir is an open book concept; individual entries and third-party content remain protected.
-
-Use the [security policy](SECURITY.md) for confidential security or privacy concerns and follow the [code of conduct](CODE_OF_CONDUCT.md).
+Rights-cleared documentation is under [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt); [policy and exclusions](LICENSING.md) apply. Future original code requires separate Apache 2.0 clearance. No automatic rights in brands, trademarks, private records or creative assets. New v2 materials require the documented per-work release check. Cite original concept, title, language and exact version/commit; see [citation](CITATION.cff) and [changelog](CHANGELOG.md). For proposals follow [CONTRIBUTING](CONTRIBUTING.md); for confidential issues follow [SECURITY](SECURITY.md). No external changes are merged before required human safeguards and approval.
 
 **Build the Future Worth Remembering.**

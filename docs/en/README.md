@@ -1,5 +1,7 @@
 # Harmonious Future Framework — English documentation
 
+**Historical v1 index.** The proposed 2.0 [core and navigation](v2/README.md) are separate; older documentation remains a source and not the current proposed method. See [version status](../v2/VERSION-STATUS.md).
+
 [English](README.md) · [Русский](../ru/README.md) · [Project overview](../../README.md)
 
 Original concept: **Serhii Cheromush**

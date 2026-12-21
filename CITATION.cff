@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite the exact release or commit, document and language. Version 2.0 is a proposed edition; this entry identifies the historical release 1.0.0."
+title: "Harmonious Future Framework"
+type: other
+authors:
+  - given-names: Serhii
+    family-names: Cheromush
+version: "1.0.0"
+repository-code: "https://github.com/HarmoniousFutureFramework/open-mission-framework"
+url: "https://github.com/HarmoniousFutureFramework/open-mission-framework/releases/tag/v1.0.0"
+abstract: "An open documentation framework for people and AI to explore possible harmonious futures and test practical contributions. Applicable rights and exclusions are specified in LICENSING.md."

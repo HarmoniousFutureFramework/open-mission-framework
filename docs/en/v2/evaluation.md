@@ -1,0 +1,53 @@
+# Evaluation protocol and first 100 days
+
+Draft 2.0. This is a proposed preregistration protocol, not a report of completed cycles. [Русский](../../ru/v2/evaluation.md).
+
+## Evidence levels for individual claims
+
+| Level | Available evidence | Not yet established |
+|---|---|---|
+| 0 | Hypothesis, simulation, opinion or proposed test | A real-world effect |
+| 1 | Independently understandable and reproducible description with conditions, method, inputs, outputs, failures and conflicts | A particular project's effect |
+| 2 | A real case with baseline, verified outcome, full costs and limitations, plus required safeguards | Transfer or HFF-specific causation |
+| 3 | Independent replication in another setting, and a strong comparison when claiming superiority | Universal effects or effectiveness at any scale |
+
+Value commitments are recorded separately, not converted into empirical facts by a score. New documentation can be checked for level-1 reproducibility; effectiveness claims remain at 0 until empirical observation. Fictional cases do not change the level.
+
+## Preregister before acting
+
+Before the first session, the coordinator, independent evaluator and receiving operator agree on tool version, hypothesis, success conditions before observation, comparison, permissible costs, admission, consent, risks, stop conditions, timing, missing-data handling and data access. Record what would change their minds. Publish only the permitted portion and change history, never private records.
+
+**Minimum viable method test:** two small routes if voluntary participants and resources are available: dream-led (an initiator-linked project may be used) and resource-led (independent of the initiator). Each can end in accepted contribution, rejection or a reasoned stop. Do not manufacture a failure; document actual refusals and errors.
+
+| Measure | Record |
+|---|---|
+| Time to benefit | Calendar days and person-hours from confirmed need to acceptance; coordination and receiver labor separately |
+| Quality and utility | Receiver-defined acceptance conditions, independent acceptance, defects and corrections |
+| Full costs | Money, labor, support, models/APIs, infrastructure, training and maintenance; mark unknowns |
+| Consent and impact | Refusals, revoked authority, incidents, unplanned impacts, access and participant load |
+| HFF's added value | A comparable ordinary route or strong baseline, with task differences and selection effects disclosed |
+| Transfer | A new team uses a permitted package without creator help; time, new requirements and non-replication reasons |
+| Lived quality | Voluntary participant assessments of time and agency; no diagnosis or mandatory disclosure |
+
+Confirm owners before starting. Proposed roles and dates for each of the 23 criteria are in the [registry](../../v2/data/criteria.json). Empirical effects are at L0; these are not appointments. One or two cases can demonstrate a bounded cycle, not representative population statistics or global causation.
+
+## One 100-day plan
+
+Day 1 follows agreement on owners, admission, budget and evaluation terms. It is not a calendar promise.
+
+| Period | Actions | Verifiable output |
+|---|---|---|
+| 1–20 | Try the 90-minute session with an unfamiliar person; refine the core; agree two small tasks, baseline, effort cap and acceptance; prepare synthetic checks. | Consented roles, permitted records, cards, preregistration or a reasoned stop |
+| 21–60 | Perform bounded safe tests, reject where needed; verify the problem; deliver or receive a result. | Time/cost records, outcomes, errors, permissions, acceptance or refusal |
+| 61–100 | Where feasible finish two cycles, transfer one package to an independent receiver, obtain and test an external correction. | Permitted reports, reproducible package, method changes and clear limits |
+
+Invite two or three independent human reviewers in foresight, commons governance and AI governance; publish their permitted critiques, including negative findings. Plan independent replications and further domains separately; do not launch forty parallel pilots.
+
+## What would change our approach
+
+- An unfamiliar team cannot act without the founder: simplify the core or remove the ineffective step.
+- Ordinary collaboration delivers comparable quality faster or cheaper: recommend that route and revise HFF's hypothesis.
+- Risks, unequal burden or rights violations arise: stop, review and remediate. Future benefit cannot compensate for prohibited harm.
+- Independent consent, financing or admission is missing: a reasoned decision not to start is valid, not a completed pilot.
+
+Before expanding: a functioning bounded cycle, understandable open instructions, a real receiver and an ethically and economically admissible transfer. Level 3 and claims of product effectiveness require independent replication. Revise the method when reasons justify it, not merely to increase a document's score.

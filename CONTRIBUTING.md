@@ -1,5 +1,9 @@
 # Contributing to the documentation
 
+## HFF 2.0 discussion proposal
+
+The revised method explicitly welcomes questions, additions, alternative answers, challenge reports and proposed tests from real people. Use the [draft participation process](docs/en/v2/governance.md), including the criterion or question ID, reason, alternative and test. Public discussion does not authorize anyone to merge external content, create obligations or expand privileges. The existing independent human, rights, security and exact-revision approval gates continue to apply. The proposal is not an official change to repository controls.
+
 A useful correction can be as small as a single word. Please tell us where you found it, what a reader might misunderstand and what wording you suggest. English is the default language for repository descriptions, issues, pull requests and public documentation navigation. Russian-language feedback is also welcome. Keep language editions separate and link to the corresponding page wherever practical. These language conventions do not change the first-release limits on accepting external contributions.
 
 ## Before you submit

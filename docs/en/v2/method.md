@@ -1,0 +1,55 @@
+# The HFF method: from opportunity to a testable result
+
+Draft 2.0. [Русский](../../ru/v2/method.md) · [Core](README.md) · [Toolkit](../../v2/toolkit/README.md).
+
+| Step | Main criteria | Tool | Output | Completion condition |
+|---|---|---|---|---|
+| Vision | K01, K04, K21, K23 | Dream card | A concrete possibility, people, horizon and limits | Author confirms meaning; distinguish imagination from prediction; identify obstacle and first step |
+| Reality | K02, K07, K11, K12 | Opportunity card | Source, gap, existing solutions, counterhypothesis, resource | Practitioner verifies or rejects gap; alternatives considered |
+| Agreement | K05, K06, K08, K10, K15–K17 | Agreement card and decision sheet | Contribution, receiver, rights, budget, deadline, risk | Authority, consent and resources verified; conflicts addressed |
+| Action | K09, K13, K14, K18 | Test plan and stop rules | Result or reasoned stop | Test inside limits; receipt accepted or refusal recorded |
+| Evidence | K03, K19 | Evidence record | Baseline, effect, cost, ambiguity | Conclusion matches strength of evidence; negative results retained |
+| Transfer | K20, K22 | Result and correction card | Version, rights, replication instructions and gaps | Independent recipient can continue or explain what prevents it |
+
+Level 1 means a candidate reproducible description, not proof of effectiveness. Levels 2–3 require observations, including negative results. [Evidence scale and protocol](evaluation.md).
+
+## Five entry points, one method
+
+- **Dream-led:** look for existing solutions, then an actual gap and receivers.
+- **Resource-led:** offer a bounded, available contribution. The receiver confirms the need and terms.
+- **Gap-led:** verify that the problem is genuine and significant before prescribing a solution.
+- **Builder-led:** discover where a working team needs help and agree how it can accept the result.
+- **Evidence-led:** replicate, adapt, reject or improve a solution using existing observations.
+
+At each entry point consider the strongest route without HFF, including helping an existing initiative. Ask what would normally be done and at what cost. Do not use the new method if it adds no value.
+
+## Connect imagination to action
+
+A Future Memory describes a possible experience, fictional or analytical, not a prediction. Record author, language, date and type (artistic anchor, scenario, forecast, target or commitment), assumptions, affected people, desired and undesired developments. A forecast needs a basis and uncertainty; a commitment needs an accountable consenting owner and a deadline.
+
+Use mental contrasting: desired result → real obstacle → if/then plan → action and test. Backcast from a chosen horizon; identify dependencies and unsupported assumptions. Remove the boldest assumption and verify whether the first step is still useful in other scenarios. 2046 and 2089 remain authorial anchors, not a universal deadline. Preserve the historical years and IDs of the 600 prior pairs; local teams choose their own horizons. [40 domain checks (RU)](../../ru/v2/domain-checks.md).
+
+## Choosing between missions: CROI 2.0
+
+The old Appendix C is a historical research proposal, not a current grant priority list. Do not use its ranking of fifteen projects to allocate funding. First check each option's **admissibility**: law and rights, voluntariness and consent, sufficient authority, safety, reversibility or repair, and ecological constraints. Failure or uncertainty on a critical gate means pause, redesign or reject. A high benefit score cannot override such a gate.
+
+Independent assessors then compare a profile rather than a single sum: expected benefit and who receives it; feasibility and full costs; scientific and practical uncertainty; openness and reproducibility; interactions and dependencies across missions; long-term consequences and opportunity costs. Use comparable budgets, horizons and reasoned assumptions. Each assessment records sources, range, confidence, conflict of interest and alternatives.
+
+If an aggregate helps a bounded choice among admissible alternatives, agree weights in advance, test sensitivity and publish the profile. Do not treat one score as the decision. Calibrate the method against alternatives and between independent assessors on real cases. Unverified funding, operator or permission limits a decision to research; it cannot authorize a grant or deployment.
+
+## Trade-offs, dark scenarios and participation
+
+Document at least two real alternatives, who benefits or bears costs, people beyond the immediate team, exit rights, appeal and unresolved differences. For example:
+
+- Accessible mobility versus habitat protection: compare route, season, noise and no-build options; include affected communities and ecological expertise.
+- Open scientific data versus confidentiality: publish authorized metadata and de-identified findings, not personal records; narrow claims if replication requires restricted data.
+- Automation versus loss of income and agency: agree training, support, savings distribution and choice up front; measure wider consequences.
+- Urgent scaling versus risk: run a small reversible test before irreversible investment, with named stop and repair responsibility.
+
+Do not label disagreement consensus. Preserve dissent and decision reasons, use an independent arbiter for conflicts and stop at unacceptable risk. [Governance](governance.md).
+
+## AI and open knowledge
+
+Models can propose alternatives, locate sources, draft cards and test for errors. They do not grant themselves authority, authorize spending, represent affected people or transmit private data by default. A person chooses the goal, grants limited authority and can withdraw it. The project remains accountable for actions, not the appeal of model-generated text.
+
+Reuse existing open knowledge, standards and initiatives first. Build shared infrastructure only for a verified gap that reasonable reuse cannot fill. A commons consists of material with appropriate rights and informed consent; separate systems retain the ability to operate independently.

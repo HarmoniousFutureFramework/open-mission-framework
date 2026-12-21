@@ -1,5 +1,12 @@
 # Changelog
 
+## Proposed 2.0 · draft, 20 December 2026
+
+- Added bilingual short core, one canonical collaboration cycle, method, governance, synthetic simulation disclosure, first-100-day evaluation plan and separate DreamMakers/initiator-linked application.
+- Preserved 23 criteria, 260 provisional answers, 400 legacy question mappings, 40 domain checks, 600 bilingual scenario pairs and 40 atlas index entries. Neutralized founder-linked references in working answers and six scenario wordings; retained original IDs/dates and source commit. No real-person reference roster or interview contents included.
+- Added structured toolkit, synthetic teaching examples, evidence limitations, preliminary related work, version/provenance guidance, proposal intake and citation/AI navigation. New full RU register's EN translation, independent review, real tests, rights and release approval are outstanding.
+- Historical v1.0.0 tag and versioned source files remain unchanged. This entry is a proposal; no merge, release or operational authority is implied.
+
 ## Unreleased
 
 ### 19 December 2026 · English-first localization
