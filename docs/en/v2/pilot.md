@@ -1,6 +1,6 @@
 # First independent pilot — preparation, not a completed test
 
-> **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md) · [Русский](../../ru/v2/pilot.md).
+> **Edition 2.0 · open method · effectiveness not yet tested (L0); independent human review pending.** [Version status](../../v2/VERSION-STATUS.md) · [Русский](../../ru/v2/pilot.md).
 
 Aim: make the first real learning cycle small enough to attempt, without creating a second project to administer HFF. This proposal is independent of the initiator's products and organizations; every participant, budget, start date and case is unassigned/unconfirmed.
 

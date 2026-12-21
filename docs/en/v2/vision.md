@@ -1,6 +1,6 @@
 # Vision and cultural core of Harmonious Future Framework 2.0
 
-**Edition 2.0.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** Original concept: Serhii Cheromush. [Русский](../../ru/v2/vision.md).
+**Edition 2.0.0 · open method · effectiveness not yet tested (L0); independent human review pending.** Original concept: Serhii Cheromush. [Русский](../../ru/v2/vision.md).
 
 Together with the [short core](README.md) and [method](method.md), this document forms part of the active conceptual core of HFF 2.0. It restores the first edition's civilizational mission, imagination, inspiration and cultural tools to that core. This is an editorial integration of the [original v1.0.0 concept](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/open-mission-framework-v1.0.md), particularly §§ 1–6, 11, 13–16. The new 2.0 methodological rules remain in place.
 

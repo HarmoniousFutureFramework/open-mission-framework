@@ -1,6 +1,6 @@
 # HFF 2.0 package map / Карта материалов
 
-Candidate, efficacy untested (L0). The cultural core and operational method are both active; v1 original source remains linked by its historic tag.
+Open method, efficacy untested (L0); independent human review pending. The cultural core and operational method are both active; v1 original source remains linked by its historic tag.
 
 | Start | English | Русский |
 |---|---|---|

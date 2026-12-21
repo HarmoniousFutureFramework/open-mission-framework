@@ -1,6 +1,6 @@
 # HFF 2.0 governance, participation and corrections
 
-> **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md).
+> **Edition 2.0 · open method · effectiveness not yet tested (L0); independent human review pending.** [Version status](../../v2/VERSION-STATUS.md).
 
 Proposed rules v0.1. [Русский](../../ru/v2/governance.md). Describing roles establishes no legal entity, budget, appointment, service guarantee or expanded AI authority.
 

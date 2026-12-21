@@ -1,6 +1,6 @@
 # Evaluation protocol and first 100 days
 
-> **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md).
+> **Edition 2.0 · open method · effectiveness not yet tested (L0); independent human review pending.** [Version status](../../v2/VERSION-STATUS.md).
 
 This is a proposed preregistration protocol, not a report of completed cycles. [Русский](../../ru/v2/evaluation.md).
 

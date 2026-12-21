@@ -1,6 +1,6 @@
 # HFF Lite — one card, 30 minutes
 
-> **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md) · [Русский](../../ru/v2/lite.md).
+> **Edition 2.0 · open method · effectiveness not yet tested (L0); independent human review pending.** [Version status](../../v2/VERSION-STATUS.md) · [Русский](../../ru/v2/lite.md).
 
 Imagine something worth doing, or notice a resource, an unmet need or a team you could help. See the [vision and manifesto](vision.md) for inspiration; keeping a dream private or deciding not to build anything is equally valid.
 
@@ -36,4 +36,4 @@ A solo user may be the card author, researcher and operator for genuinely low-ri
 - [AI facilitator or worksheet](../../v2/toolkit/assistant.md), usable in any text editor or chat; no connected tools or GitHub account needed.
 - To improve HFF, offer a public redacted correction or ask for a verified private channel via the [participation rules](governance.md). No obligation to join a community.
 
-**What is established?** The candidate describes a method and has structurally checked teaching materials. No completed independent real HFF cycle or empirical effectiveness has been established. Use the method as a hypothesis; choose another route if it helps more.
+**What is established?** The edition describes a method and has structurally checked teaching materials. No completed independent real HFF cycle or empirical effectiveness has been established. Use the method as a hypothesis; choose another route if it helps more.

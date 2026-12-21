@@ -1,6 +1,6 @@
 # Read-only structural validation / Структурная проверка
 
-Candidate code, AI-assisted, pending work-specific clearance under proposed Apache 2.0 policy. See [rights register](../docs/v2/RIGHTS-REGISTER.md). No external model, credential, private data or network required during the checks. Do not run untrusted proposed changes with privileged credentials.
+AI-assisted code, cleared for original controlled contributions under Apache 2.0; this guide is CC BY-SA 4.0 within the approved scope. See [rights register](../docs/v2/RIGHTS-REGISTER.md). No external model, credential, private data or network required during the checks. Do not run untrusted proposed changes with privileged credentials.
 
 From the repository:
 
@@ -23,3 +23,5 @@ For a synthetic model test, use `python tools/validate_hff.py --benchmark-inputs
 That one record is a format illustration, not a correct answer or a model result. Collect all 36 before running `python tools/validate_hff.py --benchmark-labels local-results.json`. Retain verbatim outputs, settings, timing and costs locally; independent human reviewer must evaluate explanations and any prohibited real-world claim. Label agreement alone does not demonstrate route safety, capability superiority or HFF effectiveness. No actual model output is bundled.
 
 **RU:** проверка локальная, без внешней модели, секретов и реальных записей. Установите закреплённые зависимости в отдельное окружение; CI только для открытых материалов, с правом чтения. Валидация проверяет структуру, не доказывает согласие, факты, лицензию, семантический перевод или эффект. Для 36 синтетических векторов выгрузите входы без ответов, получите ответы отдельно от каждой модели, затем сравните локально; независимый человек проверяет пояснения и запрещённые операционные утверждения. Результатов моделей пока нет.
+
+Publication-metadata checks verify the version/date, documentary-license field, 84 recorded scoped decisions and L0/review status banners. They do not verify legal ownership, human acceptance or the existence of a release tag.

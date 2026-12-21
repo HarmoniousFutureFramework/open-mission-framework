@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""HFF candidate checks. Local, read-only, no network or model access.
-AI-assisted draft; per-work rights clearance and review pending.
+"""HFF documentation checks. Local, read-only, no network or model access.
+AI-assisted utility; scoped licensing decision in the rights register. Independent human review remains pending.
 """
 from __future__ import annotations
 import argparse
@@ -196,7 +196,17 @@ def validate_package():
     bench=benchmark()
     cff=yaml.safe_load((ROOT/"CITATION.cff").read_text(encoding="utf-8"))
     check(cff["cff-version"]=="1.2.0" and cff["type"]=="dataset" and cff["authors"] and cff["message"] and cff["title"],"CFF basic fields")
-    check("version" not in cff and "date-released" not in cff,"candidate falsely designates a released version")
+    publication_metadata = "version" in cff or "date-released" in cff
+    if publication_metadata:
+        from datetime import date
+        check(cff.get("version")=="2.0.0" and cff.get("license")=="CC-BY-SA-4.0", "publication CFF scope/version")
+        check(bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}",str(cff.get("date-released","")))), "publication CFF date format")
+        date.fromisoformat(str(cff["date-released"]))
+        for lang, status in (("en","open method · effectiveness not yet tested (L0); independent human review pending"),("ru","открытая методология · эффективность не проверена (L0); независимое человеческое ревью предстоит")):
+            for page in (ROOT/"docs"/lang/"v2").glob("*.md"):
+                check(status in page.read_text(encoding="utf-8").splitlines()[2],f"{page.name}: missing publication evidence/review status")
+    else:
+        check("license" not in cff, "candidate CFF must not designate publication clearance")
     # Whole checked-out tree: relative file links (not current external URLs or all heading anchors).
     link_count=0
     for file in ROOT.rglob("*.md"):
@@ -227,11 +237,15 @@ def validate_package():
     rights=(ROOT/"docs/v2/RIGHTS-REGISTER.md").read_text(encoding="utf-8")
     scope=re.findall(r"^\| `([^`]+)` \|",rights,re.M)
     check(len(scope)==len(set(scope)) and all((ROOT/x).is_file() for x in scope),"rights paths missing/duplicate")
+    if publication_metadata:
+        rows=[line for line in rights.splitlines() if line.startswith("| `")]
+        check(len(rows)==84 and all(line.endswith("| Cleared (controlled scope) |") for line in rows), "publication register decisions missing")
+        check("0a34a7c9e03245f9c68b79c3a7f72060be736937" in rights, "missing reviewed rights baseline")
     expected_active={file.relative_to(ROOT).as_posix() for file in active_files if file.is_file()}
     check(expected_active <= set(scope),"active v2 paths missing from rights register")
     print(f"PASS: 23 criteria; 260+260 Q&A; 400 crosswalk; 40+40 checks; 600 original + 40 adverse scenario pairs; 40 atlas entries; 5 sourced leads; {len(agenda)} open questions.")
     print(f"PASS: 18 schema records; 4 negative schema cases; {len(bench)} oracle labels; two original 12-principle manifesto bodies; {link_count} relative file links; {len(scope)} rights-register paths. CFF basic fields.")
-    print("Structural results only. No independent human approval, rights clearance, full semantic parity, privacy certification, model performance or field evidence.")
+    print("Structural results only. No independent human approval, independent rights verification, full semantic parity, privacy certification, model performance or field evidence.")
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)

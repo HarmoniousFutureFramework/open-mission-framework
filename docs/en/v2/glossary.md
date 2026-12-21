@@ -1,6 +1,6 @@
 # Glossary — proposed HFF 2.0
 
-> **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md).
+> **Edition 2.0 · open method · effectiveness not yet tested (L0); independent human review pending.** [Version status](../../v2/VERSION-STATUS.md).
 
 - **Harmonious futures:** plural possible futures in which genuine capabilities and flourishing expand within dignity, agency, rights and living-planet limits; not a measurable universal score.
 - **DreamMakers:** people realizing their own large constructive dreams and helping others do the same; an initiative/community context, not a prerequisite for HFF.

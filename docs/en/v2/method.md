@@ -1,6 +1,6 @@
 # The HFF method: from opportunity to a testable result
 
-> **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md).
+> **Edition 2.0 · open method · effectiveness not yet tested (L0); independent human review pending.** [Version status](../../v2/VERSION-STATUS.md).
 
 [Русский](../../ru/v2/method.md) · [Core](README.md) · [Vision and cultural core](vision.md) · [Toolkit](../../v2/toolkit/README.md).
 

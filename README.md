@@ -1,6 +1,6 @@
 # Harmonious Future Framework
 
-> **Status:** open method candidate, effectiveness not yet tested (L0). Structural tests are not field evidence; human review and work-specific rights clearance are pending.
+> **Status:** open method, effectiveness not yet tested (L0). Structural tests are not field evidence; independent human review remains pending. Work-specific rights decisions are recorded in the register.
 
 [English](README.md) · [Русский](README.ru.md)
 
@@ -12,9 +12,9 @@ The future is not predetermined. People can pursue different dreams and still co
 
 We help people imagine their own futures, find inspiration, find one another and realize their own hopeful, constructive dreams. The [manifesto, Man Who, Future Memories and Collective Dreamoir](docs/en/v2/vision.md) form HFF’s cultural core. The 2.0 practical method turns voluntary opportunities for cooperation into testable work.
 
-## HFF 2.0 — proposed edition
+## HFF 2.0.0 — open method
 
-**Edition 2.0.0 is a candidate until a separately authorized official release/tag v2.0.0 points to the exact approved revision.** The v1.0.0 tag is retained as the historical first edition. Read the [version status](docs/v2/VERSION-STATUS.md) and [review and release checklist](docs/v2/REVIEW-TRACE.md).
+**The separately authorized tag v2.0.0 identifies the official publication of edition 2.0.0.** The v1.0.0 tag is retained as the historical first edition. Read the [version status](docs/v2/VERSION-STATUS.md) and [review and release checklist](docs/v2/REVIEW-TRACE.md).
 
 Start with [HFF Lite: one card, 30 minutes](docs/en/v2/lite.md), the [core and 90-minute session](docs/en/v2/README.md), or go directly to the [six-step method](docs/en/v2/method.md). Begin with your dream, an unmet need, a resource you can offer or an existing team. No membership or specific platform is required.
 

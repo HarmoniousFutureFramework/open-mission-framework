@@ -1,6 +1,6 @@
 # 40 domains: transferability checks
 
-> **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md).
+> **Edition 2.0 · open method · effectiveness not yet tested (L0); independent human review pending.** [Version status](../../v2/VERSION-STATUS.md).
 
 Draft taxonomy. FMC scenarios are fictional hypotheses, not confirmed projects. Each question is a proposed check of the tension between opportunities and constraints, not a result. Domain 01 uses a neutral title. AI-assisted translation of the [Russian register](../../ru/v2/domain-checks.md); not independently human-verified.
 

@@ -1,6 +1,6 @@
 # 260 questions and provisional answers for HFF 2.0
 
-> **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md).
+> **Edition 2.0 · open method · effectiveness not yet tested (L0); independent human review pending.** [Version status](../../v2/VERSION-STATUS.md).
 
 These are entirely synthetic, AI-generated provisional answers for discussion, not statements, votes or endorsements by real people. See the [method and limits of the simulation](simulation.md). No answer alone establishes a fact or promises an effect.
 

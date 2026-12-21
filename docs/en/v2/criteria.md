@@ -1,8 +1,8 @@
 # 23 HFF 2.0 criteria
 
-> **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md).
+> **Edition 2.0 · open method · effectiveness not yet tested (L0); independent human review pending.** [Version status](../../v2/VERSION-STATUS.md).
 
-Status: proposed edition 2.0.0; release is established by the exact authorized tag, not by this draft text. All empirical claims are at level 0. The English main questions, success conditions and minimum checks are translations of the canonical Russian conceptual text. The [full 260-question and provisional-answer register](questions-and-answers.md) is available in English and [Russian](../../ru/v2/questions-and-answers.md). Separate advisory AI cross-reading improved parity; independent human verification remains outstanding. No role is an appointment; days are prospective, after authorization and resourcing.
+Status: edition 2.0.0; official publication is established by the exact authorized tag. All empirical claims are at level 0. The English main questions, success conditions and minimum checks are translations of the canonical Russian conceptual text. The [full 260-question and provisional-answer register](questions-and-answers.md) is available in English and [Russian](../../ru/v2/questions-and-answers.md). Separate advisory AI cross-reading improved parity; independent human verification remains outstanding. No role is an appointment; days are prospective, after authorization and resourcing.
 
 | ID | Main question and criterion | Success condition | Minimum viable check | Proposed role / deadline | What would count against it |
 |---|---|---|---|---|---|

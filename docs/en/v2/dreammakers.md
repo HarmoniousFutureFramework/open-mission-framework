@@ -1,6 +1,6 @@
 # DreamMakers — a separate context for applying HFF
 
-> **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md).
+> **Edition 2.0 · open method · effectiveness not yet tested (L0); independent human review pending.** [Version status](../../v2/VERSION-STATUS.md).
 
 Draft, not legal, financial or organizational documentation. [Русский](../../ru/v2/dreammakers.md).
 
