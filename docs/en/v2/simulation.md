@@ -4,7 +4,7 @@
 
 **Method disclosure · synthetic outputs, not real people's opinions.**
 
-HFF 2.0 draws on a thought experiment using interdisciplinary professional perspectives. An internal set of reference profiles comprises **222 distinct people across 25 areas**. The editorial aspiration was to draw inspiration from people with exceptional professional capabilities and achievements, constructive work, responsibility toward others, ethical qualities and cooperation experience. These are selection aspirations, not an objective ranking, an identity assessment or verification that each person meets an ethical standard.
+HFF 2.0 draws on a thought experiment using interdisciplinary professional perspectives. An internal set of reference profiles comprises **222 distinct people across 25 areas**. The editorial selection sought inspiration from varied professional achievements, constructive work, responsibility toward others, ethical reflection and cooperation experience. These are thematic selection aspirations, not an objective ranking, an identity assessment or verification of any individual’s ethical qualities.
 
 Areas include science and engineering, education, health, ecology, local initiatives, culture, creativity, entrepreneurship, economics, investment, industry, AI, sport and public service. This purposively curated set is not a random or representative sample and cannot speak for humanity, a profession or a culture.
 

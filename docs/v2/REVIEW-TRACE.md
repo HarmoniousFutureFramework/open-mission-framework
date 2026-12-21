@@ -50,17 +50,28 @@ The maintainer requested a further correction pass after receiving all five repo
 
 The maintainer separately authorized only the read-only GitHub CI for document/CSV/JSON validation on 20 December 2026. Local validator runs in an isolated environment, no repository writes by the workflow, no secrets or deployment. Actual CI status at the new SHA must be verified separately. Candidate software and rights remain pending in the work register.
 
-## Required before the official 2.0 release
+## Repeat external advisory review (342ac7d)
 
-- [ ] Human confirms the exact proposed revision, wording, rights and scope of publication, including attribution and translations; no third-party report, private list, invitee names, private links or personal records published.
-- [ ] Independent cross-AI and human review of the actual diff; not approval by its author or drafting assistant. Resolve findings separately for Russian source, English summary/translation and data. No score from the first-edition critiques is the score of this draft.
-- [ ] Verify structures, 23/260/400/40/600 coverage, translations and safety/privacy. Local automated structure, linkage and schema checks passed; check CI at the exact head and independently verify meaning/privacy. Static checks are necessary, not sufficient.
-- [ ] Clarify external input process, independent decision-makers, private reporting and repository controls without expanding AI authority; follow SECURITY and AGENTS.
-- [x] Full AI-assisted EN rendering of the 260 questions/answers and 40 domain checks; separate AI cross-reading performed.
-- [ ] Qualified human cross-reading of the full English registers and corrected bilingual criteria; record any subsequent decisions and revisions.
-- [ ] Review and approve a baseline, proposed resource limits, independent evaluators and preregistration plan for at least one real independent route. The [pilot preparation](../en/v2/pilot.md) is a proposal with roles unassigned, not a real start. Clearly distinguish release of a method from empirical validation of its effectiveness.
-- [ ] Confirm the documented PR #11 sequencing and recheck mergeability against the actual base. Do not publish a tag or edit the older tag until the maintainer makes the separate release decision.
-- [ ] Complete the [per-work register](RIGHTS-REGISTER.md) by approving or excluding each proposed work; determine which documentation, structured data and schemas are rights-cleared under CC BY-SA 4.0; future software is separately subject to Apache 2.0 policy. Do not imply rights in excluded marks or data.
+Four completed distinct-model reports (Claude, Gemini, Grok and Muse) concerned [342ac7db5dad9a1f8d6bfce45de3bac86b71bf13](https://github.com/HarmoniousFutureFramework/open-mission-framework/commit/342ac7db5dad9a1f8d6bfce45de3bac86b71bf13). Each found no remaining methodological blocker to publishing an open documentation method with honest untested-effectiveness status and subject to its release conditions. Coverage varied, and some relied on summaries or prior reads. Portal One's earlier advisory input remains recorded; no completed repeat review was available at the maintainer's decision to finalize with four. The reports remain private. These are judgments about that revision, not human or release approval of this follow-up.
+
+The new review dispositions and technical checks are indexed in [external-review response](EXTERNAL-REVIEW-RESPONSE.md) and [static checks](STATIC-CHECKS.md). Only the narrowly scoped editorial and validation follow-up is proposed; original manifesto bodies, source answer cells, scenario content/dates and evidence status are retained.
+
+## Before official 2.0 publication
+
+- [x] Obtain advisory distinct-model review of the prior exact candidate (four completed reports at 342ac7d). Complete AI-assisted EN rendering and cross-reading of the 260 Q&A and 40 domain checks. These are not independent human review.
+- [ ] Verify the final candidate diff/tree against 342ac7d, including the scoped follow-up and any authorized final metadata/rights changes; review the actual final CI, safety/privacy and semantic limitations. Record which human reviewed what; the maintainer must read the exact diff and accept the release scope, including bilingual core/manifesto and translation limitations. Qualified independent human cross-reading remains outstanding; changing when it is required needs explicit maintainer decision, without representing an unfinished review as complete.
+- [ ] Complete [per-work rights decisions](RIGHTS-REGISTER.md) against the exact covered work and scope, individually clear or exclude unresolved works; explicitly decide code/configuration, and retain supporting evidence privately. Confirm no private roster, reports, entries or personal records.
+- [ ] Review and approve/reject the proposed sequence: PR #12 first (documentation release), then reconcile PR #11 separately against updated main; overlap README.md, README.ru.md, llms.txt. Preserve the v2 canonical entry and the historical v1 AI-accessibility content. Recheck actual base and tree immediately before integration. Do not merge either PR on this plan alone.
+- [ ] Authorize release-state conversion only after the above decisions; verify publication-state diff, actual licensed package and final CI. Retain L0 and actual human-review status. See [version status](VERSION-STATUS.md). The maintainer separately authorizes merge of the exact reviewed revision and release/tag of the approved tree. No historical tag rewrite.
+- [ ] Confirm that the public package is only a documentation release; no activation of collection, external merge, funds, pilots or authority. Do not solicit private entries before the [Collective Dreamoir safeguards](../en/v2/governance.md#collective-dreamoir-privacy-and-participation-prerequisites) have been met.
+
+## After documentation release / before actual activity (open)
+
+- Qualified independent human review of complete RU/EN registers and method; make corrections transparently, unless already required and completed before publication by the maintainer's decision. Never claim full semantic parity from structural checks.
+- Test Lite with unfamiliar volunteers and record actual costs/refusals; confirm pilot coordinator, confidential contact, consent, independent reviewer and resources; review/preregister the actual route before any real cycle. The proposed 100-day plan is not an appointment, cost commitment or empirical result.
+- No real Collective Dreamoir collection until a qualified privacy/safeguarding design, actual accountable roles, verified contact, consent and lawful handling are in place. No external contribution merge until independent decision-makers and applicable repository safeguards are established. These gates are prerequisites to activity, not fictionally cleared by a documentation tag.
+- Conduct independent field cycles, comparator, model benchmark and replication, publish negative outcomes and actual evidence levels. No field efficacy claims from L0 material.
+- Develop external community and economic arrangements only after separate rights, risk and resource review.
 
 ## What remains outside scope
 

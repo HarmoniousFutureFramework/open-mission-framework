@@ -31,3 +31,8 @@ Direct comparison with c3bfa8d confirmed both vision files and six-step tables b
 
 No complete human or independent distinct-model acceptance of this follow-up, no measured performance or L2/L3 field evidence. Do not infer the original simulation's prompt or individual opinions.
 
+
+
+## Repeat-review defect verification and scoped finalization
+
+On the reviewed 342ac7d tree, inspect the exact UTF-8 blobs of RU vision, the open-research-question register K10.10 and EN K15. No Unicode replacement character or literal redaction token occurs in the source files. EN K15 success text in Markdown and criteria.json is complete and identical: “An accessible route to funding or resources exists, with an agreed risk bearer and coverage of obligations.” The corresponding RU text and K10.10 question are complete. Treat the reported artifacts as not reproduced in the source, not as a silent alteration. The validator's source scan and targeted equality checks are extended to protect these fields. Preserve both manifesto bodies and underlying answer/scenario data. Local structural checks and exact remote CI must be reported for the new head separately; no human clearance or semantic certification is inferred.

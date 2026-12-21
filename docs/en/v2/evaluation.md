@@ -2,7 +2,7 @@
 
 > **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md).
 
-Draft 2.0. This is a proposed preregistration protocol, not a report of completed cycles. [Русский](../../ru/v2/evaluation.md).
+This is a proposed preregistration protocol, not a report of completed cycles. [Русский](../../ru/v2/evaluation.md).
 
 ## Evidence levels for individual claims
 

@@ -1,6 +1,6 @@
 # Harmonious Future Framework 2.0
 
-**Edition 2.0.0 · candidate until the exact reviewed version is officially released.** Original concept: Serhii Cheromush. AI-assisted editorial translation and design; independent human review and field tests remain outstanding. [Русский](../../ru/v2/README.md).
+**Edition 2.0.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** Original concept: Serhii Cheromush. AI-assisted editorial translation and design; independent human review and field tests remain outstanding. [Русский](../../ru/v2/README.md).
 
 ## What HFF is for
 
@@ -77,6 +77,6 @@ Earth and life on it take precedence over promises of distant achievements. Futu
 
 The question register is a research reference, not an entry examination. Every question, provisional answer, criterion, example and tool is open to reasoned correction, addition and disagreement. See [governance](governance.md). The first edition's history and licensing boundaries remain intact; v2 does not claim its hypotheses have been demonstrated.
 
-**Version rule.** Until an exact revision passes review and receives a separate release decision, the official edition remains v1.0.0. Once 2.0 is approved this page should become the main entry point; older materials remain historical sources. The Russian conceptual source is preserved. English includes the full 260-question/answer and 40-domain-check registers; it is an AI-assisted editorial translation, separately AI cross-read but not independently human-verified. Record language discrepancies openly and correct both versions rather than silently changing meaning.
+**Version rule.** The [version status](../../v2/VERSION-STATUS.md) defines the current official edition and publication decision. This page is the proposed v2 entry; earlier materials remain historical sources. The Russian conceptual source is preserved. English includes the full 260-question/answer and 40-domain-check registers; it is an AI-assisted editorial translation, separately AI cross-read but not independently human-verified. Record language discrepancies openly and correct both versions rather than silently changing meaning.
 
 For the research agenda, see [unanswered questions](../../v2/data/open-research-questions.csv), [adverse alternatives](../../v2/data/adverse-scenario-pairs.csv) and [pilot preparation](pilot.md).

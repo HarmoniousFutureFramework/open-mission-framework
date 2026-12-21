@@ -12,6 +12,10 @@
 
 The restored vision and original manifesto remain active. Editorial and verification changes include Lite, proportionate safeguards, difficult-choice handling, research and adverse-scenario registers, provenance and citation corrections, pilot preparation and read-only package validation. See the [external-review dispositions](docs/v2/EXTERNAL-REVIEW-RESPONSE.md). Proposed edition only; all historical tags remain intact.
 
+## Final candidate editorial preparation after 342ac7d (not released)
+
+- Four completed repeat advisory reviews found no methodological blocker to an open documentation method under honest L0 status, subject to remaining publication decisions. Removed duplicated, obsolete draft labels while retaining truthful candidate status; separated publication gates from future operational work; proposed PR #12 before reconciling #11. Added bilingual Collective Dreamoir collection/privacy prerequisites and clarified the reference-selection description without identifying anyone. Extended source-integrity checks for the reported text artifacts. No release, merge, rights clearance or actual human/pilot result is asserted.
+
 ## Unreleased
 
 ### 19 December 2026 · English-first localization

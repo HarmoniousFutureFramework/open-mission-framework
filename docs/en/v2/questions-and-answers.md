@@ -2,8 +2,6 @@
 
 > **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md).
 
-**Status: public review candidate, not an approved release.**
-
 These are entirely synthetic, AI-generated provisional answers for discussion, not statements, votes or endorsements by real people. See the [method and limits of the simulation](simulation.md). No answer alone establishes a fact or promises an effect.
 
 Types: V — value proposal; M — proposed mechanism; F — verifiable fact or research gap; T — test protocol. Empirical claims remain at level 0. No effect level is assigned to value or mechanism proposals.

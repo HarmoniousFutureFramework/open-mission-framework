@@ -1,6 +1,6 @@
 # Vision and cultural core of Harmonious Future Framework 2.0
 
-**Edition 2.0.0 · candidate, not an approved release.** Original concept: Serhii Cheromush. [Русский](../../ru/v2/vision.md).
+**Edition 2.0.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** Original concept: Serhii Cheromush. [Русский](../../ru/v2/vision.md).
 
 Together with the [short core](README.md) and [method](method.md), this document forms part of the active conceptual core of HFF 2.0. It restores the first edition's civilizational mission, imagination, inspiration and cultural tools to that core. This is an editorial integration of the [original v1.0.0 concept](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/aa5e063270464a6c6b6502a29ee84040c587bd99/docs/ru/open-mission-framework-v1.0.md), particularly §§ 1–6, 11, 13–16. The new 2.0 methodological rules remain in place.
 
@@ -49,6 +49,8 @@ A **Dreamoir** is a book in which a person can record dreams they would like to 
 **Collective Dreamoir** is the idea of a shared map of human imagination built from voluntarily contributed visions of the future. It can help reveal recurring hopes and problems, similarities and differences across cultures, and groups whose dreams and capabilities complement one another. It is an invitation to meet, help one another, create and explore new opportunities, not a vote for a single future, a ranking of people or a mechanism for compulsory allocation of resources.
 
 Publication of an entry requires appropriate permission from its author and respect for affected people's rights. Private entries remain private. Choosing not to participate or share a dream, and the right to revise one's vision, must not prevent access to HFF. No AI simulation substitutes for real voices, consent or collective co-authorship.
+
+Before collecting entries into a shared Dreamoir, follow the [privacy and participation prerequisites](governance.md#collective-dreamoir-privacy-and-participation-prerequisites). No collection channel or consent is created by this document.
 
 ## From cultural mission to testable action
 

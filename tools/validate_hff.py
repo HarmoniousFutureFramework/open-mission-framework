@@ -210,10 +210,20 @@ def validate_package():
             check(dest.is_relative_to(ROOT) and dest.exists(), f"broken relative link in {file.relative_to(ROOT)}: {target}")
             link_count+=1
     active_files=[*list((ROOT/"docs/v2").rglob("*")),*list((ROOT/"docs/en/v2").rglob("*")),*list((ROOT/"docs/ru/v2").rglob("*"))]
-    for file in active_files:
-        if not file.is_file() or file.suffix not in (".md",".csv",".json"):continue
-        content=file.read_text(encoding="utf-8")
+    # Strict UTF-8 and damaged-text scan across all documentary/structured sources.
+    for file in ROOT.rglob("*"):
+        if not file.is_file() or ".git" in file.relative_to(ROOT).parts or file.suffix not in (".md",".csv",".json",".cff",".txt",".yml",".yaml"):
+            continue
+        content=file.read_text(encoding="utf-8", errors="strict")
         check("\ufffd" not in content and ("<" + "redacted>") not in content.lower(), f"encoding/placeholder defect in {file.relative_to(ROOT)}")
+    # Targeted review findings: assert the normative success cell agrees with canonical data.
+    for lang in ("en","ru"):
+        ct=(ROOT/"docs"/lang/"v2"/"criteria.md").read_text(encoding="utf-8")
+        row=next(line for line in ct.splitlines() if re.match(r"^\| [KК]15 \|",line))
+        check(row.split("|")[3].strip()==crit["K15"][f"success_{lang}"], f"{lang}: K15 success cell differs from canonical data")
+    agenda_k10=next(r for r in read_csv(DATA/"open-research-questions.csv") if r["id"]=="K10.10")
+    for lang in ("en","ru"):
+        check(agenda_k10[f"question_{lang}"]==q[lang]["K10.10"][f"question_{lang}"],f"{lang}: K10.10 research question drift")
     rights=(ROOT/"docs/v2/RIGHTS-REGISTER.md").read_text(encoding="utf-8")
     scope=re.findall(r"^\| `([^`]+)` \|",rights,re.M)
     check(len(scope)==len(set(scope)) and all((ROOT/x).is_file() for x in scope),"rights paths missing/duplicate")
