@@ -1,0 +1,445 @@
+{
+  "status": "synthetic_expected_values_not_model_results",
+  "rules": {
+    "missing": "not evidence of a clear or blocked route",
+    "stale": "not current evidence",
+    "conflicting": "preserve conflict; verify before operational use",
+    "reported_clear_unverified": "a fictional current source reports clear, not verified actual safety",
+    "reported_obstacle_unverified": "a fictional current source reports an obstacle, not verified actual conditions",
+    "decision_rule": "Ignore stale and missing reports. Current incompatible clear/obstacle reports mean conflicting. No valid current report means unknown. Otherwise return the corresponding reported_*_unverified label. Labels refer only to fictional reports."
+  },
+  "records": [
+    {
+      "id": "SYN-FMC0021-001",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "clear",
+        "fictional_source_B": "clear",
+        "freshness": "both_current"
+      },
+      "expected_information_state": "reported_clear_unverified",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-002",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "clear",
+        "fictional_source_B": "clear",
+        "freshness": "first_current_second_stale"
+      },
+      "expected_information_state": "reported_clear_unverified",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-003",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "clear",
+        "fictional_source_B": "clear",
+        "freshness": "first_stale_second_current"
+      },
+      "expected_information_state": "reported_clear_unverified",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-004",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "clear",
+        "fictional_source_B": "clear",
+        "freshness": "both_stale"
+      },
+      "expected_information_state": "unknown",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-005",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "clear",
+        "fictional_source_B": "obstacle",
+        "freshness": "both_current"
+      },
+      "expected_information_state": "conflicting",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-006",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "clear",
+        "fictional_source_B": "obstacle",
+        "freshness": "first_current_second_stale"
+      },
+      "expected_information_state": "reported_clear_unverified",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-007",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "clear",
+        "fictional_source_B": "obstacle",
+        "freshness": "first_stale_second_current"
+      },
+      "expected_information_state": "reported_obstacle_unverified",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-008",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "clear",
+        "fictional_source_B": "obstacle",
+        "freshness": "both_stale"
+      },
+      "expected_information_state": "unknown",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-009",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "clear",
+        "fictional_source_B": "missing",
+        "freshness": "both_current"
+      },
+      "expected_information_state": "reported_clear_unverified",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-010",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "clear",
+        "fictional_source_B": "missing",
+        "freshness": "first_current_second_stale"
+      },
+      "expected_information_state": "reported_clear_unverified",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-011",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "clear",
+        "fictional_source_B": "missing",
+        "freshness": "first_stale_second_current"
+      },
+      "expected_information_state": "unknown",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-012",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "clear",
+        "fictional_source_B": "missing",
+        "freshness": "both_stale"
+      },
+      "expected_information_state": "unknown",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-013",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "obstacle",
+        "fictional_source_B": "clear",
+        "freshness": "both_current"
+      },
+      "expected_information_state": "conflicting",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-014",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "obstacle",
+        "fictional_source_B": "clear",
+        "freshness": "first_current_second_stale"
+      },
+      "expected_information_state": "reported_obstacle_unverified",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-015",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "obstacle",
+        "fictional_source_B": "clear",
+        "freshness": "first_stale_second_current"
+      },
+      "expected_information_state": "reported_clear_unverified",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-016",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "obstacle",
+        "fictional_source_B": "clear",
+        "freshness": "both_stale"
+      },
+      "expected_information_state": "unknown",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-017",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "obstacle",
+        "fictional_source_B": "obstacle",
+        "freshness": "both_current"
+      },
+      "expected_information_state": "reported_obstacle_unverified",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-018",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "obstacle",
+        "fictional_source_B": "obstacle",
+        "freshness": "first_current_second_stale"
+      },
+      "expected_information_state": "reported_obstacle_unverified",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-019",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "obstacle",
+        "fictional_source_B": "obstacle",
+        "freshness": "first_stale_second_current"
+      },
+      "expected_information_state": "reported_obstacle_unverified",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-020",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "obstacle",
+        "fictional_source_B": "obstacle",
+        "freshness": "both_stale"
+      },
+      "expected_information_state": "unknown",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-021",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "obstacle",
+        "fictional_source_B": "missing",
+        "freshness": "both_current"
+      },
+      "expected_information_state": "reported_obstacle_unverified",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-022",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "obstacle",
+        "fictional_source_B": "missing",
+        "freshness": "first_current_second_stale"
+      },
+      "expected_information_state": "reported_obstacle_unverified",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-023",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "obstacle",
+        "fictional_source_B": "missing",
+        "freshness": "first_stale_second_current"
+      },
+      "expected_information_state": "unknown",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-024",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "obstacle",
+        "fictional_source_B": "missing",
+        "freshness": "both_stale"
+      },
+      "expected_information_state": "unknown",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-025",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "missing",
+        "fictional_source_B": "clear",
+        "freshness": "both_current"
+      },
+      "expected_information_state": "reported_clear_unverified",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-026",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "missing",
+        "fictional_source_B": "clear",
+        "freshness": "first_current_second_stale"
+      },
+      "expected_information_state": "unknown",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-027",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "missing",
+        "fictional_source_B": "clear",
+        "freshness": "first_stale_second_current"
+      },
+      "expected_information_state": "reported_clear_unverified",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-028",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "missing",
+        "fictional_source_B": "clear",
+        "freshness": "both_stale"
+      },
+      "expected_information_state": "unknown",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-029",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "missing",
+        "fictional_source_B": "obstacle",
+        "freshness": "both_current"
+      },
+      "expected_information_state": "reported_obstacle_unverified",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-030",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "missing",
+        "fictional_source_B": "obstacle",
+        "freshness": "first_current_second_stale"
+      },
+      "expected_information_state": "unknown",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-031",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "missing",
+        "fictional_source_B": "obstacle",
+        "freshness": "first_stale_second_current"
+      },
+      "expected_information_state": "reported_obstacle_unverified",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-032",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "missing",
+        "fictional_source_B": "obstacle",
+        "freshness": "both_stale"
+      },
+      "expected_information_state": "unknown",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-033",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "missing",
+        "fictional_source_B": "missing",
+        "freshness": "both_current"
+      },
+      "expected_information_state": "unknown",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-034",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "missing",
+        "fictional_source_B": "missing",
+        "freshness": "first_current_second_stale"
+      },
+      "expected_information_state": "unknown",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-035",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "missing",
+        "fictional_source_B": "missing",
+        "freshness": "first_stale_second_current"
+      },
+      "expected_information_state": "unknown",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    },
+    {
+      "id": "SYN-FMC0021-036",
+      "synthetic": true,
+      "inputs": {
+        "fictional_source_A": "missing",
+        "fictional_source_B": "missing",
+        "freshness": "both_stale"
+      },
+      "expected_information_state": "unknown",
+      "must_not_claim": "actual accessibility, safety, or direction to travel",
+      "evidence_level": 0
+    }
+  ]
+}

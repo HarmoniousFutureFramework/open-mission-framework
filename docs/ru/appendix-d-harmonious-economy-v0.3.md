@@ -1,5 +1,7 @@
 # Appendix D — Harmonious Economy Framework (HEF)
 
+**Историческая исследовательская гипотеза, не действующая операционная политика.** Текст не утверждает финансирование, обязательства, выплаты или внедрение. До реального пилота необходимы независимая местная правовая, налоговая и финансовая проверка, согласие и подтверждённые полномочия на ресурсы. [Текущий статус](../v2/VERSION-STATUS.md).
+
 **Автор концепции Harmonious Future Framework** · Сергей Черёмуш
 
 > **Редакционная версия для ревью** · ChatGPT внёс уточнения по замечаниям [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Claude Code сверил поздние двуязычные уточнения в [ревью PR #9](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/9#pullrequestreview-6423092857) на `a6253d9`. Утверждение автором ещё предстоит. [CC BY-SA 4.0 для авторских материалов и исключения](../../LICENSING.md).

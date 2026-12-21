@@ -1,0 +1,102 @@
+kind,field,type,meaning_en_ru,required
+dream,kind,const:dream,Discriminator for this record kind / Дискриминатор типа записи,true
+dream,id,string,Common record metadata / Общие метаданные,true
+dream,project_id,string,Common record metadata / Общие метаданные,true
+dream,version,string,Common record metadata / Общие метаданные,true
+dream,status,string,Common record metadata / Общие метаданные,true
+dream,synthetic,boolean,Common record metadata / Общие метаданные,true
+dream,share_scope,string,Common record metadata / Общие метаданные,true
+dream,possibility,string,Desired possibility / Желаемая возможность,true
+dream,receivers,string,Intended receivers / Получатели,true
+dream,horizon,string,Horizon / Горизонт,true
+dream,date_type,string,Date type / Тип даты,true
+dream,assumptions,string,Assumptions / Предпосылки,true
+dream,obstacle,string,Main obstacle / Препятствие,true
+dream,if_then,string,If/then step / Условный план,true
+dream,limits,string,Rights and unwanted outcome / Права и нежелательный исход,true
+opportunity,kind,const:opportunity,Discriminator for this record kind / Дискриминатор типа записи,true
+opportunity,id,string,Common record metadata / Общие метаданные,true
+opportunity,project_id,string,Common record metadata / Общие метаданные,true
+opportunity,version,string,Common record metadata / Общие метаданные,true
+opportunity,status,string,Common record metadata / Общие метаданные,true
+opportunity,synthetic,boolean,Common record metadata / Общие метаданные,true
+opportunity,share_scope,string,Common record metadata / Общие метаданные,true
+opportunity,gap,string,Gap / Пробел,true
+opportunity,sources,string,Sources / Источники,true
+opportunity,receiver_validation,string,Receiver validation / Подтверждение,true
+opportunity,existing_builders,string,Existing solutions / Действующие команды,true
+opportunity,resources,string,Available resources / Ресурсы,true
+opportunity,alternatives,string,"Alternatives, no-action / Альтернативы",true
+opportunity,counterhypothesis,string,Counterhypothesis / Контргипотеза,true
+opportunity,minimum_test,string,Minimum intervention / Минимальный опыт,true
+agreement,kind,const:agreement,Discriminator for this record kind / Дискриминатор типа записи,true
+agreement,id,string,Common record metadata / Общие метаданные,true
+agreement,project_id,string,Common record metadata / Общие метаданные,true
+agreement,version,string,Common record metadata / Общие метаданные,true
+agreement,status,string,Common record metadata / Общие метаданные,true
+agreement,synthetic,boolean,Common record metadata / Общие метаданные,true
+agreement,share_scope,string,Common record metadata / Общие метаданные,true
+agreement,offerer,string,Offerer / Вкладчик,true
+agreement,receiver,string,Receiver / Получатель,true
+agreement,authority,string,Authority / Полномочия,true
+agreement,consent,string,Explicit mutual consent / Согласие,true
+agreement,deliverable,string,Result / Результат,true
+agreement,acceptance,string,Acceptance / Приёмка,true
+agreement,deadline,string,Deadline / Срок,true
+agreement,costs_and_support,string,"Costs, maintenance / Затраты и поддержка",true
+agreement,rights,string,Rights / Права,true
+agreement,exit,string,Exit and stop / Выход и остановка,true
+decision,kind,const:decision,Discriminator for this record kind / Дискриминатор типа записи,true
+decision,id,string,Common record metadata / Общие метаданные,true
+decision,project_id,string,Common record metadata / Общие метаданные,true
+decision,version,string,Common record metadata / Общие метаданные,true
+decision,status,string,Common record metadata / Общие метаданные,true
+decision,synthetic,boolean,Common record metadata / Общие метаданные,true
+decision,share_scope,string,Common record metadata / Общие метаданные,true
+decision,gates,string,Pass/fail/unknown admission gates / Допуски,true
+decision,options,string,Alternatives and distribution / Варианты и распределение,true
+decision,costs_uncertainty,string,Costs and uncertainty / Затраты и неопределённость,true
+decision,conflicts,string,Conflicts and dissent / Конфликт и несогласие,true
+decision,reviewer,string,Reviewer / Проверяющий,true
+decision,decision,string,Decision and reason / Решение,true
+decision,test_scope,string,Scope / Границы,true
+decision,stop_rule,string,Stop rule / Остановка,true
+decision,owner_and_repair,string,"Owner and repair / Ответственный, восстановление",true
+evidence,kind,const:evidence,Discriminator for this record kind / Дискриминатор типа записи,true
+evidence,id,string,Common record metadata / Общие метаданные,true
+evidence,project_id,string,Common record metadata / Общие метаданные,true
+evidence,version,string,Common record metadata / Общие метаданные,true
+evidence,status,string,Common record metadata / Общие метаданные,true
+evidence,synthetic,boolean,Common record metadata / Общие метаданные,true
+evidence,share_scope,string,Common record metadata / Общие метаданные,true
+evidence,claim,string,Claim class and text / Тип и утверждение,true
+evidence,level,integer,Evidence level / Уровень,true
+evidence,baseline,string,Baseline / Исходное состояние,true
+evidence,comparator,string,Comparator / Сравнение,true
+evidence,preregistered_outcome,string,Outcome criterion / Критерий итога,true
+evidence,observation,string,Observed or fictional outcome / Наблюдение,true
+evidence,full_costs,string,Full costs / Полные затраты,true
+evidence,failures_missing,string,Failures and missing data / Ошибки и пропуски,true
+evidence,receiver_acceptance,string,Receiver acceptance / Приёмка,true
+evidence,limits,string,Limits and alternatives / Ограничения,true
+transfer,kind,const:transfer,Discriminator for this record kind / Дискриминатор типа записи,true
+transfer,id,string,Common record metadata / Общие метаданные,true
+transfer,project_id,string,Common record metadata / Общие метаданные,true
+transfer,version,string,Common record metadata / Общие метаданные,true
+transfer,status,string,Common record metadata / Общие метаданные,true
+transfer,synthetic,boolean,Common record metadata / Общие метаданные,true
+transfer,share_scope,string,Common record metadata / Общие метаданные,true
+transfer,artifact,string,Artifact and version / Артефакт и версия,true
+transfer,rights,string,Rights and attribution / Права и атрибуция,true
+transfer,replication,string,Replication instructions / Повторение,true
+transfer,maintenance,string,Maintenance owner / Поддержка,true
+transfer,future_access_exit,string,Future access and exit / Выход,true
+transfer,independent_receiver,string,Independent receiver or limitation / Независимый получатель,true
+transfer,correction,string,"Question ID, proposal, evidence, alternative, test and status / Поправка",true
+dream,record_links,array,Optional project-local related record IDs / Связанные коды записей проекта,false
+opportunity,record_links,array,Optional project-local related record IDs / Связанные коды записей проекта,false
+agreement,record_links,array,Optional project-local related record IDs / Связанные коды записей проекта,false
+decision,record_links,array,Optional project-local related record IDs / Связанные коды записей проекта,false
+decision,gate_assessments,object,Optional structured gate assessments; unknown is not pass / Структурные допуски; неизвестное не равно пройденному,false
+evidence,record_links,array,Optional project-local related record IDs / Связанные коды записей проекта,false
+transfer,record_links,array,Optional project-local related record IDs / Связанные коды записей проекта,false

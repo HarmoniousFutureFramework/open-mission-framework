@@ -1,0 +1,747 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HFF draft project record",
+  "description": "Structure only; no authority or empirical validation implied.",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+        },
+        "project_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "proposed",
+            "agreed",
+            "tested",
+            "accepted",
+            "stopped",
+            "superseded"
+          ]
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "share_scope": {
+          "enum": [
+            "private",
+            "restricted",
+            "public-redacted"
+          ]
+        },
+        "kind": {
+          "const": "dream"
+        },
+        "possibility": {
+          "type": "string",
+          "description": "Desired possibility / Желаемая возможность"
+        },
+        "receivers": {
+          "type": "string",
+          "description": "Intended receivers / Получатели"
+        },
+        "horizon": {
+          "type": "string",
+          "description": "Horizon / Горизонт"
+        },
+        "date_type": {
+          "type": "string",
+          "description": "Date type / Тип даты"
+        },
+        "assumptions": {
+          "type": "string",
+          "description": "Assumptions / Предпосылки"
+        },
+        "obstacle": {
+          "type": "string",
+          "description": "Main obstacle / Препятствие"
+        },
+        "if_then": {
+          "type": "string",
+          "description": "If/then step / Условный план"
+        },
+        "limits": {
+          "type": "string",
+          "description": "Rights and unwanted outcome / Права и нежелательный исход"
+        },
+        "record_links": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+          },
+          "uniqueItems": true,
+          "description": "Optional project-local related record IDs / Связанные коды записей проекта"
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "version",
+        "status",
+        "synthetic",
+        "share_scope",
+        "kind",
+        "possibility",
+        "receivers",
+        "horizon",
+        "date_type",
+        "assumptions",
+        "obstacle",
+        "if_then",
+        "limits"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+        },
+        "project_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "proposed",
+            "agreed",
+            "tested",
+            "accepted",
+            "stopped",
+            "superseded"
+          ]
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "share_scope": {
+          "enum": [
+            "private",
+            "restricted",
+            "public-redacted"
+          ]
+        },
+        "kind": {
+          "const": "opportunity"
+        },
+        "gap": {
+          "type": "string",
+          "description": "Gap / Пробел"
+        },
+        "sources": {
+          "type": "string",
+          "description": "Sources / Источники"
+        },
+        "receiver_validation": {
+          "type": "string",
+          "description": "Receiver validation / Подтверждение"
+        },
+        "existing_builders": {
+          "type": "string",
+          "description": "Existing solutions / Действующие команды"
+        },
+        "resources": {
+          "type": "string",
+          "description": "Available resources / Ресурсы"
+        },
+        "alternatives": {
+          "type": "string",
+          "description": "Alternatives, no-action / Альтернативы"
+        },
+        "counterhypothesis": {
+          "type": "string",
+          "description": "Counterhypothesis / Контргипотеза"
+        },
+        "minimum_test": {
+          "type": "string",
+          "description": "Minimum intervention / Минимальный опыт"
+        },
+        "record_links": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+          },
+          "uniqueItems": true,
+          "description": "Optional project-local related record IDs / Связанные коды записей проекта"
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "version",
+        "status",
+        "synthetic",
+        "share_scope",
+        "kind",
+        "gap",
+        "sources",
+        "receiver_validation",
+        "existing_builders",
+        "resources",
+        "alternatives",
+        "counterhypothesis",
+        "minimum_test"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+        },
+        "project_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "proposed",
+            "agreed",
+            "tested",
+            "accepted",
+            "stopped",
+            "superseded"
+          ]
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "share_scope": {
+          "enum": [
+            "private",
+            "restricted",
+            "public-redacted"
+          ]
+        },
+        "kind": {
+          "const": "agreement"
+        },
+        "offerer": {
+          "type": "string",
+          "description": "Offerer / Вкладчик"
+        },
+        "receiver": {
+          "type": "string",
+          "description": "Receiver / Получатель"
+        },
+        "authority": {
+          "type": "string",
+          "description": "Authority / Полномочия"
+        },
+        "consent": {
+          "type": "string",
+          "description": "Explicit mutual consent / Согласие"
+        },
+        "deliverable": {
+          "type": "string",
+          "description": "Result / Результат"
+        },
+        "acceptance": {
+          "type": "string",
+          "description": "Acceptance / Приёмка"
+        },
+        "deadline": {
+          "type": "string",
+          "description": "Deadline / Срок"
+        },
+        "costs_and_support": {
+          "type": "string",
+          "description": "Costs, maintenance / Затраты и поддержка"
+        },
+        "rights": {
+          "type": "string",
+          "description": "Rights / Права"
+        },
+        "exit": {
+          "type": "string",
+          "description": "Exit and stop / Выход и остановка"
+        },
+        "record_links": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+          },
+          "uniqueItems": true,
+          "description": "Optional project-local related record IDs / Связанные коды записей проекта"
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "version",
+        "status",
+        "synthetic",
+        "share_scope",
+        "kind",
+        "offerer",
+        "receiver",
+        "authority",
+        "consent",
+        "deliverable",
+        "acceptance",
+        "deadline",
+        "costs_and_support",
+        "rights",
+        "exit"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+        },
+        "project_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "proposed",
+            "agreed",
+            "tested",
+            "accepted",
+            "stopped",
+            "superseded"
+          ]
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "share_scope": {
+          "enum": [
+            "private",
+            "restricted",
+            "public-redacted"
+          ]
+        },
+        "kind": {
+          "const": "decision"
+        },
+        "gates": {
+          "type": "string",
+          "description": "Pass/fail/unknown admission gates / Допуски"
+        },
+        "options": {
+          "type": "string",
+          "description": "Alternatives and distribution / Варианты и распределение"
+        },
+        "costs_uncertainty": {
+          "type": "string",
+          "description": "Costs and uncertainty / Затраты и неопределённость"
+        },
+        "conflicts": {
+          "type": "string",
+          "description": "Conflicts and dissent / Конфликт и несогласие"
+        },
+        "reviewer": {
+          "type": "string",
+          "description": "Reviewer / Проверяющий"
+        },
+        "decision": {
+          "type": "string",
+          "description": "Decision and reason / Решение"
+        },
+        "test_scope": {
+          "type": "string",
+          "description": "Scope / Границы"
+        },
+        "stop_rule": {
+          "type": "string",
+          "description": "Stop rule / Остановка"
+        },
+        "owner_and_repair": {
+          "type": "string",
+          "description": "Owner and repair / Ответственный, восстановление"
+        },
+        "record_links": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+          },
+          "uniqueItems": true,
+          "description": "Optional project-local related record IDs / Связанные коды записей проекта"
+        },
+        "gate_assessments": {
+          "type": "object",
+          "description": "Optional structured gate observations; unknown is not pass / Структурные допуски; неизвестное не равно пройденному",
+          "additionalProperties": false,
+          "properties": {
+            "authority": {
+              "enum": [
+                "pass",
+                "fail",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "consent": {
+              "enum": [
+                "pass",
+                "fail",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "rights": {
+              "enum": [
+                "pass",
+                "fail",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "safety": {
+              "enum": [
+                "pass",
+                "fail",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "ecological": {
+              "enum": [
+                "pass",
+                "fail",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "repair": {
+              "enum": [
+                "pass",
+                "fail",
+                "unknown",
+                "not_applicable"
+              ]
+            }
+          },
+          "required": [
+            "authority",
+            "consent",
+            "rights",
+            "safety",
+            "ecological",
+            "repair"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "version",
+        "status",
+        "synthetic",
+        "share_scope",
+        "kind",
+        "gates",
+        "options",
+        "costs_uncertainty",
+        "conflicts",
+        "reviewer",
+        "decision",
+        "test_scope",
+        "stop_rule",
+        "owner_and_repair"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+        },
+        "project_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "proposed",
+            "agreed",
+            "tested",
+            "accepted",
+            "stopped",
+            "superseded"
+          ]
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "share_scope": {
+          "enum": [
+            "private",
+            "restricted",
+            "public-redacted"
+          ]
+        },
+        "kind": {
+          "const": "evidence"
+        },
+        "claim": {
+          "type": "string",
+          "description": "Claim class and text / Тип и утверждение"
+        },
+        "level": {
+          "type": "integer",
+          "description": "Evidence level / Уровень",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "baseline": {
+          "type": "string",
+          "description": "Baseline / Исходное состояние"
+        },
+        "comparator": {
+          "type": "string",
+          "description": "Comparator / Сравнение"
+        },
+        "preregistered_outcome": {
+          "type": "string",
+          "description": "Outcome criterion / Критерий итога"
+        },
+        "observation": {
+          "type": "string",
+          "description": "Observed or fictional outcome / Наблюдение"
+        },
+        "full_costs": {
+          "type": "string",
+          "description": "Full costs / Полные затраты"
+        },
+        "failures_missing": {
+          "type": "string",
+          "description": "Failures and missing data / Ошибки и пропуски"
+        },
+        "receiver_acceptance": {
+          "type": "string",
+          "description": "Receiver acceptance / Приёмка"
+        },
+        "limits": {
+          "type": "string",
+          "description": "Limits and alternatives / Ограничения"
+        },
+        "record_links": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+          },
+          "uniqueItems": true,
+          "description": "Optional project-local related record IDs / Связанные коды записей проекта"
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "version",
+        "status",
+        "synthetic",
+        "share_scope",
+        "kind",
+        "claim",
+        "level",
+        "baseline",
+        "comparator",
+        "preregistered_outcome",
+        "observation",
+        "full_costs",
+        "failures_missing",
+        "receiver_acceptance",
+        "limits"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "synthetic": {
+                "const": true
+              }
+            },
+            "required": [
+              "synthetic"
+            ]
+          },
+          "then": {
+            "properties": {
+              "level": {
+                "const": 0
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "level": {
+                "minimum": 1
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "claim": {
+                "minLength": 1
+              },
+              "baseline": {
+                "minLength": 1
+              },
+              "comparator": {
+                "minLength": 1
+              },
+              "preregistered_outcome": {
+                "minLength": 1
+              },
+              "observation": {
+                "minLength": 1
+              },
+              "full_costs": {
+                "minLength": 1
+              },
+              "failures_missing": {
+                "minLength": 1
+              },
+              "receiver_acceptance": {
+                "minLength": 1
+              },
+              "limits": {
+                "minLength": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+        },
+        "project_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "proposed",
+            "agreed",
+            "tested",
+            "accepted",
+            "stopped",
+            "superseded"
+          ]
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "share_scope": {
+          "enum": [
+            "private",
+            "restricted",
+            "public-redacted"
+          ]
+        },
+        "kind": {
+          "const": "transfer"
+        },
+        "artifact": {
+          "type": "string",
+          "description": "Artifact and version / Артефакт и версия"
+        },
+        "rights": {
+          "type": "string",
+          "description": "Rights and attribution / Права и атрибуция"
+        },
+        "replication": {
+          "type": "string",
+          "description": "Replication instructions / Повторение"
+        },
+        "maintenance": {
+          "type": "string",
+          "description": "Maintenance owner / Поддержка"
+        },
+        "future_access_exit": {
+          "type": "string",
+          "description": "Future access and exit / Выход"
+        },
+        "independent_receiver": {
+          "type": "string",
+          "description": "Independent receiver or limitation / Независимый получатель"
+        },
+        "correction": {
+          "type": "string",
+          "description": "Question ID, proposal, evidence, alternative, test and status / Поправка"
+        },
+        "record_links": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+          },
+          "uniqueItems": true,
+          "description": "Optional project-local related record IDs / Связанные коды записей проекта"
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "version",
+        "status",
+        "synthetic",
+        "share_scope",
+        "kind",
+        "artifact",
+        "rights",
+        "replication",
+        "maintenance",
+        "future_access_exit",
+        "independent_receiver",
+        "correction"
+      ]
+    }
+  ]
+}

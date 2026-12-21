@@ -9,6 +9,8 @@ The Russian original remains the authoritative text.
 # APPENDIX B
 # EXTENDED HARMONIOUS FUTURES SCENARIO LIBRARY
 
+**Historical v1 scenario source retained in the active cultural map.** The 600 artistic pairs are fictional inputs to imagination and questioning, not evidence of actual outcomes, forecast, consensus or endorsement by any reference person. For current data and adverse alternatives see the [2.0 register](../../v2/data/README.md).
+
 ## 600 Future Memory Pairs Across 40 Spheres of Life and Civilization
 
 ### Appendix to the Harmonious Future Mission — Open Mission Framework
@@ -175,6 +177,8 @@ The next applied layer may answer the question:
 ---
 
 ## EXTENDED HARMONIOUS FUTURES SCENARIO LIBRARY
+
+**Historical v1 scenario source retained in the active cultural map.** The 600 artistic pairs are fictional inputs to imagination and questioning, not evidence of actual outcomes, forecast, consensus or endorsement by any reference person. For current data and adverse alternatives see the [2.0 register](../../v2/data/README.md).
 
 > **A library of possibilities, not a doctrine.**
 

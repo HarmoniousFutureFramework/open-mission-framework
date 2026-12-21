@@ -1,5 +1,7 @@
 # Appendix D — Harmonious Economy Framework (HEF)
 
+**Historical research proposal (not operational policy).** No financing, liability, payment or implementation has been approved by this text. Before any real pilot obtain independent local legal, tax and financial review, consent and actual resource authority. See [current status](../v2/VERSION-STATUS.md).
+
 **Original Harmonious Future Framework concept** · Serhii Cheromush
 
 > **Editorial review draft** · ChatGPT applied changes following [PR #4](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/4). Earlier translation review is recorded in [PR #5](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/5); Claude Code subsequently cross-read the later paired economic-policy amendments in [PR #9 review](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/9#pullrequestreview-6423092857) at `a6253d9`. Maintainer acceptance remains pending. [CC BY-SA 4.0 for author-controlled material and exclusions](../../LICENSING.md).

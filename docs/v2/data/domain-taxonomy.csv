@@ -1,0 +1,41 @@
+domain_id,title_ru,title_en,pair_count,domain_check_scenario
+S01,Воздушные экспедиции и новые способы путешествий,Air expeditions and new ways to travel,15,FMC-0005
+S02,Транспорт и свобода перемещения,Transport and freedom of movement,15,FMC-0016
+S03,Лунная жизнь и межпланетная культура,Lunar life and interplanetary culture,15,FMC-0044
+S04,Космическая наука и новые миры,Space science and new worlds,15,FMC-0055
+S05,Археология и древние города,Archaeology and ancient cities,15,FMC-0071
+S06,Сакральные места и духовное наследие,Sacred places and spiritual heritage,15,FMC-0079
+S07,"Языки, культурная память и связь с предками","Languages, cultural memory and ancestors",15,FMC-0102
+S08,Биоразнообразие и возвращение видов,Biodiversity and the return of species,15,FMC-0115
+S09,"Океаны, рифы и морская жизнь","Oceans, reefs and marine life",15,FMC-0126
+S10,"Животные, межвидовая коммуникация и этика","Animals, interspecies communication and ethics",15,FMC-0143
+S11,"Леса, почвы и восстановление ландшафтов","Forests, soils and landscape restoration",15,FMC-0151
+S12,"Пища, сельское хозяйство и питание","Food, agriculture and nutrition",15,FMC-0170
+S13,"Вода, реки и доступ к чистой воде","Water, rivers and access to clean water",15,FMC-0185
+S14,"Климат, устойчивость и реагирование на бедствия","Climate, resilience and disaster response",15,FMC-0206
+S15,"Чистая энергия, хранение и энергетическая свобода","Clean energy, storage and energy freedom",15,FMC-0220
+S16,"Материалы, производство и циркулярная экономика","Materials, manufacturing and the circular economy",15,FMC-0235
+S17,"Города, архитектура и общественные пространства","Cities, architecture and public spaces",15,FMC-0246
+S18,"Жильё, соседи и новые формы дома","Housing, neighbors and new forms of home",15,FMC-0265
+S19,Общественные службы и инфраструктура повседневности,Public services and the infrastructure of everyday life,15,FMC-0284
+S20,"Искусственный интеллект, знание и поиск истины","Artificial intelligence, knowledge and the search for truth",15,FMC-0299
+S21,Робототехника и воплощённый интеллект,Robotics and embodied intelligence,15,FMC-0311
+S22,"Цифровая свобода, данные и право на приватность","Digital freedom, data and the right to privacy",15,FMC-0328
+S23,"Профилактика, здоровье и активное долголетие","Prevention, health and active longevity",15,FMC-0345
+S24,"Биомедицина, регенерация и восстановление функций","Biomedicine, regeneration and restoration of function",15,FMC-0352
+S25,"Психическое здоровье, внимание и сознание","Mental health, attention and consciousness",15,FMC-0373
+S26,"Доступность, инклюзия и новые чувства","Accessibility, inclusion and new senses",15,FMC-0385
+S27,"Образование, наставничество и развитие талантов","Education, mentorship and talent development",15,FMC-0402
+S28,Фундаментальная наука и новые открытия,Fundamental science and new discoveries,15,FMC-0411
+S29,"Демократия, государство и участие граждан","Democracy, the state and citizen participation",15,FMC-0422
+S30,"Мир, дипломатия и предотвращение конфликтов","Peace, diplomacy and conflict prevention",15,FMC-0447
+S31,"Правосудие, права и восстановление справедливости","Justice, rights and restoring fairness",15,FMC-0457
+S32,"Экономика, финансы и доступность благополучия","Economy, finance and access to well-being",15,FMC-0477
+S33,"Работа, призвание и человеческая продуктивность","Work, vocation and human productivity",15,FMC-0488
+S34,"Семья, дети и связь поколений","Family, children and the bond between generations",15,FMC-0499
+S35,"Любовь, дружба и близкие отношения","Love, friendship and close relationships",15,FMC-0521
+S36,"Сообщества, взаимопомощь и доверие","Communities, mutual aid and trust",15,FMC-0539
+S37,Равные возможности и человеческое достоинство,Equal opportunity and human dignity,15,FMC-0552
+S38,"Искусство, музыка, культура и праздники","Art, music, culture and celebrations",15,FMC-0563
+S39,"Игра, спорт, приключения и свободное время","Play, sport, adventure and free time",15,FMC-0580
+S40,"Благоговение, смысл, присутствие и внутреннее путешествие","Wonder, meaning, presence and inner exploration",15,FMC-0591

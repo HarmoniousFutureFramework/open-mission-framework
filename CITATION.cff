@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite the exact authorized release or commit, document and language. The version and date designate the intended publication metadata; tag v2.0.0 identifies the official release. Documentation is CC BY-SA 4.0 within the cleared scope; separately cleared original code/configuration is Apache 2.0. See LICENSING.md."
+title: "Harmonious Future Framework"
+type: dataset
+authors:
+  - given-names: Serhii
+    family-names: Cheromush
+repository-code: "https://github.com/HarmoniousFutureFramework/open-mission-framework"
+url: "https://github.com/HarmoniousFutureFramework/open-mission-framework"
+abstract: "An open documentation framework for people and AI to explore possible harmonious futures and test practical contributions. Applicable rights and exclusions are specified in LICENSING.md."
+version: "2.0.0"
+date-released: "2026-12-20"
+license: CC-BY-SA-4.0

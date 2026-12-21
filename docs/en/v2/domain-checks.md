@@ -1,0 +1,52 @@
+# 40 domains: transferability checks
+
+> **Edition 2.0 · open method · effectiveness not yet tested (L0); independent human review pending.** [Version status](../../v2/VERSION-STATUS.md).
+
+Draft taxonomy. FMC scenarios are fictional hypotheses, not confirmed projects. Each question is a proposed check of the tension between opportunities and constraints, not a result. Domain 01 uses a neutral title. AI-assisted translation of the [Russian register](../../ru/v2/domain-checks.md); not independently human-verified.
+
+| ID | Domain | Scenario | Criteria | Check |
+|---|---|---|---|---|
+| S01 | Air expeditions and new ways to travel | FMC-0005 | K07, K18 | The expedition promises a valuable observation, but its flight could disturb birds. Check whether a signal from the site would change the route or the way data are collected. |
+| S02 | Transport and freedom of movement | FMC-0016 | K09, K19 | An uncrewed ferry has a passenger who needs assistance ashore. Check whether someone is responsible for the entire journey, including disembarkation. |
+| S03 | Lunar life and interplanetary culture | FMC-0044 | K04, K01 | A childhood scent that one person finds pleasant is unacceptable to another. Reconsider what counts as the common good if one person's joy requires another's compulsory participation. |
+| S04 | Space science and new worlds | FMC-0055 | K12, K11 | Two observatories report the same signal. Check whether both systems inherited the same interference or the same processed recording. |
+| S05 | Archaeology and ancient cities | FMC-0071 | K04, K11 | An ancient instrument has two plausible sounds. Check whether the uncertainty remains visible after the premiere and subsequent retellings. |
+| S06 | Sacred places and spiritual heritage | FMC-0079 | K16, K18 | An open craft school in an active place of worship interferes with prayer. Check both compensation for the artisans and the community's authority to change the schedule. |
+| S07 | Languages, cultural memory and ancestors | FMC-0102 | K04, K13 | Permission to tell a story in a planetarium does not cover recording it for other countries. Test the limits of consent when translating and copying. |
+| S08 | Biodiversity and the return of species | FMC-0115 | K10, K19 | The courtyards have flowered, but by late summer a break has appeared between them. Assess the garden network as a whole over the season, including its weakest link. |
+| S09 | Oceans, reefs and marine life | FMC-0126 | K08, K19 | Fishers and biologists have agreed to plant aquatic vegetation. Find out whether the assessment following the first storm is funded and who can change the method. |
+| S10 | Animals, interspecies communication and ethics | FMC-0143 | K18, K19 | A herd is protected, but losses among neighbors have increased. Clarify the geographic boundaries within which success was assessed. |
+| S11 | Forests, soils and landscape restoration | FMC-0151 | K01, K07 | A forest is already growing on a former quarry. Check whether the selection procedure leaves room for natural regeneration and the experience of former workers. |
+| S12 | Food, agriculture and nutrition | FMC-0170 | K07, K15 | Bread made from a rare crop variety has attracted interest. Check whether the mill can pay for the next planting at a price acceptable to the farmer. |
+| S13 | Water, rivers and access to clean water | FMC-0185 | K11, K19 | Different recollections of a flood disagree with the map. Record what independent observation would change the boundaries of the disputed area. |
+| S14 | Climate, resilience and disaster response | FMC-0206 | K20, K09 | Cooling halls are available, but the route to them is exposed during the hottest hour. Clarify exactly what would be transferred to another city. |
+| S15 | Clean energy, storage and energy freedom | FMC-0220 | K10, K09 | A greenhouse and a computing center share an economic arrangement. Check whether it can withstand the heat source shutting down during the coldest period. |
+| S16 | Materials, manufacturing and the circular economy | FMC-0235 | K13, K19 | A digital materials passport for an old house does not match its actual beams. Establish who will verify that the specific material is suitable before it is used. |
+| S17 | Cities, architecture and public spaces | FMC-0246 | K04, K16 | A performance increased interest in an old workshop and raised the rent. Check whether the creators of the performance can continue to work there. |
+| S18 | Housing, neighbors and new forms of home | FMC-0265 | K06, K01 | A participant in a guest-room network temporarily cannot receive guests. Check whether the freedom to decline is maintained without loss of participation. |
+| S19 | Public services and the infrastructure of everyday life | FMC-0284 | K12, K14 | A translator mistook a street name for an ordinary word. On training data, check how the dispatcher identifies the discrepancy and takes responsibility for the decision. |
+| S20 | Artificial intelligence, knowledge and the search for truth | FMC-0299 | K11, K13 | A reconstruction of an urban conflict is convincing. Check whether the distinction between testimony and AI-added content is preserved when it is copied. |
+| S21 | Robotics and embodied intelligence | FMC-0311 | K12, K16 | A robot freed up a carpenter's time, and a factory wants to reproduce the pattern. Determine exactly what was authorized for use and who obtained the time savings. |
+| S22 | Digital freedom, data and the right to privacy | FMC-0328 | K13, K17 | Two authors of shared correspondence have incompatible wishes about inheritance. Test the dispute-resolution process before transferring the family archive. |
+| S23 | Prevention, health and active longevity | FMC-0345 | K01, K09 | A patient's goal changes the work plan, but the queue grows. Check whether different people can have such a conversation during an ordinary shift. |
+| S24 | Biomedicine, regeneration and restoration of function | FMC-0352 | K12, K19 | A musical phrase is played with device assistance. In evaluating the result, distinguish independent performance at home from being able to play with assistance. |
+| S25 | Mental health, attention and consciousness | FMC-0373 | K08, K13 | A support service is run by a rescue worker's colleagues. Check who could infer from indirect data even the fact that the worker sought help. |
+| S26 | Accessibility, inclusion and new senses | FMC-0385 | K04, K19 | A new way of conveying rhythm works near the stage. Assess the experience of audience members seated farther away, involving them in defining quality. |
+| S27 | Education, mentorship and talent development | FMC-0402 | K17, K18 | The children present at a meeting approved the rules for a courtyard. After one month, check the consequences for those who remained silent or stopped coming. |
+| S28 | Fundamental science and new discoveries | FMC-0411 | K11, K12 | No effect is found in an open archive. Check whether AI distinguishes an observed absence of an effect from insufficient instrument sensitivity. |
+| S29 | Democracy, the state and citizen participation | FMC-0422 | K17, K16 | A deliberative assembly was selected by lot, but some participants would lose income. Compare those invited with those actually able to vote. |
+| S30 | Peace, diplomacy and conflict prevention | FMC-0447 | K18, K21 | A drought falls outside the model on which an agreement was based. Find out who would revise water allocation and how the interests of downstream communities would be taken into account. |
+| S31 | Justice, rights and restoring fairness | FMC-0457 | K01, K18 | A person who has suffered harm declines a meeting at the last moment. Check whether assistance and restoration remain available without pressure on that person. |
+| S32 | Economy, finance and access to well-being | FMC-0477 | K16, K13 | Caring for loved ones is recognized as a contribution. Check whether years of work can be substantiated without disclosing a family's history. |
+| S33 | Work, vocation and human productivity | FMC-0488 | K06, K16 | One participant's creative leave has increased everyone else's workload. Find out whose budget provides for a replacement. |
+| S34 | Family, children and the bond between generations | FMC-0499 | K04, K21 | A dream recorded in childhood sounds like an adult's promise. Test whether it is possible to decide anew what happens to the recording and to the dream itself. |
+| S35 | Love, friendship and close relationships | FMC-0521 | K01, K06 | Two people share a cabin for months. Make sure a request for time alone is not interpreted as withdrawal from the shared undertaking. |
+| S36 | Communities, mutual aid and trust | FMC-0539 | K15, K17 | Neighbors allocate a fund among people they know. Check a new resident's chances with an equally strong application. |
+| S37 | Equal opportunity and human dignity | FMC-0552 | K08, K16 | The work of a craftsperson without a formal qualification, produced during a trial assignment, became a commercial product. Check who should have agreed to payment and rights, and when. |
+| S38 | Art, music, culture and celebrations | FMC-0563 | K04, K05 | The organizers of a celebration do not speak the audience's language. Check whether someone can decline participation without explanation and remain in the square. |
+| S39 | Play, sport, adventure and free time | FMC-0580 | K20, K18 | A successful game attracted hundreds of people to fragile masonry. Simulate stopping the flow of visitors and changing the route before damage occurs. |
+| S40 | Wonder, meaning, presence and inner exploration | FMC-0591 | K01, K11 | Adults already have an answer to a child's question about the meaning of life. Check whether the child has the time and the right to formulate an answer of their own. |
+
+[CSV](../../v2/data/domain-checks-en.csv) · [Crosswalk of the 400 earlier questions](../../v2/data/legacy-question-crosswalk.csv).
+
+For each proposed check, use the [adverse near/far alternatives](../../v2/data/adverse-scenario-pairs.csv) and the pilot's pass/fail/unknown protocol. The selected scenario ID is a prompt, not a result. No real checks have been run. Before a test: define decision, observable threshold, independent reviewer, proposed resource cap, timeframe and consequence of failure; after it: record evidence source, result, uncertainty and dissent. Failed or unknown critical gates stop or defer the action. See [pilot preparation](pilot.md).
