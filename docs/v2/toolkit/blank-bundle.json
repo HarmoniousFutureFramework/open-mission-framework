@@ -68,7 +68,20 @@
     "decision": "",
     "test_scope": "",
     "stop_rule": "",
-    "owner_and_repair": ""
+    "owner_and_repair": "",
+    "gate_assessments": {
+      "authority": "unknown",
+      "consent": "unknown",
+      "rights": "unknown",
+      "safety": "unknown",
+      "ecological": "unknown",
+      "repair": "unknown"
+    },
+    "record_links": [
+      "YOUR-PROJECT.dream",
+      "YOUR-PROJECT.opportunity",
+      "YOUR-PROJECT.agreement"
+    ]
   },
   {
     "id": "YOUR-PROJECT.evidence",

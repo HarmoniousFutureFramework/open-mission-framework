@@ -44,20 +44,26 @@ The [RU vision](../ru/v2/vision.md) and [EN vision](../en/v2/vision.md), both sh
 
 The six-step method, 23 criteria, 260 Q&A records, 400 legacy mappings, 40 domain checks, 600 pairs, toolkit, evaluation/governance protocols and evidence boundaries remain intact. Cultural invitation is not project consent or proof of effect. This is a scoped editorial follow-up, not closure of other external-review findings. External reviews of the prior exact commit remain valid for that commit only; recheck this diff and the final merged proposal, rights and translation before release.
 
+## Response to complete set of five external model reports
+
+The maintainer requested a further correction pass after receiving all five reports for 3cf3811. See [recommendation-by-recommendation dispositions](EXTERNAL-REVIEW-RESPONSE.md), [current package map](README.md) and [next exact-revision review instructions](FINAL-REVIEW-INSTRUCTIONS.md). The five reports are private advisory sources; no scores or approvals are carried forward. The current coordinating/editorial pass uses ChatGPT (OpenAI, GPT-6.2); the exact original generation build and prompt/settings were not preserved. The earlier same-model executions remain same-model advisory runs.
+
+The maintainer separately authorized only the read-only GitHub CI for document/CSV/JSON validation on 20 December 2026. Local validator runs in an isolated environment, no repository writes by the workflow, no secrets or deployment. Actual CI status at the new SHA must be verified separately. Candidate software and rights remain pending in the work register.
+
 ## Required before the official 2.0 release
 
 - [ ] Human confirms the exact proposed revision, wording, rights and scope of publication, including attribution and translations; no third-party report, private list, invitee names, private links or personal records published.
 - [ ] Independent cross-AI and human review of the actual diff; not approval by its author or drafting assistant. Resolve findings separately for Russian source, English summary/translation and data. No score from the first-edition critiques is the score of this draft.
-- [ ] Verify structures, 23/260/400/40/600 coverage, translations and safety/privacy. Static checks are necessary, not sufficient.
+- [ ] Verify structures, 23/260/400/40/600 coverage, translations and safety/privacy. Local automated structure, linkage and schema checks passed; check CI at the exact head and independently verify meaning/privacy. Static checks are necessary, not sufficient.
 - [ ] Clarify external input process, independent decision-makers, private reporting and repository controls without expanding AI authority; follow SECURITY and AGENTS.
 - [x] Full AI-assisted EN rendering of the 260 questions/answers and 40 domain checks; separate AI cross-reading performed.
 - [ ] Qualified human cross-reading of the full English registers and corrected bilingual criteria; record any subsequent decisions and revisions.
-- [ ] Approve a baseline, resource limits, evaluators and preregistration plan for at least one real independent route. Clearly distinguish release of a method from empirical validation of its effectiveness.
+- [ ] Review and approve a baseline, proposed resource limits, independent evaluators and preregistration plan for at least one real independent route. The [pilot preparation](../en/v2/pilot.md) is a proposal with roles unassigned, not a real start. Clearly distinguish release of a method from empirical validation of its effectiveness.
 - [ ] Confirm the documented PR #11 sequencing and recheck mergeability against the actual base. Do not publish a tag or edit the older tag until the maintainer makes the separate release decision.
 - [ ] Complete the [per-work register](RIGHTS-REGISTER.md) by approving or excluding each proposed work; determine which documentation, structured data and schemas are rights-cleared under CC BY-SA 4.0; future software is separately subject to Apache 2.0 policy. Do not imply rights in excluded marks or data.
 
 ## What remains outside scope
 
-No names/profiles/person-to-task mappings or internal interview contents; no legal formation, investment product, grant award, partner appointments, autonomous agent writes, workflow changes, permissions change, real personal datasets or uncontrolled technology deployments.
+No names/profiles/person-to-task mappings or internal interview contents; no legal formation, investment product, grant award, partner appointments, autonomous agent writes, workflow changes beyond the explicitly authorized read-only validator, permissions change, real personal datasets or uncontrolled technology deployments.
 
 A solid documentation release can be made before all empirical tests, if its status is honest. It is not equivalent to reaching implementation maturity. Publish valid refusals, failures and uncertainty; revise the method where real evidence warrants it.

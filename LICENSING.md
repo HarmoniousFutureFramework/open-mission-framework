@@ -1,12 +1,8 @@
 # Licensing and publication scope
 
-[Russian-language translation](docs/ru/licensing.md)
+[Русский](docs/ru/licensing.md) · [Documentation](docs/en/README.md)
 
-English is the reference language for this project's explanatory licensing policy if the Russian translation differs, as confirmed by the author on 19 December 2026. This convention does not modify the official license texts, the rights granted, the scope of the grant or the agreed exclusions.
-
-**Author permission recorded.** Serhii Cheromush confirmed rights in his own Framework materials and authorized publication and translation of those materials under [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) with the exclusions below. This covers the rights he controls in his own contributions. It does not establish ownership of every file, independently contributed translation, illustration, dataset or AI output. Approval of a specific release and permission to merge are separate.
-
-**Additional author decision · 18 December 2026.** The author approved inclusion in the first documentation release of the GEO proposal, FMC-0021 teaching example and its three fictional JSON cases, and editorial notes, indexes and glossary, in both applicable languages, under the same CC BY-SA 4.0 scope and exclusions. This permission covers only rights he controls, including his contribution to AI-assisted material. Preserve AI-assistance notices and third-party attribution. The synthetic example consists of fictional illustrative inputs and expected answers with no real route records; this decision grants no rights in external datasets. Helper scripts and other software remain outside this documentation grant and require separate clearance under the future-code policy. Inclusion in the proposed package does not authorize publication or merging.
+**Candidate scope.** The proposed documentation license is CC BY-SA 4.0 for rights-cleared contributions. The proposed license for separately cleared original code is Apache 2.0. This candidate does not assert a new grant of rights or permission for any particular file, adaptation, dataset or AI output. Prior grants and their conditions remain unaffected. The first-edition licensing history remains in v1.0.0. For edition 2.0, each work and the exact release require documented confirmation; supporting evidence stays private. Pending entries must not be treated as granted rights. See the [per-work register](docs/v2/RIGHTS-REGISTER.md).
 
 ## Text, code and data
 
@@ -27,4 +23,4 @@ English is the reference language for this project's explanatory licensing polic
 
 ## Release record
 
-See the [per-work register](RELEASE_READINESS.md) and [contributor declaration](.github/pull_request_template.md). Record the exact revision, rights holder, approved credit, scope, license, changes and exclusions for each item in the final package. Keep evidence of permission private. Omit unresolved material. Never publish personal records, confidential commercial metrics, private links or unauthorized commitments. Independent review and explicit release approval remain outstanding.
+For the HFF 2.0 candidate see the [per-work register](docs/v2/RIGHTS-REGISTER.md); the [v1 historical checklist](RELEASE_READINESS.md) records the earlier scope. See the [contributor declaration](.github/pull_request_template.md). Record the exact revision, rights holder, approved credit, scope, license, changes and exclusions for each item in the final package. Keep evidence of permission private. Omit unresolved material. Never publish personal records, confidential commercial metrics, private links or unauthorized commitments. Independent review and explicit release approval remain outstanding.

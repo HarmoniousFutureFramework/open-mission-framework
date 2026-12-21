@@ -73,6 +73,15 @@
         "limits": {
           "type": "string",
           "description": "Rights and unwanted outcome / Права и нежелательный исход"
+        },
+        "record_links": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+          },
+          "uniqueItems": true,
+          "description": "Optional project-local related record IDs / Связанные коды записей проекта"
         }
       },
       "required": [
@@ -163,6 +172,15 @@
         "minimum_test": {
           "type": "string",
           "description": "Minimum intervention / Минимальный опыт"
+        },
+        "record_links": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+          },
+          "uniqueItems": true,
+          "description": "Optional project-local related record IDs / Связанные коды записей проекта"
         }
       },
       "required": [
@@ -261,6 +279,15 @@
         "exit": {
           "type": "string",
           "description": "Exit and stop / Выход и остановка"
+        },
+        "record_links": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+          },
+          "uniqueItems": true,
+          "description": "Optional project-local related record IDs / Связанные коды записей проекта"
         }
       },
       "required": [
@@ -357,6 +384,78 @@
         "owner_and_repair": {
           "type": "string",
           "description": "Owner and repair / Ответственный, восстановление"
+        },
+        "record_links": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+          },
+          "uniqueItems": true,
+          "description": "Optional project-local related record IDs / Связанные коды записей проекта"
+        },
+        "gate_assessments": {
+          "type": "object",
+          "description": "Optional structured gate observations; unknown is not pass / Структурные допуски; неизвестное не равно пройденному",
+          "additionalProperties": false,
+          "properties": {
+            "authority": {
+              "enum": [
+                "pass",
+                "fail",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "consent": {
+              "enum": [
+                "pass",
+                "fail",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "rights": {
+              "enum": [
+                "pass",
+                "fail",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "safety": {
+              "enum": [
+                "pass",
+                "fail",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "ecological": {
+              "enum": [
+                "pass",
+                "fail",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "repair": {
+              "enum": [
+                "pass",
+                "fail",
+                "unknown",
+                "not_applicable"
+              ]
+            }
+          },
+          "required": [
+            "authority",
+            "consent",
+            "rights",
+            "safety",
+            "ecological",
+            "repair"
+          ]
         }
       },
       "required": [
@@ -458,6 +557,15 @@
         "limits": {
           "type": "string",
           "description": "Limits and alternatives / Ограничения"
+        },
+        "record_links": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+          },
+          "uniqueItems": true,
+          "description": "Optional project-local related record IDs / Связанные коды записей проекта"
         }
       },
       "required": [
@@ -607,6 +715,15 @@
         "correction": {
           "type": "string",
           "description": "Question ID, proposal, evidence, alternative, test and status / Поправка"
+        },
+        "record_links": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+          },
+          "uniqueItems": true,
+          "description": "Optional project-local related record IDs / Связанные коды записей проекта"
         }
       },
       "required": [

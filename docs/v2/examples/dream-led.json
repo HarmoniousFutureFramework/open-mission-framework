@@ -68,7 +68,20 @@
     "decision": "Run bounded test suite; retain simpler approach if no errors discovered",
     "test_scope": "Only 12 generated data records and no real route claims",
     "stop_rule": "Stop on actual personal data, unsafe definite claim or loss of scope",
-    "owner_and_repair": "Fictional operator; remove data, invalidate record, do not deploy"
+    "owner_and_repair": "Fictional operator; remove data, invalidate record, do not deploy",
+    "gate_assessments": {
+      "authority": "unknown",
+      "consent": "unknown",
+      "rights": "unknown",
+      "safety": "unknown",
+      "ecological": "unknown",
+      "repair": "unknown"
+    },
+    "record_links": [
+      "SYN-DREAM-01.dream",
+      "SYN-DREAM-01.opportunity",
+      "SYN-DREAM-01.agreement"
+    ]
   },
   {
     "id": "SYN-DREAM-01.evidence",

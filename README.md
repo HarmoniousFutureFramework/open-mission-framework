@@ -1,5 +1,7 @@
 # Harmonious Future Framework
 
+> **Status:** open method candidate, effectiveness not yet tested (L0). Structural tests are not field evidence; human review and work-specific rights clearance are pending.
+
 [English](README.md) · [Русский](README.ru.md)
 
 **An open framework for people and AI to imagine possible harmonious futures and turn them into practical, testable work.**
@@ -14,7 +16,7 @@ We help people imagine their own futures, find inspiration, find one another and
 
 **Edition 2.0.0 is a candidate until a separately authorized official release/tag v2.0.0 points to the exact approved revision.** The v1.0.0 tag is retained as the historical first edition. Read the [version status](docs/v2/VERSION-STATUS.md) and [review and release checklist](docs/v2/REVIEW-TRACE.md).
 
-Start with the [core and 90-minute session](docs/en/v2/README.md), or go directly to the [six-step method](docs/en/v2/method.md). Begin with your dream, an unmet need, a resource you can offer or an existing team. No membership or specific platform is required.
+Start with [HFF Lite: one card, 30 minutes](docs/en/v2/lite.md), the [core and 90-minute session](docs/en/v2/README.md), or go directly to the [six-step method](docs/en/v2/method.md). Begin with your dream, an unmet need, a resource you can offer or an existing team. No membership or specific platform is required.
 
 | I want to… | Start here |
 |---|---|
@@ -39,3 +41,5 @@ Proposals, questions and synthetic answers are invitations to real co-authorship
 Rights-cleared documentation is under [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt); [policy and exclusions](LICENSING.md) apply. Future original code requires separate Apache 2.0 clearance. No automatic rights in brands, trademarks, private records or creative assets. New v2 materials require the documented per-work release check. Cite original concept, title, language and exact version/commit; see [citation](CITATION.cff) and [changelog](CHANGELOG.md). For proposals follow [CONTRIBUTING](CONTRIBUTING.md); for confidential issues follow [SECURITY](SECURITY.md). No external changes are merged before required human safeguards and approval.
 
 **Build the Future Worth Remembering.**
+
+[Complete 2.0 package map](docs/v2/README.md) · [rights register](docs/v2/RIGHTS-REGISTER.md).

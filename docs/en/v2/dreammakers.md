@@ -1,5 +1,7 @@
 # DreamMakers — a separate context for applying HFF
 
+> **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md).
+
 Draft, not legal, financial or organizational documentation. [Русский](../../ru/v2/dreammakers.md).
 
 **DreamMakers are people who realize their big goals and dreams, help others do the same, and create harmonious futures.** Harmonious Future Framework is an open DreamMakers initiative and a way of cooperating. It supports people's own constructive dreams and invites co-authors instead of prescribing a single authorial universe.

@@ -21,7 +21,7 @@
   {
     "id": "K02",
     "title_ru": "Общее ядро HFF",
-    "title_en": "Common method",
+    "title_en": "Common core of HFF",
     "question_ru": "Какой минимальный набор принципов, инструментов и правил позволяет независимой команде применить HFF без участия создателей?",
     "question_en": "What minimum set of principles, tools and rules enables an independent team to apply HFF without its creators' involvement?",
     "success_ru": "Независимые команды понимают общий минимум и продолжают работу под своим именем и своими инструментами.",
@@ -225,7 +225,7 @@
     "owner_confirmed": false,
     "phase": "proposed",
     "role_proposed_ru": "Участник и оценщик",
-    "falsifier_ru": "Пробел перенесён в настройку, зависимость, стоимость или риск."
+    "falsifier_ru": "Барьер лишь переносится в настройку, зависимость, стоимость или риск."
   },
   {
     "id": "K13",

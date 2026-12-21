@@ -6,7 +6,11 @@
 - Preserved 23 criteria, 260 provisional answers, 400 legacy question mappings, 40 domain checks, 600 bilingual scenario pairs and 40 atlas index entries. Neutralized founder-linked references in working answers and six scenario wordings; retained original IDs/dates and source commit. No real-person reference roster or interview contents included.
 - Added structured toolkit, synthetic teaching examples, evidence limitations, preliminary related work, version/provenance guidance, proposal intake and citation/AI navigation. Full English translations of all 260 answers and all 40 domain checks, aligned bilingual 23 criteria, separate advisory AI review and cross-reading of translations, ten tracked bilingual source-answer corrections, non-compensable safety gates, privacy-first intake, clarified evidence and preregistration, version metadata and toolkit fixes. Human and distinct-model reviews of the final revision, real tests, rights clearance and separate release approval remain outstanding.
 - Restored the active civilizational and cultural core in EN/RU at the author’s request after advisory review: the original 12-principle manifesto, Man Who as an open archetype, Future Memories, Dreamoir/Collective Dreamoir, inspiration and joy in the journey. Integrated these into root and short-core navigation, vocabulary and the method’s introductory context. Kept all six-step methodological, data, evidence, governance and rights safeguards; original source text, historical IDs and dates unchanged. Exact-revision review remains required.
-- Historical v1.0.0 tag and versioned source files remain unchanged. This entry is a proposal; no merge, release or operational authority is implied.
+- Historical v1.0.0 tag and original source bodies remain unchanged. This entry is a proposal; no merge, release or operational authority is implied.
+
+## Candidate preparation follow-up (after external advisory review of 3cf3811)
+
+The restored vision and original manifesto remain active. Editorial and verification changes include Lite, proportionate safeguards, difficult-choice handling, research and adverse-scenario registers, provenance and citation corrections, pilot preparation and read-only package validation. See the [external-review dispositions](docs/v2/EXTERNAL-REVIEW-RESPONSE.md). Proposed edition only; all historical tags remain intact.
 
 ## Unreleased
 

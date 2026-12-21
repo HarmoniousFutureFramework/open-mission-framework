@@ -93,3 +93,10 @@ transfer,maintenance,string,Maintenance owner / Поддержка,true
 transfer,future_access_exit,string,Future access and exit / Выход,true
 transfer,independent_receiver,string,Independent receiver or limitation / Независимый получатель,true
 transfer,correction,string,"Question ID, proposal, evidence, alternative, test and status / Поправка",true
+dream,record_links,array,Optional project-local related record IDs / Связанные коды записей проекта,false
+opportunity,record_links,array,Optional project-local related record IDs / Связанные коды записей проекта,false
+agreement,record_links,array,Optional project-local related record IDs / Связанные коды записей проекта,false
+decision,record_links,array,Optional project-local related record IDs / Связанные коды записей проекта,false
+decision,gate_assessments,object,Optional structured gate assessments; unknown is not pass / Структурные допуски; неизвестное не равно пройденному,false
+evidence,record_links,array,Optional project-local related record IDs / Связанные коды записей проекта,false
+transfer,record_links,array,Optional project-local related record IDs / Связанные коды записей проекта,false

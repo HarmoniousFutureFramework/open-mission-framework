@@ -1,5 +1,7 @@
 # HFF 2.0 governance, participation and corrections
 
+> **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md).
+
 Proposed rules v0.1. [Русский](../../ru/v2/governance.md). Describing roles establishes no legal entity, budget, appointment, service guarantee or expanded AI authority.
 
 ## Independence and roles
@@ -34,3 +36,11 @@ A public issue is not automatic admission, appointment, partnership or consent t
 First establish admissibility: rights, safety, resources, accountable operator. Then openly compare options using the [method's profile](method.md), including existing initiatives, cost and adverse scenarios. Disclose who receives money, rights, data, publicity, influence or other benefit. A person linked to an application does not evaluate or approve it. If an independent panel is unavailable, defer. Publish permissible decision reasons, limits, date, stopping condition and appeal route. The same rule applies to founder-linked and sponsor-linked projects.
 
 On exit, transfer only authorized materials and surviving obligations, without pressure, punishment or capture of private information. A successor steward receives versions, documentation, public decisions and owners of unresolved work, not automatically private records. Local teams can use different governance models while respecting law, informed consent and the stated non-compensable principles.
+
+## Proportionate participation and release safeguards
+
+An individual can draft a [Lite card](lite.md) or suggest a public correction without an enrolled team, an appeal panel or an account. This is not admission to actual collaborative work. For a significant decision, funded action, sensitive data or material harm, do not combine proposer, beneficiary and independent reviewer; defer if no competent independent reviewer is available. Roles, funds, confidential participant contact and repository safeguards are not currently confirmed.
+
+Two routes: (1) small editorial issue with ID, proposed wording and rationale; (2) substantive amendment or pilot proposal with alternatives, affected rights, conflict disclosure and test. Invite people to contribute an adverse scenario, answer an open research question, verify a public source, translate a check or test Lite, all voluntarily. A non-GitHub reader may save a local worksheet or use a supervised assistant; an assisted submission can only be sent via an actual verified facilitator/channel, not asserted here. A request for a private route must be nonidentifying. Public discussion is open; external PR merging remains deferred. Review that decision at D20/D45 of the authorized pilot, only after human mandates, conflict controls, private contact and technical controls are confirmed; not a promised date.
+
+Changes to non-compensable principles require a separately announced consultation, explicit reasons, affected-group participation and separate independent human review by at least two non-conflicted reviewers, recorded objections and a maintainer decision. This is a proposed higher threshold, not an existing staffed body. Until accepted, do not relax those principles; a fork does not excuse violations of rights. AI-assisted submissions identify human accountable contributor, source/changes and permission; an AI cannot accept a contributor declaration or approve its own work. See [contributing](../../../CONTRIBUTING.md).

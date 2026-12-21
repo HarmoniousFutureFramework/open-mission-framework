@@ -1,5 +1,7 @@
 # The HFF method: from opportunity to a testable result
 
+> **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md).
+
 Draft 2.0. [Русский](../../ru/v2/method.md) · [Core](README.md) · [Vision and cultural core](vision.md) · [Toolkit](../../v2/toolkit/README.md).
 
 | Step | Main criteria | Tool | Output | Completion condition |
@@ -12,6 +14,12 @@ Draft 2.0. [Русский](../../ru/v2/method.md) · [Core](README.md) · [Visi
 | Transfer | K20, K22 | Result and correction card (transfer) | Version, rights, replication instructions and gaps | Independent recipient can continue or explain what prevents it |
 
 A candidate reproducible description is not yet level 1; independent checking is required. Level 1 is not proof of effectiveness. Levels 2–3 require observations, including negative results. [Evidence scale and protocol](evaluation.md).
+
+## Proportionate rigor
+
+Use [Lite](lite.md) for private exploration and authorized, low-risk reversible work: one card and six priority checks, adding context-specific safeguards. Standard uses the canonical cycle and six record types as needed for external cooperation. Full requires competent independent risk and rights review when material harms, personal data, money or irreversible effects are involved. Neither role combination nor a short form removes consent, rights, authority or a stop rule. A solo author may record a small self-directed step, but does not independently verify their own claim. Escalate if uncertain. Measure procedural overhead and compare the usual route; drop needless paperwork, not safety gates.
+
+A civilizational effect is a hypothesis: independent teams share only authorized, reusable learning packages, failures, knowledge and tools in a commons; discovery of common gaps and reusable fragments can connect teams without a central owner. Test the chain separately: uptake, real benefit, transfer, cross-domain effects and unintended consequences. More projects, stars or participants alone do not demonstrate that aggregate future possibilities improve.
 
 ## Five entry points, one method
 
@@ -49,6 +57,12 @@ Document at least two real alternatives, who benefits or bears costs, people bey
 - Urgent scaling versus risk: run a small reversible test before irreversible investment, with named stop and repair responsibility.
 
 Do not label disagreement consensus. Preserve dissent and decision reasons, use an independent arbiter for conflicts and stop at unacceptable risk. [Governance](governance.md).
+
+## When every alternative has a cost
+
+In difficult cases, including harm from inaction, do not invent a zero-risk option or lower a critical gate. Describe affected groups, distribution, severity, likelihood, duration, reversibility and uncertainty; include people outside the team, a legitimate dissenter and independent competent reviewers. Compare action, delay, no action and least-harm alternatives. Distinguish an ordinary trade-off from a violation of a non-compensable right or unacceptable risk. Exclude inadmissible options; among admissible ones, prefer the least harmful proportionate route, with consent, mitigation, repair, time-limited review and an appeal path. Document disagreements, including minority objections, and conditions for change. If no admissible option exists or an affected group cannot safely be heard, stop/defer and refer to the competent legitimate authority; HFF does not authorize an emergency exception or substitute for legal duties. A non-consensus outcome may be separate lawful local choices or a fork, never forced convergence.
+
+These commitments reflect pluralism, real capabilities, precaution, voluntary cooperation and intergenerational responsibility. They are openly stated normative commitments, not measurements or claims of universal philosophical consensus. The [vision and manifesto](vision.md) are the positive cultural context; disagreements can be proposed through governance without sacrificing people's present rights.
 
 ## AI and open knowledge
 

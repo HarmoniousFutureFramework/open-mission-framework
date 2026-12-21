@@ -1,0 +1,31 @@
+name: HFF structural validation
+
+# Authorized read-only checks. Never use pull_request_target, secrets,
+# write permissions, deployment or an external self-hosted runner.
+"on":
+  pull_request:
+    branches: [main]
+  push:
+    branches: [docs/hff-2.0-draft-2026-12-20]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Checkout public candidate
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Install pinned validation dependencies in an isolated environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/hff-validation"
+          "$RUNNER_TEMP/hff-validation/bin/python" -m pip install --only-binary=:all: -r tools/requirements-validation.txt
+      - name: Check package
+        run: |
+          "$RUNNER_TEMP/hff-validation/bin/python" tools/validate_hff.py

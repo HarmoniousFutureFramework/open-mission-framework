@@ -1,5 +1,7 @@
 # Related approaches: a preliminary research map
 
+> **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md).
+
 Draft 2.0. [Русский](../../ru/v2/related-work.md). This is an initial comparison, not a systematic literature review or a claim that HFF invented these methods. References were checked for source identity; the broader evidence base, competing explanations and effects need independent human review.
 
 | Approach and source | HFF's use or convergence | Limits / what must be tested |
@@ -15,3 +17,20 @@ Draft 2.0. [Русский](../../ru/v2/related-work.md). This is an initial com
 Further comparison is needed with scenario planning and critical futures research (including causal layered analysis), Protopia and existential hope, speculative design, long-term ethics and critiques of longtermism, political realism, ecological economics and Doughnut Economics, impact prioritization, open-source commons and participatory deliberation. Avoid substituting imagined agreement for evidence. For empirical context, first investigate established public sources such as [UN Sustainable Development Goals](https://sdgs.un.org/goals), [Our World in Data](https://ourworldindata.org/) and [Planetary Boundaries](https://www.stockholmresilience.org/research/planetary-boundaries.html), recording version, geography, units, license, uncertainty and whether a measure is suitable. Do not claim data integration or that global indicators measure all forms of flourishing.
 
 HFF's proposed contribution is the particular combination: plural scenario seeds and dream/resource-led entry points, verified gaps, voluntary agreements, practical experiments, claim-specific evidence, portable results and corrections to the method itself. Inspiration, project benefits and HFF's added contribution are separate claims. This combination may be useful; uniqueness, superior efficacy and larger-scale impact are unproven. Where another approach solves a problem more effectively, adopt it or learn from it.
+
+## Existing initiatives: where to reuse before building
+
+Public description links checked 20 December 2026. This is a design comparison of stated functions, not outcomes, a ranking or a finding that another method lacks an HFF feature. No affiliation is implied.
+
+| Existing initiative | What to reuse / compare first | HFF hypothesis to test separately |
+|---|---|---|
+| [UNESCO Futures Literacy](https://www.unesco.org/en/futures-literacy/about) | Participatory exploration of possible futures and assumptions; use existing learning formats. | Does a voluntary card help move from exploration to a useful received contribution? |
+| [UN SDGs](https://sdgs.un.org/goals) | Existing public goals, targets and context; reference relevant goals without claiming coverage of all values. | Can a local team identify and test a contribution while protecting plural choice? |
+| [Doughnut Economics Action Lab](https://doughnuteconomics.org/about) | Connect ecological and social boundaries to practical change; learn from its community tools. | Can HFF add an independently transferable small experiment? |
+| [NASA Planet Hunters TESS](https://science.nasa.gov/citizen-science/planet-hunters-tess/) | Existing citizen-science tasks and telescope-data analysis. | Find an unmet need rather than create a competing task platform. |
+| [iFixit](https://www.ifixit.com/Info/Repair_Guide) | Reuse repair knowledge and contribution formats. | Test whether a particular missing contribution earns independent acceptance. |
+| [DarkSky International](https://darksky.org/what-we-do/international-dark-sky-places/all-places/) | Existing dark-sky place directory and conservation context. | Verify local relevance, stakeholder needs and impact of a bounded change. |
+| [Center for Open Science / OSF](https://www.cos.io/blog/choosing-preregistration-template-guide-for-researchers) | Reuse preregistration templates and dated records; do not build another registry prematurely. | Test whether HFF's claim-specific evidence practice adds understandable decision value. |
+| [Open Collective](https://opencollective.com/how-it-works) | Evaluate existing transparent funding and fiscal-host options, without assuming eligibility. | Test coordination costs and independent control before proposing a new financial mechanism. |
+
+No superiority or exhaustive comparison is established. The research agenda still requires systematic evidence and critique of these and other approaches (including failure modes, selection effects, participant fatigue, provenance and cross-cultural transfer). See [public-source leads](../../v2/data/present-fragment-leads.csv).

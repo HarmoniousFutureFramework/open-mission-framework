@@ -22,3 +22,12 @@ All stated structural checks passed in the reviewed candidate. They do not prove
 ## Scoped cultural-core restoration
 
 For the author-authorized follow-up to the reviewed commit above, the coordinating assistant verified 16 changed paths (14 existing and 2 new), with the other 43 candidate paths byte-identical. Both new vision documents preserve all 12 principles of their respective first-edition manifesto text exactly, apart from the heading hierarchy. All six-step method table rows, structured data, criteria/Q&A, toolkit, examples, evaluation and governance remain unchanged. The rights register covers all 59 candidate paths (clearance pending). All 315 ordinary relative Markdown targets resolve against the prior GitHub tree plus additions. The 16 changed files were locally scanned with zero literal full-name and capitalized last-token matches against the internal 222-reference set and zero private link/obvious credential-pattern matches. Limitations of the prior checks still apply. This targeted check does not supersede exact-revision external and human review.
+
+## Follow-up after five external reviews (based on c3bfa8d)
+
+Run [validator](../../tools/README.md) on the candidate checkout. Local results: all 23 criteria and bilingual 260+40 text/metadata comparisons, 400 crosswalk mappings (389 criteria + 11 interview codes), 600 fictional pairs + 40 additional adverse alternatives, 40 atlas entries, 5 dated public-source leads, 32 open research items, 18 schema records, missing limits/rights and synthetic L2 negative cases, 36 oracle labels, manifesto bodies and relative file links passed. The advertised defects in K15 and K16.04/K16.13/K23 were not reproduced in the exact repository blobs. No model benchmark was performed. CFF basic fields checked in the validator; local CFF full schema verification is separately performed. CI results require verification on the actual head.
+
+Direct comparison with c3bfa8d confirmed both vision files and six-step tables byte-identical, all original fields of the 260+260 answers and 40+40 checks preserved, all original 600 scenario rows and date/ID fields preserved, crosswalk, atlas and taxonomy unchanged. New metadata and adverse/source-lead registers are separate from empirical evidence. Rights register remains pending human decision. Recheck all exact tree hashes after upload.
+
+No complete human or independent distinct-model acceptance of this follow-up, no measured performance or L2/L3 field evidence. Do not infer the original simulation's prompt or individual opinions.
+

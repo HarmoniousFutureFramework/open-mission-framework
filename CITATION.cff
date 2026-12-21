@@ -1,11 +1,10 @@
 cff-version: 1.2.0
-message: "Cite the exact release or commit, document and language. Edition 2.0.0 is a candidate until the exact revision is separately authorized and published; before that cite the commit, not an unpublished release."
+message: "Cite the exact release or commit, document and language. Target edition 2.0.0 is a candidate; cite the exact commit. Add release version, date and cleared licensing metadata only in an explicitly authorized release-state change."
 title: "Harmonious Future Framework"
 type: dataset
 authors:
   - given-names: Serhii
     family-names: Cheromush
-version: "2.0.0"
 repository-code: "https://github.com/HarmoniousFutureFramework/open-mission-framework"
 url: "https://github.com/HarmoniousFutureFramework/open-mission-framework"
 abstract: "An open documentation framework for people and AI to explore possible harmonious futures and test practical contributions. Applicable rights and exclusions are specified in LICENSING.md."

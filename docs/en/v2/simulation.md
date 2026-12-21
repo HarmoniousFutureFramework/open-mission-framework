@@ -1,5 +1,7 @@
 # How the provisional questions and answers were developed
 
+> **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md).
+
 **Method disclosure · synthetic outputs, not real people's opinions.**
 
 HFF 2.0 draws on a thought experiment using interdisciplinary professional perspectives. An internal set of reference profiles comprises **222 distinct people across 25 areas**. The editorial aspiration was to draw inspiration from people with exceptional professional capabilities and achievements, constructive work, responsibility toward others, ethical qualities and cooperation experience. These are selection aspirations, not an objective ranking, an identity assessment or verification that each person meets an ethical standard.
@@ -13,6 +15,21 @@ Areas include science and engineering, education, health, ecology, local initiat
 3. Consider alternative designs, assumptions, limits and strong objections. Distinguish value proposals, mechanisms, facts or knowledge gaps, and tests.
 4. An editorial AI pass synthesizes provisional responses across 23 criteria and 260 questions. It is not 222 independent agents, interviews or human-subject research. The earlier 400-question register is retained through a thematic crosswalk. Separate cross-model critiques of v1 and of the criteria informed the editorial process; they are not votes by simulated roles.
 5. Publish responses only as working proposals with limitations. Empirical claims require observations; claims that HFF improves on existing practices additionally require a strong comparison. Value disagreements are not averaged away.
+
+## Recorded provenance and reproducibility boundary
+
+| Aspect | Recorded for the 2.0 exercise |
+|---|---|
+| Editorial source | Russian 23-criterion / 260-answer provisional register dated 20 December 2026; prior 400-question thematic map; v1 public concepts and separate advisory critiques |
+| Synthesis | One editorial synthesis of role-informed proposals via ChatGPT (OpenAI); exact original model build, generation parameters, original prompt transcript and per-role responses were not retained in the public record |
+| Independent passes | No 222 separate respondents or agents; the later translation and cross-reading passes are not additional independent simulation participants |
+| Human agency | Initiator selected the direction and requested privacy, constructive professional/ethical perspectives and open amendments. AI editorial revisions are documented; final human acceptance and human cross-reading are pending |
+| Selection and exclusions | Reference set count is context only, not evidence or a sample size. Named initiatives were generalized or separated; individual profile/answer mappings and unpublished sources are withheld; original disagreement was not systematically logged |
+| Relationship of taxonomies | 25 internal areas describe reference-set selection; 40 public domains organize scenarios; 23 criteria organize the method. No one-to-one mapping or identity-level inference is asserted |
+
+This is a retrospective disclosure, not a reproducible transcript. The count 222 means distinct internal references, never simulated respondents. There is no recorded vote, response distribution or systematic dissent log. The public Q&A remain one provisional editorial synthesis.
+
+**Prospective reproducible template (not the original prompt):** Provide the public criterion, abstract roles (practitioner, affected person, skeptic, regulator where appropriate), question type, scope, evidence boundary and competing outcomes. Ask each authorized model separately for a proposed answer, strongest objection, alternative, missing evidence, necessary safety gate and a falsification test. Do not emulate named people. Record model identifier/version as exposed, date, exact public input, settings if available, number of runs, output provenance, cost and divergence; synthesize only after recording independent outputs. Seek human scrutiny and retain dissent. Publish only redacted authorized material. A rerun would be a new exercise, not recovery of the original one.
 
 ## Limitations and privacy
 

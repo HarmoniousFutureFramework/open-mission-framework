@@ -22,6 +22,8 @@ HFF’s mission goes beyond individual projects: to increase the likelihood of f
 
 The [full vision, cultural tools and original 12-principle manifesto](vision.md) are part of the active HFF 2.0 core. The method below offers a concrete path to those who voluntarily choose to realize dreams and test real results. No vision of the future grants authority to act on someone else's behalf.
 
+**Start in 30 minutes:** [HFF Lite](lite.md) is a single-card route for private exploration and low-risk reversible tasks. No GitHub account, exhaustive questionnaire or commitment is needed. See what is and is not established in [version status](../../v2/VERSION-STATUS.md).
+
 ## One page: how to start
 
 Take a problem that matters to you. Or begin by asking what useful knowledge, capability or resource you could offer someone else.
@@ -63,7 +65,7 @@ Earth and life on it take precedence over promises of distant achievements. Futu
 
 | Need | Public draft material |
 |---|---|
-| Start a real project | [Canonical cycle and tools](method.md), [Toolkit](../../v2/toolkit/README.md) |
+| Start a real project | [HFF Lite](lite.md) · [Canonical cycle and tools](method.md), [Toolkit](../../v2/toolkit/README.md) |
 | Imagine futures and find inspiration | [Vision and complete manifesto](vision.md) |
 | Understand design choices | [23 criteria](criteria.md), [full 260-question/answer register](questions-and-answers.md) · [RU](../../ru/v2/questions-and-answers.md) |
 | Understand the preliminary answers | [Synthetic simulation](simulation.md) |
@@ -76,3 +78,5 @@ Earth and life on it take precedence over promises of distant achievements. Futu
 The question register is a research reference, not an entry examination. Every question, provisional answer, criterion, example and tool is open to reasoned correction, addition and disagreement. See [governance](governance.md). The first edition's history and licensing boundaries remain intact; v2 does not claim its hypotheses have been demonstrated.
 
 **Version rule.** Until an exact revision passes review and receives a separate release decision, the official edition remains v1.0.0. Once 2.0 is approved this page should become the main entry point; older materials remain historical sources. The Russian conceptual source is preserved. English includes the full 260-question/answer and 40-domain-check registers; it is an AI-assisted editorial translation, separately AI cross-read but not independently human-verified. Record language discrepancies openly and correct both versions rather than silently changing meaning.
+
+For the research agenda, see [unanswered questions](../../v2/data/open-research-questions.csv), [adverse alternatives](../../v2/data/adverse-scenario-pairs.csv) and [pilot preparation](pilot.md).

@@ -68,7 +68,20 @@
     "decision": "Choose A after fictional review; reject unnecessary bespoke work",
     "test_scope": "Compare template usability only, no real data",
     "stop_rule": "Stop if no verified receiving need or private data",
-    "owner_and_repair": "Fictional coordinator; withdraw from exercise"
+    "owner_and_repair": "Fictional coordinator; withdraw from exercise",
+    "gate_assessments": {
+      "authority": "unknown",
+      "consent": "unknown",
+      "rights": "unknown",
+      "safety": "unknown",
+      "ecological": "unknown",
+      "repair": "unknown"
+    },
+    "record_links": [
+      "SYN-RESOURCE-01.dream",
+      "SYN-RESOURCE-01.opportunity",
+      "SYN-RESOURCE-01.agreement"
+    ]
   },
   {
     "id": "SYN-RESOURCE-01.evidence",

@@ -1,5 +1,7 @@
 # 260 questions and provisional answers for HFF 2.0
 
+> **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md).
+
 **Status: public review candidate, not an approved release.**
 
 These are entirely synthetic, AI-generated provisional answers for discussion, not statements, votes or endorsements by real people. See the [method and limits of the simulation](simulation.md). No answer alone establishes a fact or promises an effect.
@@ -11,6 +13,9 @@ All 260 original codes are preserved. The questions and answers follow the revis
 To propose a change to any question, answer or criterion, provide its code, version, rationale, alternative and a way to test it. See [governance](governance.md).
 
 [Machine-readable English register](../../v2/data/questions-and-answers-en.csv) · [Source corrections](../../v2/data/qna-review-revisions.csv) · [Russian](../../ru/v2/questions-and-answers.md).
+
+
+**Navigate by criterion:** [K01](#k01-harmonious-futures) · [K02](#k02-common-core-of-hff) · [K03](#k03-added-value) · [K04](#k04-imagination-and-choice) · [K05](#k05-interest-to-action) · [K06](#k06-first-circle-and-return) · [K07](#k07-discovering-opportunities) · [K08](#k08-voluntary-commitment) · [K09](#k09-implementation) · [K10](#k10-mission-portfolio) · [K11](#k11-collective-intelligence) · [K12](#k12-democratizing-capability) · [K13](#k13-interoperability) · [K14](#k14-human-agency) · [K15](#k15-capital-and-resources) · [K16](#k16-contribution-ownership-and-automation) · [K17](#k17-governance-and-independence) · [K18](#k18-long-term-consequences) · [K19](#k19-real-results) · [K20](#k20-replication-and-scale) · [K21](#k21-pathways-to-the-future) · [K22](#k22-learning-and-revision) · [K23](#k23-quality-of-lived-life)
 
 ## K01. Harmonious futures
 
@@ -78,7 +83,7 @@ To propose a change to any question, answer or criterion, provide its code, vers
 
 **Provisional answer:** The minimal basis is mutual respect, freedom of belief, verifiable promises, avoiding unjustified harm and willingness to do useful work together. A spiritual interpretation may provide inspiration, but it is not a condition of access.
 
-## K02. Common method
+## K02. Common core of HFF
 
 **Simulated professional perspectives:** Open-system architect · local initiative curator.
 

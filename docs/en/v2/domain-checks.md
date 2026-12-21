@@ -1,5 +1,7 @@
 # 40 domains: transferability checks
 
+> **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md).
+
 Draft taxonomy. FMC scenarios are fictional hypotheses, not confirmed projects. Each question is a proposed check of the tension between opportunities and constraints, not a result. Domain 01 uses a neutral title. AI-assisted translation of the [Russian register](../../ru/v2/domain-checks.md); not independently human-verified.
 
 | ID | Domain | Scenario | Criteria | Check |
@@ -46,3 +48,5 @@ Draft taxonomy. FMC scenarios are fictional hypotheses, not confirmed projects. 
 | S40 | Wonder, meaning, presence and inner exploration | FMC-0591 | K01, K11 | Adults already have an answer to a child's question about the meaning of life. Check whether the child has the time and the right to formulate an answer of their own. |
 
 [CSV](../../v2/data/domain-checks-en.csv) · [Crosswalk of the 400 earlier questions](../../v2/data/legacy-question-crosswalk.csv).
+
+For each proposed check, use the [adverse near/far alternatives](../../v2/data/adverse-scenario-pairs.csv) and the pilot's pass/fail/unknown protocol. The selected scenario ID is a prompt, not a result. No real checks have been run. Before a test: define decision, observable threshold, independent reviewer, proposed resource cap, timeframe and consequence of failure; after it: record evidence source, result, uncertainty and dissent. Failed or unknown critical gates stop or defer the action. See [pilot preparation](pilot.md).

@@ -1,5 +1,7 @@
 # Glossary — proposed HFF 2.0
 
+> **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md).
+
 - **Harmonious futures:** plural possible futures in which genuine capabilities and flourishing expand within dignity, agency, rights and living-planet limits; not a measurable universal score.
 - **DreamMakers:** people realizing their own large constructive dreams and helping others do the same; an initiative/community context, not a prerequisite for HFF.
 - **Man Who (The Person Who Remembers the Future):** an open cultural archetype of someone who imagines a future worth making real; not a requirement to use a brand or specific creative asset.
@@ -23,3 +25,12 @@
 - **Negative result:** a measured failure, refusal or a reasoned no-build outcome whose disclosure respects rights; not evidence fabricated to satisfy a target.
 
 See [canonical method](method.md) for the relationships and [evaluation](evaluation.md) for evidence requirements.
+
+## Bilingual terminology
+
+- Common core of HFF — общее ядро HFF; Learning and revision — обучение и пересмотр (самосовершенствование HFF).
+- Hopeful, constructive dream — светлая созидательная мечта (open value proposal, not moral ranking of people); Future Memory — образ/воспоминание о будущем.
+- Barrier — барьер; reality gap — разрыв реальности/пробел; do not confuse the two.
+- Admission gate — допуск; non-compensable constraint — некомпенсируемое ограничение; affected party — затронутая сторона; dissent — несогласие/особое мнение.
+- Preregistration — предварительная регистрация; baseline — исходное состояние/базовая линия; comparator — сравниваемая альтернатива; falsifier — наблюдение против гипотезы.
+- Lite / Standard / Full — облегчённый / обычный / расширенный режим; all preserve rights and safety.

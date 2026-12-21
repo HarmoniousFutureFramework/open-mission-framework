@@ -1,5 +1,7 @@
 # Evaluation protocol and first 100 days
 
+> **Edition 2.0 · open method candidate · effectiveness not yet tested (L0); human review pending.** [Version status](../../v2/VERSION-STATUS.md).
+
 Draft 2.0. This is a proposed preregistration protocol, not a report of completed cycles. [Русский](../../ru/v2/evaluation.md).
 
 ## Evidence levels for individual claims
@@ -51,3 +53,7 @@ Invite two or three independent human reviewers in foresight, commons governance
 - Independent consent, financing or admission is missing: a reasoned decision not to start is valid, not a completed pilot.
 
 Before expanding: a functioning bounded cycle, understandable open instructions, a real receiver and an ethically and economically admissible transfer. Level 2 can document a bounded real result; level 3 and claims of transferable or comparative effectiveness require independent replication and a suitable comparison for superiority. Revise the method when reasons justify it, not merely to increase a document's score.
+
+## Operationalizing the proposed tests
+
+See the [first independent pilot preparation](pilot.md) for a resource-led route, proposed caps, unassigned roles, acceptance thresholds, baseline, missing outcomes and D45 stop/recruitment checkpoint. When comparator data are unavailable, label the test exploratory; no superiority claim. In any domain check freeze the question and criteria, source/role, hypothesis, pass/fail/unknown threshold, resources, stop and review date before running it. Record actual output, dissent and action on failure; an unknown or failed critical gate means pause, redesign or decline. Use a timestamped authorized preregistration and record amendments, not a reconstructed success criterion.
