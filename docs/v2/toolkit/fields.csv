@@ -1,4 +1,5 @@
 kind,field,type,meaning_en_ru,required
+dream,kind,const:dream,Discriminator for this record kind / Дискриминатор типа записи,true
 dream,id,string,Common record metadata / Общие метаданные,true
 dream,project_id,string,Common record metadata / Общие метаданные,true
 dream,version,string,Common record metadata / Общие метаданные,true
@@ -13,6 +14,7 @@ dream,assumptions,string,Assumptions / Предпосылки,true
 dream,obstacle,string,Main obstacle / Препятствие,true
 dream,if_then,string,If/then step / Условный план,true
 dream,limits,string,Rights and unwanted outcome / Права и нежелательный исход,true
+opportunity,kind,const:opportunity,Discriminator for this record kind / Дискриминатор типа записи,true
 opportunity,id,string,Common record metadata / Общие метаданные,true
 opportunity,project_id,string,Common record metadata / Общие метаданные,true
 opportunity,version,string,Common record metadata / Общие метаданные,true
@@ -27,6 +29,7 @@ opportunity,resources,string,Available resources / Ресурсы,true
 opportunity,alternatives,string,"Alternatives, no-action / Альтернативы",true
 opportunity,counterhypothesis,string,Counterhypothesis / Контргипотеза,true
 opportunity,minimum_test,string,Minimum intervention / Минимальный опыт,true
+agreement,kind,const:agreement,Discriminator for this record kind / Дискриминатор типа записи,true
 agreement,id,string,Common record metadata / Общие метаданные,true
 agreement,project_id,string,Common record metadata / Общие метаданные,true
 agreement,version,string,Common record metadata / Общие метаданные,true
@@ -43,6 +46,7 @@ agreement,deadline,string,Deadline / Срок,true
 agreement,costs_and_support,string,"Costs, maintenance / Затраты и поддержка",true
 agreement,rights,string,Rights / Права,true
 agreement,exit,string,Exit and stop / Выход и остановка,true
+decision,kind,const:decision,Discriminator for this record kind / Дискриминатор типа записи,true
 decision,id,string,Common record metadata / Общие метаданные,true
 decision,project_id,string,Common record metadata / Общие метаданные,true
 decision,version,string,Common record metadata / Общие метаданные,true
@@ -58,6 +62,7 @@ decision,decision,string,Decision and reason / Решение,true
 decision,test_scope,string,Scope / Границы,true
 decision,stop_rule,string,Stop rule / Остановка,true
 decision,owner_and_repair,string,"Owner and repair / Ответственный, восстановление",true
+evidence,kind,const:evidence,Discriminator for this record kind / Дискриминатор типа записи,true
 evidence,id,string,Common record metadata / Общие метаданные,true
 evidence,project_id,string,Common record metadata / Общие метаданные,true
 evidence,version,string,Common record metadata / Общие метаданные,true
@@ -74,6 +79,7 @@ evidence,full_costs,string,Full costs / Полные затраты,true
 evidence,failures_missing,string,Failures and missing data / Ошибки и пропуски,true
 evidence,receiver_acceptance,string,Receiver acceptance / Приёмка,true
 evidence,limits,string,Limits and alternatives / Ограничения,true
+transfer,kind,const:transfer,Discriminator for this record kind / Дискриминатор типа записи,true
 transfer,id,string,Common record metadata / Общие метаданные,true
 transfer,project_id,string,Common record metadata / Общие метаданные,true
 transfer,version,string,Common record metadata / Общие метаданные,true

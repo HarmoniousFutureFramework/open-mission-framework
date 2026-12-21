@@ -7,15 +7,15 @@ Draft 2.0. This is a proposed preregistration protocol, not a report of complete
 | Level | Available evidence | Not yet established |
 |---|---|---|
 | 0 | Hypothesis, simulation, opinion or proposed test | A real-world effect |
-| 1 | Independently understandable and reproducible description with conditions, method, inputs, outputs, failures and conflicts | A particular project's effect |
+| 1 | Reproducible description independently read and checked against its conditions, method, inputs, outputs, failures and conflicts | A particular project's effect |
 | 2 | A real case with baseline, verified outcome, full costs and limitations, plus required safeguards | Transfer or HFF-specific causation |
 | 3 | Independent replication in another setting, and a strong comparison when claiming superiority | Universal effects or effectiveness at any scale |
 
-Value commitments are recorded separately, not converted into empirical facts by a score. New documentation can be checked for level-1 reproducibility; effectiveness claims remain at 0 until empirical observation. Fictional cases do not change the level.
+Value commitments are recorded separately, not converted into empirical facts by a score. New documentation is an L1 candidate until an unfamiliar independent reader can follow the stated procedure and verify its stated outputs without hidden instructions. Effectiveness claims remain at 0 until empirical observation. Fictional cases do not change the level.
 
 ## Preregister before acting
 
-Before the first session, the coordinator, independent evaluator and receiving operator agree on tool version, hypothesis, success conditions before observation, comparison, permissible costs, admission, consent, risks, stop conditions, timing, missing-data handling and data access. Record what would change their minds. Publish only the permitted portion and change history, never private records.
+After discovery has clarified the gap, before intervention or observing its outcome, the coordinator, independent evaluator and receiving operator freeze the tool version, hypothesis, success conditions, baseline and comparator, permissible costs, admission, consent, risks, stop conditions, timing, missing-data handling and data access. The initial exploratory session may precede preregistration, but consent, authority, privacy and safety safeguards must be agreed before discovery; do not retrospectively redefine success after outcomes. Record what would change their minds. Publish only the permitted portion and change history, never private records.
 
 **Minimum viable method test:** two small routes if voluntary participants and resources are available: dream-led (an initiator-linked project may be used) and resource-led (independent of the initiator). Each can end in accepted contribution, rejection or a reasoned stop. Do not manufacture a failure; document actual refusals and errors.
 
@@ -29,7 +29,7 @@ Before the first session, the coordinator, independent evaluator and receiving o
 | Transfer | A new team uses a permitted package without creator help; time, new requirements and non-replication reasons |
 | Lived quality | Voluntary participant assessments of time and agency; no diagnosis or mandatory disclosure |
 
-Confirm owners before starting. Proposed roles and dates for each of the 23 criteria are in the [registry](../../v2/data/criteria.json). Empirical effects are at L0; these are not appointments. One or two cases can demonstrate a bounded cycle, not representative population statistics or global causation.
+Confirm owners before starting. Proposed roles and dates for each of the 23 criteria are in the [registry](../../v2/data/criteria.json). Empirical effects are at L0; these are not appointments. One or two cases can document a bounded cycle, an observed result and its limitations, not representative population statistics or causation. Claim superiority only after a strong, predefined comparison and independent replication; disclose confounding and uncertainty.
 
 ## One 100-day plan
 
@@ -50,4 +50,4 @@ Invite two or three independent human reviewers in foresight, commons governance
 - Risks, unequal burden or rights violations arise: stop, review and remediate. Future benefit cannot compensate for prohibited harm.
 - Independent consent, financing or admission is missing: a reasoned decision not to start is valid, not a completed pilot.
 
-Before expanding: a functioning bounded cycle, understandable open instructions, a real receiver and an ethically and economically admissible transfer. Level 3 and claims of product effectiveness require independent replication. Revise the method when reasons justify it, not merely to increase a document's score.
+Before expanding: a functioning bounded cycle, understandable open instructions, a real receiver and an ethically and economically admissible transfer. Level 2 can document a bounded real result; level 3 and claims of transferable or comparative effectiveness require independent replication and a suitable comparison for superiority. Revise the method when reasons justify it, not merely to increase a document's score.

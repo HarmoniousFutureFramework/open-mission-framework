@@ -1,6 +1,6 @@
 # Harmonious Future Framework 2.0
 
-**Draft edition 2.0 · 20 December 2026 · not an official release.** Original concept: Serhii Cheromush. AI-assisted editorial translation and design; independent human review and field tests remain outstanding. [Русский](../../ru/v2/README.md).
+**Edition 2.0.0 · candidate until the exact reviewed version is officially released.** Original concept: Serhii Cheromush. AI-assisted editorial translation and design; independent human review and field tests remain outstanding. [Русский](../../ru/v2/README.md).
 
 ## What HFF is for
 
@@ -37,29 +37,29 @@ No required registration, investment, disclosure of personal information or adhe
 
 - **Inspiration:** a person discovered a possibility and freely chose to explore it.
 - **Project benefit:** participants or intended receivers confirm a real change.
-- **HFF's added value:** the method improved a result relative to a strong ordinary alternative, or reduced full costs at comparable quality.
+- **HFF's added value:** the method helped produce a result unavailable through a strong ordinary alternative, improved the result, or reduced full costs at comparable quality. A comparison in one case describes that case; causal attribution remains a separate hypothesis.
 
 One does not establish another. Popularity does not prove practical benefit. A successful product does not prove the framework's contribution. Assign evidence levels to individual claims, not people or HFF as a whole.
 
 ## Non-compensable principles
 
-Voluntary participation and exit; dignity, freedom of conscience and agency; consent and privacy; affected people's rights; no material irreversible harm without justified admission and safeguards; ecological limits and responsibility for repair; open criticism and the right not to proceed.
+Voluntary participation and exit; dignity, freedom of conscience and agency; consent and privacy; affected people's rights; unresolved risk of material irreversible harm, unlawful or non-consensual action, and unacceptable safety or rights risks are stop or defer conditions; ecological limits and responsibility for repair; open criticism and the right not to proceed.
 
-Earth and life on it take precedence over promises of distant achievements. Future benefits do not justify compulsory exhaustion, unacceptable externalized costs or violations of rights. There is no single score for a harmonious civilization.
+Earth and life on it take precedence over promises of distant achievements. Future benefits do not justify compulsory exhaustion, unacceptable externalized costs or violations of rights. No admission decision or aggregate benefit score can override a failed critical gate. There is no single score for a harmonious civilization.
 
 ## Find the right material
 
 | Need | Public draft material |
 |---|---|
 | Start a real project | [Canonical cycle and tools](method.md), [Toolkit](../../v2/toolkit/README.md) |
-| Understand design choices | [23 criteria](criteria.md), [full 260-question/answer register (RU)](../../ru/v2/questions-and-answers.md) |
+| Understand design choices | [23 criteria](criteria.md), [full 260-question/answer register](questions-and-answers.md) · [RU](../../ru/v2/questions-and-answers.md) |
 | Understand the preliminary answers | [Synthetic simulation](simulation.md) |
 | Test and improve the method | [Evaluation and first 100 days](evaluation.md), [governance and corrections](governance.md) |
-| Work in a specific area | [40 domain checks (RU)](../../ru/v2/domain-checks.md), [v1 scenario library](../appendix-b/README.md) |
+| Work in a specific area | [40 domain checks](domain-checks.md), [v1 scenario library](../appendix-b/README.md) |
 | Understand key terms | [Glossary](glossary.md) |
 | Compare related approaches | [Preliminary related work](related-work.md) |
 | Explore DreamMakers | [Separate initiator context and first case](dreammakers.md) |
 
 The question register is a research reference, not an entry examination. Every question, provisional answer, criterion, example and tool is open to reasoned correction, addition and disagreement. See [governance](governance.md). The first edition's history and licensing boundaries remain intact; v2 does not claim its hypotheses have been demonstrated.
 
-**Version rule.** Until an exact revision passes review and receives a separate release decision, the official edition remains v1.0.0. Once 2.0 is approved this page should become the main entry point; older materials remain historical sources. The Russian conceptual source is preserved. English is an editorial translation, not independently human-verified. Record language discrepancies openly and correct both versions rather than silently changing meaning.
+**Version rule.** Until an exact revision passes review and receives a separate release decision, the official edition remains v1.0.0. Once 2.0 is approved this page should become the main entry point; older materials remain historical sources. The Russian conceptual source is preserved. English includes the full 260-question/answer and 40-domain-check registers; it is an AI-assisted editorial translation, separately AI cross-read but not independently human-verified. Record language discrepancies openly and correct both versions rather than silently changing meaning.

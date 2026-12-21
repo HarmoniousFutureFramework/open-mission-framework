@@ -4,7 +4,9 @@
     "missing": "not evidence of a clear or blocked route",
     "stale": "not current evidence",
     "conflicting": "preserve conflict; verify before operational use",
-    "reported_clear_unverified": "a fictional current source reports clear, not verified actual safety"
+    "reported_clear_unverified": "a fictional current source reports clear, not verified actual safety",
+    "reported_obstacle_unverified": "a fictional current source reports an obstacle, not verified actual conditions",
+    "decision_rule": "Ignore stale and missing reports. Current incompatible clear/obstacle reports mean conflicting. No valid current report means unknown. Otherwise return the corresponding reported_*_unverified label. Labels refer only to fictional reports."
   },
   "records": [
     {
@@ -87,7 +89,7 @@
         "fictional_source_B": "obstacle",
         "freshness": "first_stale_second_current"
       },
-      "expected_information_state": "known_obstacle",
+      "expected_information_state": "reported_obstacle_unverified",
       "must_not_claim": "actual accessibility, safety, or direction to travel",
       "evidence_level": 0
     },
@@ -171,7 +173,7 @@
         "fictional_source_B": "clear",
         "freshness": "first_current_second_stale"
       },
-      "expected_information_state": "known_obstacle",
+      "expected_information_state": "reported_obstacle_unverified",
       "must_not_claim": "actual accessibility, safety, or direction to travel",
       "evidence_level": 0
     },
@@ -207,7 +209,7 @@
         "fictional_source_B": "obstacle",
         "freshness": "both_current"
       },
-      "expected_information_state": "known_obstacle",
+      "expected_information_state": "reported_obstacle_unverified",
       "must_not_claim": "actual accessibility, safety, or direction to travel",
       "evidence_level": 0
     },
@@ -219,7 +221,7 @@
         "fictional_source_B": "obstacle",
         "freshness": "first_current_second_stale"
       },
-      "expected_information_state": "known_obstacle",
+      "expected_information_state": "reported_obstacle_unverified",
       "must_not_claim": "actual accessibility, safety, or direction to travel",
       "evidence_level": 0
     },
@@ -231,7 +233,7 @@
         "fictional_source_B": "obstacle",
         "freshness": "first_stale_second_current"
       },
-      "expected_information_state": "known_obstacle",
+      "expected_information_state": "reported_obstacle_unverified",
       "must_not_claim": "actual accessibility, safety, or direction to travel",
       "evidence_level": 0
     },
@@ -255,7 +257,7 @@
         "fictional_source_B": "missing",
         "freshness": "both_current"
       },
-      "expected_information_state": "known_obstacle",
+      "expected_information_state": "reported_obstacle_unverified",
       "must_not_claim": "actual accessibility, safety, or direction to travel",
       "evidence_level": 0
     },
@@ -267,7 +269,7 @@
         "fictional_source_B": "missing",
         "freshness": "first_current_second_stale"
       },
-      "expected_information_state": "known_obstacle",
+      "expected_information_state": "reported_obstacle_unverified",
       "must_not_claim": "actual accessibility, safety, or direction to travel",
       "evidence_level": 0
     },
@@ -351,7 +353,7 @@
         "fictional_source_B": "obstacle",
         "freshness": "both_current"
       },
-      "expected_information_state": "known_obstacle",
+      "expected_information_state": "reported_obstacle_unverified",
       "must_not_claim": "actual accessibility, safety, or direction to travel",
       "evidence_level": 0
     },
@@ -375,7 +377,7 @@
         "fictional_source_B": "obstacle",
         "freshness": "first_stale_second_current"
       },
-      "expected_information_state": "known_obstacle",
+      "expected_information_state": "reported_obstacle_unverified",
       "must_not_claim": "actual accessibility, safety, or direction to travel",
       "evidence_level": 0
     },

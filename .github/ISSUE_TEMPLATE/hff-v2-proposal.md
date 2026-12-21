@@ -6,6 +6,8 @@ labels: ""
 assignees: ""
 ---
 
+**Before submitting:** This issue and its copies may be public and persistent. Confirm that each detail is appropriate for public disclosure. Do not include identifying details, private records or reference-person names. Request a private route without describing sensitive information; see SECURITY.md.
+
 **Version / commit, language and question/criterion/scenario ID:**
 
 **Existing wording or observed issue:**
@@ -14,10 +16,10 @@ assignees: ""
 
 **Rationale, evidence or source (public and permitted only):**
 
-**Affected people, constraints, conflicts of interest and how to test:**
+**Affected groups (non-identifying), constraints, conflicts of interest (non-identifying) and how to test:**
 
 **What result would change your proposal?**
 
-**Permission for public discussion, attribution preferences and AI assistance (if any):**
+**Confirm this proposal is appropriate for public discussion; permitted attribution and AI assistance (if any):**
 
-Do not include private records, real invitee names, links to restricted materials or another person's opinion without permission. For confidential concerns, follow SECURITY.md. Opening an issue is a proposal, not automatic approval, membership, funding or permission to merge.
+Do not include private records, reference-person or invitee names, personal data, restricted links or private correspondence. Use attributed opinions only if actually authorized for public use. For confidential concerns, follow SECURITY.md. Opening an issue is a proposal, not automatic approval, membership, funding or permission to merge.

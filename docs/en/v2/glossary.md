@@ -12,7 +12,7 @@
 - **Lived Memory:** a documented real outcome experienced or independently accepted by recipients; not an imagined or simulated case.
 - **CROI (Civilization ROI):** exploratory multidimensional mission comparison after rights and safety gates, not a universal ranking or financial return.
 - **Commons:** authorized shared knowledge and resources under clear rules, rights, maintenance and exit.
-- **Evidence levels:** 0 hypothesis, 1 reproducible method description, 2 real bounded result, 3 independent replication and appropriate comparison. Apply to claims, not people.
+- **Evidence levels:** 0 hypothesis, 1 independently checked reproducible method description, 2 real bounded result, 3 independent replication and appropriate comparison. Apply to claims, not people.
 - **Simulation:** synthetic generation of hypotheses using roles; not real-person responses, endorsement, human research or evidence of effectiveness.
 - **Negative result:** a measured failure, refusal or a reasoned no-build outcome whose disclosure respects rights; not evidence fabricated to satisfy a target.
 

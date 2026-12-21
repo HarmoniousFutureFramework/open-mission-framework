@@ -10,14 +10,14 @@ The future is not predetermined. People can pursue different dreams and still co
 
 ## HFF 2.0 — proposed edition
 
-**This branch proposes the second documentation edition. It is not an official release.** v1.0.0 remains the historical released edition until a separate decision. Read the [version status](docs/v2/VERSION-STATUS.md) and [review and release checklist](docs/v2/REVIEW-TRACE.md).
+**Edition 2.0.0 is a candidate until a separately authorized official release/tag v2.0.0 points to the exact approved revision.** The v1.0.0 tag is retained as the historical first edition. Read the [version status](docs/v2/VERSION-STATUS.md) and [review and release checklist](docs/v2/REVIEW-TRACE.md).
 
 Start with the [one-page method and 90-minute session](docs/en/v2/README.md). Begin with your dream, an unmet need, a resource you can offer or an existing team. No membership or specific platform is required.
 
 | I want to… | Start here |
 |---|---|
 | Run a practical collaboration | [Method](docs/en/v2/method.md) · [Toolkit](docs/v2/toolkit/README.md) |
-| Understand and challenge the design | [23 criteria](docs/en/v2/criteria.md) · [260 provisional answers (RU)](docs/ru/v2/questions-and-answers.md) · [Simulation disclosure](docs/en/v2/simulation.md) |
+| Understand and challenge the design | [23 criteria](docs/en/v2/criteria.md) · [260 provisional answers (EN)](docs/en/v2/questions-and-answers.md) · [RU](docs/ru/v2/questions-and-answers.md) · [Simulation disclosure](docs/en/v2/simulation.md) |
 | Test the method | [Evaluation and first 100 days](docs/en/v2/evaluation.md) · [fictional teaching cycles](docs/v2/examples/README.md) |
 | Explore possible futures | [40 domains and 600 bilingual scenario pairs](docs/v2/data/README.md) |
 | Propose a correction or new idea | [Governance and participation](docs/en/v2/governance.md) |

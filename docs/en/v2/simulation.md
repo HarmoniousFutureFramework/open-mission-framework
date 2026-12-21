@@ -18,7 +18,7 @@ Areas include science and engineering, education, health, ecology, local initiat
 
 One synthesis does not establish independent perspectives. Models can repeat common mistakes, stereotypes and dominant language or cultural assumptions. Celebrity, wealth, audience size and office do not establish competence for a specific question. Include further local, underrepresented and dissenting perspectives.
 
-Names, reference profiles, person-to-question mappings, identifying biographical details and real candidate lists are excluded from the public repository, including its data annexes, branches and Git history. The internal list is for preparing real invitations and is maintained separately. Inclusion implies no participation, consent, endorsement, partnership or appointment. Do not present fabricated quotations or reconstruct a recognizable individual's personal opinions.
+Names, reference profiles, person-to-question mappings, identifying biographical details and real candidate lists must never be introduced into public repository content, data annexes, branches, commit messages or Git history. Static checks cover the proposed package, not a guarantee about every historical object or indirect identifier. The internal list is for preparing real invitations and is maintained separately. Inclusion implies no participation, consent, endorsement, partnership or appointment. Do not present fabricated quotations or reconstruct a recognizable individual's personal opinions.
 
 ## From simulation to real co-authorship
 

@@ -15,10 +15,26 @@ Draft · 20 December 2026. Baseline: v1.0.0, commit `aa5e063270464a6c6b6502a29ee
 | Simulation, privacy and consent | Claude 2.0; broader review warnings about claims | [Simulation disclosure](../en/v2/simulation.md): professionally diverse internal 222-person reference set, roles instead of names, no participation or endorsement, synthetic level 0, open amendments | Real invited authors and consent; independently designed additional model runs, cultural diversity and logged disagreements |
 | Dates, 40-domain alignment, scenario library and atlas | Claude, Gemini, Muse, Portal; Grok on authorship | Proposed canonical taxonomy, preserve FMC IDs and years as narrative anchors, 600 bilingual pairs, 40 conflict checks and 40 indexed atlas seeds; no prescribed horizons | Source-backed present fragments and builders, enrich all 40 cards only after real verification; culturally plural co-authorship and deeper adverse scenarios |
 | Research context, alternatives and evidence sources | All five; Claude 2.0 | [Preliminary map](../en/v2/related-work.md) incl. foresight, backcasting, commons, mission orientation, collective intelligence, mental contrasting, preregistration; ecological/public data leads | Systematic literature review, critical dialogue, public data source validation, actual partner outreach without implying affiliation |
-| Structure, translation, citation and indexing | Claude, Gemini, Muse, Portal | EN/RU core and main criteria; 260 RU answers and structured register, 400-item trace, data card, citation and machine-readable index; unified new status | Full English 260-answer and 40-check translation, qualified human source/translation cross-read, coordinate with existing AI-accessibility draft PR (do not overwrite it) |
+| Structure, translation, citation and indexing | Claude, Gemini, Muse, Portal | EN/RU core and aligned criteria; bilingual 260-answer and 40-domain-check registers, 400-item trace, data card, citation and machine-readable index; unified new status | Qualified human source/translation cross-read; coordinate with existing AI-accessibility draft PR (do not overwrite it) |
 | More useful tests and real builder/challenge catalog | Gemini, Claude, Portal | Full teaching cycles, structured record schema with negative evidence test; additional synthetic information-quality benchmark | Rights-cleared generic runnable checks where needed, real model runs and independent verified external builders/challenges; no fake catalog or GEO measurement |
 | Status and provenance contradictions in v1 | Claude, Gemini, Muse, Portal | Keep historical release immutable; add [version-status rule](VERSION-STATUS.md), v2 navigation and change entry, clear distinction between draft and official versions | Exact-revision release decision and public status update; no historical tag rewrite |
 | Cost, difficult scaling and long-term visions | All five | Bounded resources, no simultaneous 40 pilots, assumptions and fallback, conditions for stopping, account for local life, not merely distant goals | Test practical costs, scalability, independent economic analysis, decision on further rollout |
+
+## Separate advisory review of PR #12
+
+The reviewed starting head was [4edb737444ef4aa412d46b052054a3527ce0ee41](https://github.com/HarmoniousFutureFramework/open-mission-framework/commit/4edb737444ef4aa412d46b052054a3527ce0ee41). Two separate AI executions reviewed method/governance and structured data/provenance; four translation executions covered 65 questions each and cross-read one another’s translation batches. These were supervised, separate executions of the same model, not independent human reviewers or a comparison of distinct LLMs. They had no access to the internal reference roster and no GitHub write role. Their findings are advisory.
+
+| Finding | Disposition in this revision |
+|---|---|
+| M01, M04–M05: safety gates, evidence and preregistration | Clarified non-compensable limits, independent L1 verification, causal claim boundary, discovery versus preregistration and artifact mapping. |
+| M02, M06: intake and independent governance | Clarified public and persistent issues, nonidentifying submissions, consent/authority and handling conflicts. |
+| M03 / DATA-01: bilingual protocol drift | Aligned 23 headline criteria in EN with the RU source and canonical data; stronger general evaluation gates remain explicit. |
+| M07–M10: historic instructions, candidate status, privacy and usability | Clarified operative draft versus historical materials, exact-release gate, privacy limitations, attribution and full translated registers. |
+| DATA-02–04: toolkit discriminator, benchmark and CFF | Included mandatory kind field for six record types; renamed the unverified obstacle label, documented deterministic oracle; selected CFF dataset for the versioned documentary data corpus, not a software classification. |
+| DATA-05–09: licensing, overlap, generic edits, schema limits and privacy | Added [per-work rights register](RIGHTS-REGISTER.md); recorded overlap below, revision flag scope and retained structural-not-real-evidence warning; human privacy/rights checks remain open. |
+| Translation cross-reading and source ambiguities | Integrated localized translation corrections and ten bilingual answer revisions; see [record](data/qna-review-revisions.csv). Full 260-answer and 40-check translations are AI cross-read; human verification remains open. |
+
+PR [#11](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/11) separately drafts AI-accessibility work for v1 and overlaps in three root paths: README.md, README.ru.md and llms.txt. As long as #11 remains unmerged, #12 may be considered against its current base; after #12, rebase/review #11 against the new canonical v2 index, retaining v1-specific renderings as explicitly historical where appropriate. If #11 merges first, reconcile the three paths and repeat checks on the changed base. Neither sequencing proposal is merge authorization.
 
 ## Required before the official 2.0 release
 
@@ -26,10 +42,11 @@ Draft · 20 December 2026. Baseline: v1.0.0, commit `aa5e063270464a6c6b6502a29ee
 - [ ] Independent cross-AI and human review of the actual diff; not approval by its author or drafting assistant. Resolve findings separately for Russian source, English summary/translation and data. No score from the first-edition critiques is the score of this draft.
 - [ ] Verify structures, 23/260/400/40/600 coverage, translations and safety/privacy. Static checks are necessary, not sufficient.
 - [ ] Clarify external input process, independent decision-makers, private reporting and repository controls without expanding AI authority; follow SECURITY and AGENTS.
-- [ ] Finish full EN rendering of the 260 questions/answers and 40 domain checks, including human cross-reading, or explicitly defer the reference annex with clear language support at release.
+- [x] Full AI-assisted EN rendering of the 260 questions/answers and 40 domain checks; separate AI cross-reading performed.
+- [ ] Qualified human cross-reading of the full English registers and corrected bilingual criteria; record any subsequent decisions and revisions.
 - [ ] Approve a baseline, resource limits, evaluators and preregistration plan for at least one real independent route. Clearly distinguish release of a method from empirical validation of its effectiveness.
-- [ ] Resolve the existing AI-accessibility PR overlap, especially root machine-reading indexes. Do not publish a tag or edit the older tag until the maintainer makes the separate release decision.
-- [ ] Determine which new documentation, structured data and schemas are rights-cleared under CC BY-SA 4.0; future software is separately subject to Apache 2.0 policy. Do not imply rights in excluded marks or data.
+- [ ] Confirm the documented PR #11 sequencing and recheck mergeability against the actual base. Do not publish a tag or edit the older tag until the maintainer makes the separate release decision.
+- [ ] Complete the [per-work register](RIGHTS-REGISTER.md) by approving or excluding each proposed work; determine which documentation, structured data and schemas are rights-cleared under CC BY-SA 4.0; future software is separately subject to Apache 2.0 policy. Do not imply rights in excluded marks or data.
 
 ## What remains outside scope
 
