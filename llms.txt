@@ -4,6 +4,8 @@
 ## Start
 - [English core v2 draft](docs/en/v2/README.md)
 - [Русское ядро v2](docs/ru/v2/README.md)
+- [Vision, cultural core and original manifesto EN](docs/en/v2/vision.md)
+- [Видение, культурное ядро и авторский манифест RU](docs/ru/v2/vision.md)
 - [Version status and rights](docs/v2/VERSION-STATUS.md)
 - [Canonical method](docs/en/v2/method.md)
 - [Simulation disclosure](docs/en/v2/simulation.md)

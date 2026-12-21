@@ -10,6 +10,18 @@ We call futures harmonious when people gain genuine options to live, develop, cr
 
 **DreamMakers are people who realize their big goals and dreams, help others do the same, and create harmonious futures.** DreamMakers can use HFF to work together. The open method can be used and developed independently, without adopting the initiator's worldview, joining the community or using particular products.
 
+HFF’s mission goes beyond individual projects: to increase the likelihood of future branches in which people, other forms of life and developing artificial intelligence can flourish together, preserving freedom, diversity, dignity and the planet’s viability. We aim to create conditions in which more people can realize their own hopeful, constructive dreams and help one another. We create creators.
+
+## Imagination, inspiration and cultural core
+
+- **Manifesto of a civilization of creators:** the author's 12 principles, including human freedom, cooperation between people and AI, abundance, care for the living planet, diversity of possible futures and responsibility to future generations.
+- **Man Who — the person who remembers the future:** an open cultural archetype inviting anyone to imagine a future they would be proud of. “What do you remember?” It is not a personality to follow or a requirement to use a brand.
+- **Future Memories:** stories about possible futures that invite people to imagine them and discover people, ideas and projects already building parts of them today. The 40 domains and 600 scenario pairs serve as an active map for imagination, not a compulsory plan or prediction.
+- **Dreamoir and Collective Dreamoir:** a personal book of dreams and a shared map of imagination built from voluntary contributions. They help reveal similarities and differences in dreams and find co-authors and opportunities for mutual help; entries remain private without appropriate publication permission from their author.
+- **Inspiration and joy in the journey:** values in their own right. Not every dream must become a project. People are free to explore, create and cooperate without surrendering rights or adopting someone else's vision.
+
+The [full vision, cultural tools and original 12-principle manifesto](vision.md) are part of the active HFF 2.0 core. The method below offers a concrete path to those who voluntarily choose to realize dreams and test real results. No vision of the future grants authority to act on someone else's behalf.
+
 ## One page: how to start
 
 Take a problem that matters to you. Or begin by asking what useful knowledge, capability or resource you could offer someone else.
@@ -52,6 +64,7 @@ Earth and life on it take precedence over promises of distant achievements. Futu
 | Need | Public draft material |
 |---|---|
 | Start a real project | [Canonical cycle and tools](method.md), [Toolkit](../../v2/toolkit/README.md) |
+| Imagine futures and find inspiration | [Vision and complete manifesto](vision.md) |
 | Understand design choices | [23 criteria](criteria.md), [full 260-question/answer register](questions-and-answers.md) · [RU](../../ru/v2/questions-and-answers.md) |
 | Understand the preliminary answers | [Synthetic simulation](simulation.md) |
 | Test and improve the method | [Evaluation and first 100 days](evaluation.md), [governance and corrections](governance.md) |

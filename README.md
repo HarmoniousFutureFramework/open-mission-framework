@@ -6,16 +6,19 @@
 
 Original concept: **Serhii Cheromush**
 
-The future is not predetermined. People can pursue different dreams and still cooperate where their knowledge, needs and resources complement each other. HFF helps turn those opportunities into useful, voluntary contributions, evidence and reproducible results, with dignity, freedom of choice and the living planet intact.
+The future is not predetermined. People can pursue different dreams and still cooperate where their knowledge, needs and resources complement each other. HFF aims to increase the likelihood of future branches in which people, other forms of life and developing AI can flourish together, preserving freedom, dignity, diversity and the planet’s viability.
+
+We help people imagine their own futures, find inspiration, find one another and realize their own hopeful, constructive dreams. The [manifesto, Man Who, Future Memories and Collective Dreamoir](docs/en/v2/vision.md) form HFF’s cultural core. The 2.0 practical method turns voluntary opportunities for cooperation into testable work.
 
 ## HFF 2.0 — proposed edition
 
 **Edition 2.0.0 is a candidate until a separately authorized official release/tag v2.0.0 points to the exact approved revision.** The v1.0.0 tag is retained as the historical first edition. Read the [version status](docs/v2/VERSION-STATUS.md) and [review and release checklist](docs/v2/REVIEW-TRACE.md).
 
-Start with the [one-page method and 90-minute session](docs/en/v2/README.md). Begin with your dream, an unmet need, a resource you can offer or an existing team. No membership or specific platform is required.
+Start with the [core and 90-minute session](docs/en/v2/README.md), or go directly to the [six-step method](docs/en/v2/method.md). Begin with your dream, an unmet need, a resource you can offer or an existing team. No membership or specific platform is required.
 
 | I want to… | Start here |
 |---|---|
+| Imagine a future of my own | [Vision and manifesto of a civilization of creators](docs/en/v2/vision.md) |
 | Run a practical collaboration | [Method](docs/en/v2/method.md) · [Toolkit](docs/v2/toolkit/README.md) |
 | Understand and challenge the design | [23 criteria](docs/en/v2/criteria.md) · [260 provisional answers (EN)](docs/en/v2/questions-and-answers.md) · [RU](docs/ru/v2/questions-and-answers.md) · [Simulation disclosure](docs/en/v2/simulation.md) |
 | Test the method | [Evaluation and first 100 days](docs/en/v2/evaluation.md) · [fictional teaching cycles](docs/v2/examples/README.md) |
@@ -29,7 +32,7 @@ Proposals, questions and synthetic answers are invitations to real co-authorship
 
 ## Prior released edition
 
-[Historical v1.0.0](https://github.com/HarmoniousFutureFramework/open-mission-framework/tree/v1.0.0) and [prior documentation index](docs/en/README.md). Its manifesto, future memories, scenario library, CROI, economic proposals and activation/GEO strategies remain historical resources, not mandatory commitments or current grant rankings. Future Memories are imagined experiences rather than forecasts.
+[Historical v1.0.0](https://github.com/HarmoniousFutureFramework/open-mission-framework/tree/v1.0.0) and [prior documentation index](docs/en/README.md). The first edition’s manifesto and cultural ideas are restored to the [active conceptual core of 2.0](docs/en/v2/vision.md); original files and scenario IDs are preserved. Earlier CROI, economic proposals and activation/GEO strategies remain historical hypotheses, not commitments, predictions or current grant rankings. Future Memories are imagined experiences rather than forecasts.
 
 ## Rights, citation and contribution
 

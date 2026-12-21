@@ -1,6 +1,6 @@
 # Static checks of proposed HFF 2.0.0
 
-Candidate prepared 20 December 2026. Separate advisory AI reviewers and the coordinating assistant performed structural checks. These are not independent human approval, distinct-model approval or field evidence.
+The table below records the 20 December 2026 checks for commit [3cf3811b1320142d3e38ea788fe843a476d7f576](https://github.com/HarmoniousFutureFramework/open-mission-framework/commit/3cf3811b1320142d3e38ea788fe843a476d7f576), before the author’s scoped cultural-core restoration. Separate advisory AI reviewers and the coordinating assistant performed structural checks. These are not independent human approval, distinct-model approval or field evidence. The follow-up changes are documented separately below.
 
 | Check | Observed result |
 |---|---|
@@ -18,3 +18,7 @@ Candidate prepared 20 December 2026. Separate advisory AI reviewers and the coor
 | Navigation | 275 ordinary relative Markdown targets resolved against the prior GitHub tree plus candidate files. Anchors, external source validity and linked literature are not comprehensively verified. |
 
 All stated structural checks passed in the reviewed candidate. They do not prove efficacy, completeness of source interpretation, human translation quality, legal clearance or actual consent. See [review trace and release gates](REVIEW-TRACE.md).
+
+## Scoped cultural-core restoration
+
+For the author-authorized follow-up to the reviewed commit above, the coordinating assistant verified 16 changed paths (14 existing and 2 new), with the other 43 candidate paths byte-identical. Both new vision documents preserve all 12 principles of their respective first-edition manifesto text exactly, apart from the heading hierarchy. All six-step method table rows, structured data, criteria/Q&A, toolkit, examples, evaluation and governance remain unchanged. The rights register covers all 59 candidate paths (clearance pending). All 315 ordinary relative Markdown targets resolve against the prior GitHub tree plus additions. The 16 changed files were locally scanned with zero literal full-name and capitalized last-token matches against the internal 222-reference set and zero private link/obvious credential-pattern matches. Limitations of the prior checks still apply. This targeted check does not supersede exact-revision external and human review.

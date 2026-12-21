@@ -1,6 +1,6 @@
 # The HFF method: from opportunity to a testable result
 
-Draft 2.0. [Русский](../../ru/v2/method.md) · [Core](README.md) · [Toolkit](../../v2/toolkit/README.md).
+Draft 2.0. [Русский](../../ru/v2/method.md) · [Core](README.md) · [Vision and cultural core](vision.md) · [Toolkit](../../v2/toolkit/README.md).
 
 | Step | Main criteria | Tool | Output | Completion condition |
 |---|---|---|---|---|
@@ -24,6 +24,8 @@ A candidate reproducible description is not yet level 1; independent checking is
 At each entry point consider the strongest route without HFF, including helping an existing initiative. Ask what would normally be done and at what cost. Do not use the new method if it adds no value.
 
 ## Connect imagination to action
+
+The [cultural core](vision.md) treats imagination and inspiration as valuable in their own right. The method below is for people who voluntarily choose to turn a possible future into investigation or action; a Dreamoir entry, artistic Future Memory or identification with the Man Who archetype does not create a commitment.
 
 A Future Memory describes a possible experience, fictional or analytical, not a prediction. Record author, language, date and type (artistic anchor, scenario, forecast, target or commitment), assumptions, affected people, desired and undesired developments. A forecast needs a basis and uncertainty; a commitment needs an accountable consenting owner and a deadline.
 

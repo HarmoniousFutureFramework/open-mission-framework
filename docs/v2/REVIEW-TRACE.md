@@ -36,6 +36,14 @@ The reviewed starting head was [4edb737444ef4aa412d46b052054a3527ce0ee41](https:
 
 PR [#11](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/11) separately drafts AI-accessibility work for v1 and overlaps in three root paths: README.md, README.ru.md and llms.txt. As long as #11 remains unmerged, #12 may be considered against its current base; after #12, rebase/review #11 against the new canonical v2 index, retaining v1-specific renderings as explicitly historical where appropriate. If #11 merges first, reconcile the three paths and repeat checks on the changed base. Neither sequencing proposal is merge authorization.
 
+## Follow-up conceptual restoration
+
+During external advisory review of commit [3cf3811b1320142d3e38ea788fe843a476d7f576](https://github.com/HarmoniousFutureFramework/open-mission-framework/commit/3cf3811b1320142d3e38ea788fe843a476d7f576), an external advisory reviewer identified, and the author confirmed, a substantive weakness: separating founder-specific assets and narrowing the practical method had also displaced the civilizational mission and the first edition's cultural and inspirational mechanisms from the active core. On 20 December 2026 the author explicitly requested their restoration while retaining the new method.
+
+The [RU vision](../ru/v2/vision.md) and [EN vision](../en/v2/vision.md), both short cores, root navigation and vocabulary now restore the civilizational aim, the original 12-principle manifesto, Man Who as an open archetype, Future Memories, Dreamoir/Collective Dreamoir, inspiration and joy in the journey. No private roster, character or branded creative assets, individual records, third-party endorsements, funding commitments or new operational authority are introduced. The first-edition texts remain unchanged. The original manifesto wording is retained, with heading hierarchy adapted; provenance and rights notices remain.
+
+The six-step method, 23 criteria, 260 Q&A records, 400 legacy mappings, 40 domain checks, 600 pairs, toolkit, evaluation/governance protocols and evidence boundaries remain intact. Cultural invitation is not project consent or proof of effect. This is a scoped editorial follow-up, not closure of other external-review findings. External reviews of the prior exact commit remain valid for that commit only; recheck this diff and the final merged proposal, rights and translation before release.
+
 ## Required before the official 2.0 release
 
 - [ ] Human confirms the exact proposed revision, wording, rights and scope of publication, including attribution and translations; no third-party report, private list, invitee names, private links or personal records published.

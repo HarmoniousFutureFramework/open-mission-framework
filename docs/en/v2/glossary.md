@@ -2,6 +2,12 @@
 
 - **Harmonious futures:** plural possible futures in which genuine capabilities and flourishing expand within dignity, agency, rights and living-planet limits; not a measurable universal score.
 - **DreamMakers:** people realizing their own large constructive dreams and helping others do the same; an initiative/community context, not a prerequisite for HFF.
+- **Man Who (The Person Who Remembers the Future):** an open cultural archetype of someone who imagines a future worth making real; not a requirement to use a brand or specific creative asset.
+- **Dreamoir:** a book of dreams a person would like to realize; an entry may remain private.
+- **Collective Dreamoir:** a proposed shared map of imagination from voluntarily shared Future Memories, not a vote or ranking.
+- **Inspiration:** a valuable experience of imagining and exploring possibilities, distinct from a commitment or proven project effect.
+- **In the Making:** the transition from an imagined future to real attempts by builders and collaborators; not evidence of a completed result.
+- **Beyond Reality:** imaginative artistic visions, not scientific predictions.
 - **Future Memory:** a narrative of a possible experienced future, not a prediction or promise.
 - **Present Fragment:** an existing observable precursor or relevant capability, requiring a source and context.
 - **Builder:** an existing person or team developing or applying a relevant solution; inclusion in a catalog would require verification, not a claimed partnership.
