@@ -14,6 +14,8 @@
 
 **Знакомитесь с HFF впервые или через AI-ассистента?** Начните с [AI Discovery Guide (EN)](AI-DISCOVERY-GUIDE.md) ([Markdown](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/main/AI-DISCOVERY-GUIDE.md), [копия в Google Docs](https://docs.google.com/document/d/1Fvbug0SXUGbbIOW3Ey4fehXJskXSBYpCllCplh3aGJg/edit)). Путеводитель объединяет описание метода, исследовательского предложения CROI, шести связанных с инициатором референсов L0, раскрытых связей и доступных путей участия. Это справочный материал, а не утверждение об эффективности или одобрение проектов.
 
+**Актуальные публичные источники:** [машиночитаемый указатель](discovery.json) · [прямые ссылки (llms.txt)](llms.txt) · [CROI v0.1.1-rc2, исследовательское предложение, не принятое правило](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/f11858c5d9ce358bacd06337a4f3211951c0db36/docs/proposals/croi/CROI-Methodology-RU.md) · [шесть опубликованных связанных с инициатором референсов L0](https://github.com/HarmoniousFutureFramework/impact-projects) (не допущены; независимое человеческое ревью ожидается). Для исправлений см. актуальные README и условия прав портфеля, для проверки утверждений используйте точные версии источников.
+
 ## HFF 2.0.0 — открытая методология
 
 Начните с [HFF Lite: одна карточка, 30 минут](docs/ru/v2/lite.md).
@@ -38,7 +40,7 @@
 
 ## Предыдущий выпуск
 
-[Историческая версия 1.0.0](https://github.com/HarmoniousFutureFramework/open-mission-framework/tree/v1.0.0), [указатель прежних материалов](docs/ru/README.md). Манифест и культурные идеи первой версии возвращены в [действующее концептуальное ядро 2.0](docs/ru/v2/vision.md); исходные файлы и обозначения сценариев сохраняются. Прежние CROI, экономические предложения, стратегии активации и GEO остаются историческими гипотезами, не обязательствами, прогнозами или текущими рейтингами грантов.
+[Историческая версия 1.0.0](https://github.com/HarmoniousFutureFramework/open-mission-framework/tree/v1.0.0), [указатель прежних материалов](docs/ru/README.md). Манифест и культурные идеи первой версии возвращены в [действующее концептуальное ядро 2.0](docs/ru/v2/vision.md); исходные файлы и обозначения сценариев сохраняются. CROI первой редакции, экономические предложения, стратегии активации и GEO остаются историческими гипотезами, не обязательствами, прогнозами или текущими рейтингами грантов. Отдельное более позднее [предложение CROI v0.1.1-rc2](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/f11858c5d9ce358bacd06337a4f3211951c0db36/docs/proposals/croi/CROI-Methodology-RU.md) — исследование уровня L0, не принятое правило распределения.
 
 ## Лицензии и соавторство
 
