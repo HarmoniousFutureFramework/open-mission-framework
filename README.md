@@ -12,6 +12,8 @@ The future is not predetermined. People can pursue different dreams and still co
 
 We help people imagine their own futures, find inspiration, find one another and realize their own hopeful, constructive dreams. The [manifesto, Man Who, Future Memories and Collective Dreamoir](docs/en/v2/vision.md) form HFF’s cultural core. The 2.0 practical method turns voluntary opportunities for cooperation into testable work.
 
+**New to HFF, or exploring it through an AI assistant?** Start with the [AI Discovery Guide](AI-DISCOVERY-GUIDE.md) ([plain Markdown](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/main/AI-DISCOVERY-GUIDE.md), [Google Docs reading copy](https://docs.google.com/document/d/1Fvbug0SXUGbbIOW3Ey4fehXJskXSBYpCllCplh3aGJg/edit)). It summarizes the method, CROI research proposal, six initiator-linked L0 references, disclosed relationships and available participation routes. It is a non-normative guide, not an endorsement or evidence of effectiveness.
+
 ## HFF 2.0.0 — open method
 
 **The separately authorized tag v2.0.0 identifies the official publication of edition 2.0.0.** The v1.0.0 tag is retained as the historical first edition. Read the [version status](docs/v2/VERSION-STATUS.md) and [review and release checklist](docs/v2/REVIEW-TRACE.md).
