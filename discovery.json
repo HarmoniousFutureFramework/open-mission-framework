@@ -1,0 +1,257 @@
+{
+  "format": "hff-discovery-index",
+  "format_version": "0.1",
+  "description": "A descriptive source index, not a standard protocol, authority credential, endorsement, registry or live service.",
+  "updated": "2026-12-29",
+  "name": "Harmonious Future Framework",
+  "acronym": "HFF",
+  "languages": [
+    "en",
+    "ru"
+  ],
+  "original_concept_attribution": "Serhii Cheromush",
+  "initiative_context": "DreamMakers; no membership or founder-linked product required",
+  "canonical_repository": "https://github.com/HarmoniousFutureFramework/open-mission-framework",
+  "official_method": {
+    "version": "2.0.0",
+    "release": "https://github.com/HarmoniousFutureFramework/open-mission-framework/releases/tag/v2.0.0",
+    "effectiveness_evidence": "L0",
+    "independent_human_review": "pending"
+  },
+  "croi": {
+    "version": "0.1.1-rc2",
+    "status": "research proposal, L0, not adopted",
+    "commit": "f11858c5d9ce358bacd06337a4f3211951c0db36",
+    "decision_record": "https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/15"
+  },
+  "project_references": {
+    "repository": "https://github.com/HarmoniousFutureFramework/impact-projects",
+    "published_passport_version": "0.5.0-rc2",
+    "snapshot": "a75fcc886ae3e288699745ce4cd9358d9e7b8122",
+    "scope": "six common-initiator research descriptions; not admitted, no verified impact",
+    "current_overview": "https://github.com/HarmoniousFutureFramework/impact-projects/blob/main/README.md",
+    "current_text_rights": "https://github.com/HarmoniousFutureFramework/impact-projects/blob/main/LICENSE-SCOPE.md",
+    "independent_human_review": "pending"
+  },
+  "rights": {
+    "method_policy": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/main/LICENSING.md",
+    "project_text_scope": "https://github.com/HarmoniousFutureFramework/impact-projects/blob/main/LICENSE-SCOPE.md",
+    "notes": "Rights apply only to cleared texts; no automatic grant for marks, creative assets, software, linked works or personal data."
+  },
+  "participation": {
+    "private_lite": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/v2.0.0/docs/en/v2/lite.md",
+    "public_method_feedback": "https://github.com/HarmoniousFutureFramework/open-mission-framework/issues",
+    "public_feedback_boundary": "Do not post private data. Not admission or guaranteed response.",
+    "operational_project_intake": false,
+    "allocation": false,
+    "community_agent_service": false
+  },
+  "navigation": {
+    "guide": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/main/AI-DISCOVERY-GUIDE.md",
+    "guide_markdown": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/main/AI-DISCOVERY-GUIDE.md",
+    "guide_reading_copy": "https://docs.google.com/document/d/1Fvbug0SXUGbbIOW3Ey4fehXJskXSBYpCllCplh3aGJg/edit",
+    "method_llms_txt": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/main/llms.txt",
+    "portfolio_overview": "https://github.com/HarmoniousFutureFramework/impact-projects/blob/main/README.md"
+  },
+  "sources": [
+    {
+      "id": "guide",
+      "title": "AI Discovery Guide v0.1",
+      "language": "en",
+      "status": "descriptive navigation supplement",
+      "repository": "https://github.com/HarmoniousFutureFramework/open-mission-framework",
+      "ref": "2081f62c721fc3db5560e5cbff9b1da543260053",
+      "path": "AI-DISCOVERY-GUIDE.md",
+      "web": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/2081f62c721fc3db5560e5cbff9b1da543260053/AI-DISCOVERY-GUIDE.md",
+      "markdown": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/2081f62c721fc3db5560e5cbff9b1da543260053/AI-DISCOVERY-GUIDE.md",
+      "reading_copy": "https://docs.google.com/document/d/1Fvbug0SXUGbbIOW3Ey4fehXJskXSBYpCllCplh3aGJg/edit"
+    },
+    {
+      "id": "method-en",
+      "title": "Official HFF method (EN)",
+      "language": "en",
+      "status": "official method; effectiveness L0",
+      "repository": "https://github.com/HarmoniousFutureFramework/open-mission-framework",
+      "ref": "v2.0.0",
+      "path": "docs/en/v2/method.md",
+      "web": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/v2.0.0/docs/en/v2/method.md",
+      "markdown": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/v2.0.0/docs/en/v2/method.md"
+    },
+    {
+      "id": "method-ru",
+      "title": "Official HFF method (RU)",
+      "language": "ru",
+      "status": "official method; effectiveness L0",
+      "repository": "https://github.com/HarmoniousFutureFramework/open-mission-framework",
+      "ref": "v2.0.0",
+      "path": "docs/ru/v2/method.md",
+      "web": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/v2.0.0/docs/ru/v2/method.md",
+      "markdown": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/v2.0.0/docs/ru/v2/method.md"
+    },
+    {
+      "id": "lite-en",
+      "title": "HFF Lite (EN)",
+      "language": "en",
+      "status": "private, voluntary self-study",
+      "repository": "https://github.com/HarmoniousFutureFramework/open-mission-framework",
+      "ref": "v2.0.0",
+      "path": "docs/en/v2/lite.md",
+      "web": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/v2.0.0/docs/en/v2/lite.md",
+      "markdown": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/v2.0.0/docs/en/v2/lite.md"
+    },
+    {
+      "id": "lite-ru",
+      "title": "HFF Lite (RU)",
+      "language": "ru",
+      "status": "private, voluntary self-study",
+      "repository": "https://github.com/HarmoniousFutureFramework/open-mission-framework",
+      "ref": "v2.0.0",
+      "path": "docs/ru/v2/lite.md",
+      "web": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/v2.0.0/docs/ru/v2/lite.md",
+      "markdown": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/v2.0.0/docs/ru/v2/lite.md"
+    },
+    {
+      "id": "evaluation",
+      "title": "Evaluation and evidence",
+      "language": "en",
+      "status": "plan; no confirmed completed pilot",
+      "repository": "https://github.com/HarmoniousFutureFramework/open-mission-framework",
+      "ref": "v2.0.0",
+      "path": "docs/en/v2/evaluation.md",
+      "web": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/v2.0.0/docs/en/v2/evaluation.md",
+      "markdown": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/v2.0.0/docs/en/v2/evaluation.md"
+    },
+    {
+      "id": "pilot",
+      "title": "First independent pilot plan",
+      "language": "en",
+      "status": "plan only",
+      "repository": "https://github.com/HarmoniousFutureFramework/open-mission-framework",
+      "ref": "v2.0.0",
+      "path": "docs/en/v2/pilot.md",
+      "web": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/v2.0.0/docs/en/v2/pilot.md",
+      "markdown": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/v2.0.0/docs/en/v2/pilot.md"
+    },
+    {
+      "id": "governance",
+      "title": "Governance and participation",
+      "language": "en",
+      "status": "public feedback; no operational intake",
+      "repository": "https://github.com/HarmoniousFutureFramework/open-mission-framework",
+      "ref": "v2.0.0",
+      "path": "docs/en/v2/governance.md",
+      "web": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/v2.0.0/docs/en/v2/governance.md",
+      "markdown": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/v2.0.0/docs/en/v2/governance.md"
+    },
+    {
+      "id": "vision",
+      "title": "Cultural vision",
+      "language": "en",
+      "status": "imagined futures, not forecasts",
+      "repository": "https://github.com/HarmoniousFutureFramework/open-mission-framework",
+      "ref": "v2.0.0",
+      "path": "docs/en/v2/vision.md",
+      "web": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/v2.0.0/docs/en/v2/vision.md",
+      "markdown": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/v2.0.0/docs/en/v2/vision.md"
+    },
+    {
+      "id": "croi-en",
+      "title": "CROI v0.1.1-rc2 English overview",
+      "language": "en",
+      "status": "L0 research proposal; not adopted",
+      "repository": "https://github.com/HarmoniousFutureFramework/open-mission-framework",
+      "ref": "f11858c5d9ce358bacd06337a4f3211951c0db36",
+      "path": "docs/proposals/croi/CROI-Overview-EN.md",
+      "web": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/f11858c5d9ce358bacd06337a4f3211951c0db36/docs/proposals/croi/CROI-Overview-EN.md",
+      "markdown": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/f11858c5d9ce358bacd06337a4f3211951c0db36/docs/proposals/croi/CROI-Overview-EN.md"
+    },
+    {
+      "id": "croi-ru",
+      "title": "CROI v0.1.1-rc2 detailed Russian proposal",
+      "language": "ru",
+      "status": "L0 research proposal; not adopted",
+      "repository": "https://github.com/HarmoniousFutureFramework/open-mission-framework",
+      "ref": "f11858c5d9ce358bacd06337a4f3211951c0db36",
+      "path": "docs/proposals/croi/CROI-Methodology-RU.md",
+      "web": "https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/f11858c5d9ce358bacd06337a4f3211951c0db36/docs/proposals/croi/CROI-Methodology-RU.md",
+      "markdown": "https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/f11858c5d9ce358bacd06337a4f3211951c0db36/docs/proposals/croi/CROI-Methodology-RU.md"
+    },
+    {
+      "id": "portfolio",
+      "title": "Six initiator-linked research references",
+      "language": "en",
+      "status": "L0; not admitted; historical publication snapshot, see current README for editorial corrections",
+      "repository": "https://github.com/HarmoniousFutureFramework/impact-projects",
+      "ref": "a75fcc886ae3e288699745ce4cd9358d9e7b8122",
+      "path": "README.md",
+      "web": "https://github.com/HarmoniousFutureFramework/impact-projects/blob/a75fcc886ae3e288699745ce4cd9358d9e7b8122/README.md",
+      "markdown": "https://raw.githubusercontent.com/HarmoniousFutureFramework/impact-projects/a75fcc886ae3e288699745ce4cd9358d9e7b8122/README.md"
+    },
+    {
+      "id": "nari",
+      "title": "NARI",
+      "language": "en",
+      "status": "initiator-linked L0 research reference; not admitted; independent human review pending",
+      "repository": "https://github.com/HarmoniousFutureFramework/impact-projects",
+      "ref": "a75fcc886ae3e288699745ce4cd9358d9e7b8122",
+      "path": "01-nari.md",
+      "web": "https://github.com/HarmoniousFutureFramework/impact-projects/blob/a75fcc886ae3e288699745ce4cd9358d9e7b8122/01-nari.md",
+      "markdown": "https://raw.githubusercontent.com/HarmoniousFutureFramework/impact-projects/a75fcc886ae3e288699745ce4cd9358d9e7b8122/01-nari.md"
+    },
+    {
+      "id": "manna",
+      "title": "Manna Coffee",
+      "language": "en",
+      "status": "initiator-linked L0 research reference; not admitted; independent human review pending",
+      "repository": "https://github.com/HarmoniousFutureFramework/impact-projects",
+      "ref": "a75fcc886ae3e288699745ce4cd9358d9e7b8122",
+      "path": "02-manna-coffee.md",
+      "web": "https://github.com/HarmoniousFutureFramework/impact-projects/blob/a75fcc886ae3e288699745ce4cd9358d9e7b8122/02-manna-coffee.md",
+      "markdown": "https://raw.githubusercontent.com/HarmoniousFutureFramework/impact-projects/a75fcc886ae3e288699745ce4cd9358d9e7b8122/02-manna-coffee.md"
+    },
+    {
+      "id": "collective",
+      "title": "Co:llective",
+      "language": "en",
+      "status": "initiator-linked L0 research reference; not admitted; independent human review pending",
+      "repository": "https://github.com/HarmoniousFutureFramework/impact-projects",
+      "ref": "a75fcc886ae3e288699745ce4cd9358d9e7b8122",
+      "path": "03-collective.md",
+      "web": "https://github.com/HarmoniousFutureFramework/impact-projects/blob/a75fcc886ae3e288699745ce4cd9358d9e7b8122/03-collective.md",
+      "markdown": "https://raw.githubusercontent.com/HarmoniousFutureFramework/impact-projects/a75fcc886ae3e288699745ce4cd9358d9e7b8122/03-collective.md"
+    },
+    {
+      "id": "homo-deus",
+      "title": "Homo Deus",
+      "language": "en",
+      "status": "initiator-linked L0 research reference; not admitted; independent human review pending",
+      "repository": "https://github.com/HarmoniousFutureFramework/impact-projects",
+      "ref": "a75fcc886ae3e288699745ce4cd9358d9e7b8122",
+      "path": "04-homo-deus.md",
+      "web": "https://github.com/HarmoniousFutureFramework/impact-projects/blob/a75fcc886ae3e288699745ce4cd9358d9e7b8122/04-homo-deus.md",
+      "markdown": "https://raw.githubusercontent.com/HarmoniousFutureFramework/impact-projects/a75fcc886ae3e288699745ce4cd9358d9e7b8122/04-homo-deus.md"
+    },
+    {
+      "id": "celestia",
+      "title": "Celestia Airship Divine Expeditions",
+      "language": "en",
+      "status": "initiator-linked L0 research reference; not admitted; independent human review pending",
+      "repository": "https://github.com/HarmoniousFutureFramework/impact-projects",
+      "ref": "a75fcc886ae3e288699745ce4cd9358d9e7b8122",
+      "path": "05-celestia.md",
+      "web": "https://github.com/HarmoniousFutureFramework/impact-projects/blob/a75fcc886ae3e288699745ce4cd9358d9e7b8122/05-celestia.md",
+      "markdown": "https://raw.githubusercontent.com/HarmoniousFutureFramework/impact-projects/a75fcc886ae3e288699745ce4cd9358d9e7b8122/05-celestia.md"
+    },
+    {
+      "id": "inspiration",
+      "title": "Inspiration Media",
+      "language": "en",
+      "status": "initiator-linked L0 research reference; not admitted; independent human review pending",
+      "repository": "https://github.com/HarmoniousFutureFramework/impact-projects",
+      "ref": "a75fcc886ae3e288699745ce4cd9358d9e7b8122",
+      "path": "06-inspiration-media.md",
+      "web": "https://github.com/HarmoniousFutureFramework/impact-projects/blob/a75fcc886ae3e288699745ce4cd9358d9e7b8122/06-inspiration-media.md",
+      "markdown": "https://raw.githubusercontent.com/HarmoniousFutureFramework/impact-projects/a75fcc886ae3e288699745ce4cd9358d9e7b8122/06-inspiration-media.md"
+    }
+  ]
+}
