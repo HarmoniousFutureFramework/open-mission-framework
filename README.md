@@ -14,6 +14,8 @@ We help people imagine their own futures, find inspiration, find one another and
 
 **New to HFF, or exploring it through an AI assistant?** Start with the [AI Discovery Guide](AI-DISCOVERY-GUIDE.md) ([plain Markdown](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/main/AI-DISCOVERY-GUIDE.md), [Google Docs reading copy](https://docs.google.com/document/d/1Fvbug0SXUGbbIOW3Ey4fehXJskXSBYpCllCplh3aGJg/edit)). It summarizes the method, CROI research proposal, six initiator-linked L0 references, disclosed relationships and available participation routes. It is a non-normative guide, not an endorsement or evidence of effectiveness.
 
+**Current public source map:** [Machine-readable discovery index](discovery.json) · [absolute-language/source links (llms.txt)](llms.txt) · [CROI v0.1.1-rc2 research proposal, not adopted](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/f11858c5d9ce358bacd06337a4f3211951c0db36/docs/proposals/croi/CROI-Overview-EN.md) · [Six published initiator-linked L0 research references](https://github.com/HarmoniousFutureFramework/impact-projects) (not admitted; independent human review pending). Use the current portfolio README and rights notice for editorial corrections; use pinned source versions when reviewing a claim.
+
 ## HFF 2.0.0 — open method
 
 **The separately authorized tag v2.0.0 identifies the official publication of edition 2.0.0.** The v1.0.0 tag is retained as the historical first edition. Read the [version status](docs/v2/VERSION-STATUS.md) and [review and release checklist](docs/v2/REVIEW-TRACE.md).
@@ -36,7 +38,7 @@ Proposals, questions and synthetic answers are invitations to real co-authorship
 
 ## Prior released edition
 
-[Historical v1.0.0](https://github.com/HarmoniousFutureFramework/open-mission-framework/tree/v1.0.0) and [prior documentation index](docs/en/README.md). The first edition’s manifesto and cultural ideas are restored to the [active conceptual core of 2.0](docs/en/v2/vision.md); original files and scenario IDs are preserved. Earlier CROI, economic proposals and activation/GEO strategies remain historical hypotheses, not commitments, predictions or current grant rankings. Future Memories are imagined experiences rather than forecasts.
+[Historical v1.0.0](https://github.com/HarmoniousFutureFramework/open-mission-framework/tree/v1.0.0) and [prior documentation index](docs/en/README.md). The first edition’s manifesto and cultural ideas are restored to the [active conceptual core of 2.0](docs/en/v2/vision.md); original files and scenario IDs are preserved. The earlier v1 CROI concept, economic proposals and activation/GEO strategies remain historical hypotheses, not commitments, predictions or current grant rankings. The distinct [v0.1.1-rc2 CROI proposal](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/f11858c5d9ce358bacd06337a4f3211951c0db36/docs/proposals/croi/CROI-Overview-EN.md) is later L0 research, not an adopted allocation rule. Future Memories are imagined experiences rather than forecasts.
 
 ## Rights, citation and contribution
 
