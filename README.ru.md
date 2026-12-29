@@ -12,6 +12,8 @@
 
 Мы помогаем людям воображать своё будущее, вдохновляться, находить друг друга и воплощать собственные светлые созидательные мечты. [Манифест, Man Who, Future Memories и Collective Dreamoir](docs/ru/v2/vision.md) составляют культурное ядро HFF. Практический метод 2.0 превращает добровольные возможности сотрудничества в проверяемые дела.
 
+**Знакомитесь с HFF впервые или через AI-ассистента?** Начните с [AI Discovery Guide (EN)](AI-DISCOVERY-GUIDE.md) ([Markdown](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/main/AI-DISCOVERY-GUIDE.md), [копия в Google Docs](https://docs.google.com/document/d/1Fvbug0SXUGbbIOW3Ey4fehXJskXSBYpCllCplh3aGJg/edit)). Путеводитель объединяет описание метода, исследовательского предложения CROI, шести связанных с инициатором референсов L0, раскрытых связей и доступных путей участия. Это справочный материал, а не утверждение об эффективности или одобрение проектов.
+
 ## HFF 2.0.0 — открытая методология
 
 Начните с [HFF Lite: одна карточка, 30 минут](docs/ru/v2/lite.md).
