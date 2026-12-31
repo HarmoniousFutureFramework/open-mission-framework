@@ -22,9 +22,9 @@ Civilizational change is often slowed by established ways of working, durable in
 
 Someone who is 16 in 2026 will be 36 in 2046. An eight-year-old will be 28; a twenty-year-old young professional will be forty. We can use this twenty-year window to cultivate imagination, practical skills, cooperation and a culture of creation without postponing real action until generations change.
 
-[National Academies, The Promise of Adolescence (2019)](https://www.nationalacademies.org/read/25388/chapter/2) describes adolescence as a period of opportunity for learning, identity formation, agency and relationships. [Lawson et al., Nature Climate Change (2019)](https://www.nature.com/articles/s41558-019-0463-3) reported that a school education programme in a particular context was associated with increased climate concern among parents. This supports testing an intergenerational format, not a claim that Future Memories works, produces long-term behaviour change or makes change inevitable.
+[National Academies, The Promise of Adolescence (2019)](https://www.nationalacademies.org/read/25388/chapter/2) describes adolescence as a period of opportunity for learning, identity formation, agency and relationships. [Lawson et al., Nature Climate Change (2019)](https://www.nature.com/articles/s41558-019-0463-3) reported that a middle-school education programme in North Carolina was associated with increased climate concern among parents. This supports testing an intergenerational format, not a claim that Future Memories works, produces long-term behaviour change or makes change inevitable. Changing parents' beliefs through children is not an objective of this proposal.
 
-The history of Japan's coffee market illustrates the longevity of cultural habits, not a ready-made method for influencing children. In a [PBS interview](https://cgi.pbs.org/wgbh/pages/frontline/shows/persuaders/interviews/rapaille.html), Clotaire Rapaille described coffee-flavoured desserts. [Industry material](https://coffee.ajca.or.jp/english/pdf/coffee_market_in_japan.pdf) also documents coffeehouses from the nineteenth century, import liberalization in 1961, instant coffee, ready-to-drink beverages and vending machines. The entire increase in consumption cannot be attributed to one campaign. Generation 2046 does not use children to create commercial preferences or for covert influence.
+The history of Japan's coffee market illustrates the longevity of cultural habits, not a ready-made method for influencing children. In a [PBS interview](https://cgi.pbs.org/wgbh/pages/frontline/shows/persuaders/interviews/rapaille.html), Clotaire Rapaille retrospectively described coffee-flavoured desserts; this is a marketing anecdote, not independent causal evidence. [Industry material](https://coffee.ajca.or.jp/english/pdf/coffee_market_in_japan.pdf) also documents coffeehouses from the nineteenth century, import liberalization in 1961, instant coffee, ready-to-drink beverages and vending machines. The entire increase in consumption cannot be attributed to one campaign. This is an anti-example, not a strategy to emulate: Generation 2046 does not use children to create commercial preferences or for covert influence.
 
 ## 2. Two generations, one mission
 
@@ -46,7 +46,7 @@ The age ranges are working editorial guides, not psychological categories, membe
 
 ### Ages 4–10 | Manny & Friends
 
-Explore friendship, care, kindness, joy, mutual help and relationships with animals and nature. Formats: short animated stories, family viewing, games and creative activities with trusted adults. Love Starts With You means love through actions, questions and independent choices rather than mandatory answers. No coffee advertising, purchase, subscription or community enrollment.
+Explore friendship, care, kindness, joy, mutual help and relationships with animals and nature. Formats: short animated stories, family viewing, games and creative activities with trusted adults. Love Starts With You means love through actions, questions and independent choices rather than mandatory answers. For all minors: no commercial coffee promotion, purchase requests, subscription requests or community enrollment. The initial child-facing materials are unbranded unless the independent safety and rights gate in §8 is met for a particular character.
 
 ### Ages 11–13 | Future Explorers
 
@@ -92,6 +92,8 @@ The story pair is the basic content unit. As of 31 December 2026 the working MAN
 
 A single pair can inspire a Manny animation, a Future Explorers adventure, a Future Memories short for teens and adults, a professional analysis, a family activity and an HFF initiative card. The character canons do not merge automatically: the theme may be shared without sharing the plot, characters or brands. When the specific MAN WHO character is used, the editorial concept calls for a rear view, with no face or profile.
 
+The neutral HFF method remains independently usable, with no requirement to use the studio, Manny, MAN WHO, Manna Coffee, DreamMakers or Homo Deus and no priority or endorsement for initiator-linked projects. Apply the [conflict disclosures](../../../AI-DISCOVERY-GUIDE.md) and [governance](../../en/v2/governance.md): separate HFF stewardship from commercial beneficiaries, disclose material financial, IP, data, publicity and influence interests, and require an independent decision-maker and recusal for affected procurement, allocation, licensing or evaluation. Defer such decisions if independence cannot be established.
+
 ### Example: FMC-0603 — A Planet Breathing Again
 
 - Manny, ages 4–10: the robot and friends care for a living holiday tree after the celebration. What does it mean to care for a living thing?
@@ -118,11 +120,13 @@ A free family and educational format without mandatory accounts, disclosure of p
 
 4. What small, voluntary and real step are we willing to try now? How would we know it helps?
 
-A child may decline to answer or choose a different topic. The adult listens, asks open questions, discusses real constraints and does not judge people by agreement with HFF's vision. Family stories remain private. If authors want to submit one, review consent, rights and safety separately. Future Memories Practice is an imagination and planning exercise, not therapy, prediction or a guarantee of wish fulfilment.
+A child may decline to answer or choose a different topic. The adult listens, asks open questions, discusses real constraints and does not judge people by agreement with HFF's vision. Family stories remain private. Initial submissions are adults-only and must exclude children's work, voices, images and identifiable experiences; keep family contributions private. Any later proposed publication of a child's work requires a distinct approved process under §8. Future Memories Practice is an imagination and planning exercise, not therapy, prediction or a guarantee of wish fulfilment.
 
 ## 7. From inspiration to real contribution
 
 Possible participation path: Future Memories (inspiration) → Future Memories Practice (one's own vision) → DreamMakers (dialogue and cooperation) → HFF (testing and design) → Impact Projects (action and measurable results). HFF's established cycle is Vision → Reality → Agreement → Action → Evidence → Transfer. People may leave at any stage; viewing content creates no obligation.
+
+The path is optional and non-exclusive; participants may use HFF directly, propose unrelated initiatives or decline all named programmes.
 
 Proposed programmes: DreamMakers Mentorship Program; Generation 2046 Labs with educational partners; future-imagination festivals and creative contests; microgrants or other support for validated projects; open materials for schools and universities. These are options for development, not operating services or confirmed partnerships.
 
@@ -132,41 +136,41 @@ Homo Deus is a potential technical layer: with separate consent and approved aut
 
 ## 8. Ethics and safe participation
 
-Principle: inspire, do not programme. [UNICEF](https://www.unicef.org/media/66761/file/Practical-Tips-on-Engaging-Adolescents-and-Youth-in-the-COVID-19-Response-2020.pdf#page=4) identifies transparency, voluntariness, respect, age appropriateness, accessibility, support, safety and feedback as conditions for meaningful youth participation. [UNESCO Education for Sustainable Development](https://www.unesco.org/en/sustainable-development/education/need-know) connects knowledge, socio-emotional skills and practice, including intergenerational cooperation. These are guides, not evidence that Generation 2046 is effective.
+Principle: inspire, do not programme. [UNICEF](https://www.unicef.org/media/66761/file/Practical-Tips-on-Engaging-Adolescents-and-Youth-in-the-COVID-19-Response-2020.pdf#page=4) identifies transparent and informative, voluntary, respectful, relevant, child-friendly, inclusive, supported by training, safe and risk-sensitive, and accountable participation as conditions for meaningful youth participation. [UNESCO Education for Sustainable Development](https://www.unesco.org/en/sustainable-development/education/need-know) connects knowledge, socio-emotional skills and practice. These are guides, not evidence that Generation 2046 is effective.
 
-- For minors: accessible material without obligatory registration, behavioural profiling or personalized advertising. No collection of private experiences, data sales, hidden commercial offers or nudges into membership.
+- For minors: access through approved supervised settings without accounts, comments, direct messages, commercial links or QR codes, direct submissions, tracking, retargeting, behavioural profiling or personalized advertising. Initial materials must be viewable without tracking; no children's identifiable or private data may be processed by AI systems or shared with commercial partners.
 
 - Distribute through family, educational and cultural contexts, not covert psychological influence. Do not use anxiety, shame, ideological loyalty, fear of the future or attitudes toward parents as sources of pressure.
 
-- Contact with minors only in approved settings with responsible adults, consent according to applicable rules, moderation and a clear complaint route. Exclude unauthorized direct messages, one-to-one introductions to unknown adults, financial obligations and public child rankings.
+- Any contact with minors takes place only within separately approved supervised family or educational settings, with named responsible adults, meaningful child assent and guardian permission where applicable. No private contact with unknown adults, financial obligations, public child rankings or penalty for refusing or withdrawing. Provide a confidential accessible reporting route.
 
-- Consent to creative participation, publication, attribution and use of images must be checked separately. Preserve the right to decline and withdraw consent to the technically possible extent; do not use children's voices, images or work without verified rights.
+- Initial child-facing pilots must not record, collect or upload children's work, images, voices or identifiable experiences, even under pseudonyms. Use adult feedback and minimized aggregate observations only where independently approved and non-identifying. Any later publication requires separate informed consent, rights and safety approval, clear retention/deletion rules and disclosure that public GitHub copies, reposts or prior valid licenses may persist after withdrawal.
 
 - Label all future scenes as fiction or possible scenarios. Check facts and technologies and disclose uncertainty. Stories must not imply that children are obliged to save the world. Alternative scenarios, disagreement and the option to take no action remain available.
 
-Preconditions for work with minors: appoint an accountable safeguarding lead; check relevant rules, law, agreements and rights in the applicable country; approve incident procedures and age-appropriate content; obtain independent educational and editorial review. Until then, develop materials and test only with adults.
+Preconditions for any work with minors: name an accountable safeguarding lead, obtain qualified independent local safeguarding, privacy, educational and editorial review, verify applicable laws and rights, approve age-appropriate materials, consent and data-handling (lawful basis, minimization, retention, deletion, re-identification checks) and incident/reporting procedures. An independent responsible reviewer must have authority to stop and approve any restart; unresolved concerns block participation regardless of schedule or popularity. Until all gates are met, develop and test only with adults. Use neutral, unbranded child-facing material by default. Any use of Manny requires separate rights clearance and an independent child-welfare assessment of commercial associations. No child-directed commercial branding, sponsor cues, cross-promotion, sales funnels, shared audience lists/analytics or commercial engagement incentives; see the studio strategy §4.1.
 
 ## 9. Distribution, resources and impact evaluation
 
-Initial production-effort hypothesis within an approved Inspiration Media budget (not new spending or an allocation of project capital):
+Initial production-effort hypothesis (allocated person-hours, counted once per task according to its predefined primary editorial format, separate from episode counts or age mix) within an approved Inspiration Media budget (not new spending or an allocation of project capital):
 
-- 40%: younger generation, including Manny, Future Explorers and creative/educational stories distributed through suitable family and educational settings.
+- 40%: younger generation, including neutral educational stories or separately cleared Manny, Future Explorers and creative/educational stories distributed through suitable family and educational settings.
 
 - 40%: adult audiences, including general Future Memories, professional variants, open invitations and material for prospective implementers.
 
-- 20%: intergenerational formats, including family viewing, exercises, joint tasks, mentoring and documentation of small real projects.
+- 20%: intergenerational formats, including family viewing, exercises, joint tasks, mentoring and adult documentation of small real projects without child data.
 
-The 40/40/20 split is a testable starting hypothesis, not an established optimum. Evaluate usefulness and quality of participation, not views alone. Limit paid tests to adult audiences and appropriate contexts; separate organic and paid results; do not collect children's identifiers or profiles. Separate commercial Manny licensing and adult customer relationships from mission content and voluntary HFF programmes. No covert coffee advertising to children.
+The 40/40/20 split is a testable starting hypothesis, not an established optimum. Evaluate usefulness and quality of participation, not views alone. Limit paid tests to adult audiences and appropriate contexts; separate organic and paid results; do not collect children's identifiers or profiles. Keep commercial licensing and customer acquisition separate from mission content and voluntary HFF programmes; apply the §8 firewall to all minors.
 
-Metrics by level: (1) aggregate reach and completion; (2) understanding the distinction between fiction and fact; (3) ability to propose and explain one's own alternative; (4) voluntary family discussion and repeated practice; (5) adult willingness to contribute time, expertise or funds; (6) safe projects started and completed, measurable results and lessons. Consider participation, refusal and adverse effects without judging beliefs; default to collecting no children's data. Success is not the number of adherents.
+Metrics by level: (1) aggregate reach and completion; (2) understanding the distinction between fiction and fact; (3) ability to propose and explain one's own alternative; (4) voluntary family discussion and repeated practice; (5) adult willingness to contribute time, expertise or funds; (6) safe projects started and completed, measurable results and lessons. Consider participation, refusal and adverse effects without judging beliefs; use adult-only feedback and separately approved non-identifying aggregate observations, not individual child data. Success is not the number of adherents.
 
 ### First 90 days: testable milestones
 
-Days 1–30: agree editorial principles and safeguarding plan, appoint an editor and safeguarding lead, prepare prototypes based on FMC-0603 and Manny. Test scripts and format clarity with adults, educators and editors; establish baseline metrics without assuming any effect.
+Days 1–30 begin only after the accountable operator, resources and effort/spending cap are approved. Preregister baseline, comparator, measures, pass/fail thresholds, adverse outcomes, stopping criteria and unknowns. Prepare neutral rights-cleared prototypes; FMC-0603 or Manny only after clearance, otherwise use a released rights-cleared scenario or an original neutral story. Test formats with consenting adults and educators.
 
-Days 31–60: after separate human review and approval of necessary procedures, conduct a small voluntary family or educational pilot with responsible adults. Compare ordinary shorts and shorts with open questions; check comprehension, autonomy, absence of pressure and adults' need for resources. No public child profiling.
+Days 31–60: only if all §8 safeguards have been independently approved, conduct a small voluntary supervised family or educational pilot. Compare ordinary shorts with shorts containing open questions; assess understanding, autonomy, adverse effects and adult resource needs through permitted adult feedback. If any gate is unmet, continue adults-only evaluation or pause. No child profiling or direct collection.
 
-Days 61–90: summarize findings, identify problems and production costs, prepare two or three possible practical joint initiatives. Scale only with adequate funding, verified safety, rights, quality, observed usefulness and an accountable operator. Otherwise keep materials in development and do not automatically launch programmes.
+Days 61–90: record findings, problems, costs, adverse outcomes and limitations; prepare two or three possible practical initiatives. Scale only after independent human review of rights, safety, usefulness, funding and accountable ownership; otherwise revise or stop. This is a proposed media-format test, distinct from HFF's [independent 100-day method pilot](../../en/v2/pilot.md) and [evaluation](../../en/v2/evaluation.md); engagement does not validate HFF.
 
 ## 10. Roadmap towards 2046
 
