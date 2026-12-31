@@ -29,10 +29,24 @@ Review-only. Per-work authority, permissions to translate and distribute, credit
 
 Только для ревью. Полномочия, права на перевод и распространение, атрибуцию и лицензию каждого нового материала подтверждает владелец отдельно. Ссылки на названия не дают прав на бренды, знаки, персонажей, дизайны, сценарии, частные данные или сторонние ассеты. Существующие решения о правах не меняются.
 
+### Proposed rights decision checklist / Проект перечня решений о правах
+
+The following five new works are not added to the current 84-work cleared scope. All are pending a separate human per-work decision. Proposed terms for consideration: CC BY-SA 4.0 for the controlled documentation text only, with verified authority, translation/redistribution permission, attribution, source revision, exclusions and changes recorded. This is not a grant. Any authorized update to the canonical register and its structural validation must be reviewed as part of the exact final revision.
+
+Следующие пять новых материалов не включены в действующий перечень из 84 работ. Для каждого требуется отдельное человеческое решение. Предлагаемый вариант для рассмотрения: CC BY-SA 4.0 только для контролируемого текста документации с подтверждением полномочий, прав на перевод/распространение, атрибуции, исходной ревизии, исключений и изменений. Это не предоставление прав. Любое утверждённое обновление канонического реестра и его структурной проверки должно пройти ревью точной окончательной ревизии.
+
+| Work / Материал | Proposed scope / Предлагаемый объём | Decision / Решение |
+| :--- | :--- | :--- |
+| `README.md` | Original proposal map / карта предложения | Pending / ожидается |
+| `generation-2046.ru.md` | Public RU concept adaptation / публичная редакция концепта | Pending / ожидается |
+| `generation-2046.en.md` | EN translation and adaptation / перевод и редакция | Pending / ожидается |
+| `inspiration-media-strategy.ru.md` | Public RU studio strategy adaptation / публичная редакция стратегии | Pending / ожидается |
+| `inspiration-media-strategy.en.md` | EN translation and adaptation / перевод и редакция | Pending / ожидается |
+
 ## Checks / Проверки
 
-AI-assisted editorial cross-reading against the dated sources; parallel heading structure (27 Generation 2046 and 30 studio headings per language including title), matching table dimensions and key numbers/conditions, local navigation, public-link filtering, no private links or amounts in the public package. This is not independent human or cross-model review. Translation, rights and safeguarding still require the review gates before adoption; no merge or tag is authorized.
+AI-assisted editorial cross-reading against the dated sources; parallel heading structure (27 Generation 2046 and 30 studio headings per language including title), matching table dimensions and key numbers/conditions, local navigation, public-link filtering, no private links or amounts in the public package. Two separate supervised GPT advisory reviews of initial head `9146b14e37c9cd89dc2f0827ec7b18f2fe0bfae5` identified translation, evidence, conflicts, non-commercial child safeguarding and pilot design corrections. The revised bilingual documents incorporate these as public editorial changes; the originals are unchanged. See the PR conversation for exact-revision recheck status. Neither this nor the separate GPT reviews are cross-model or human approval. Claude review, rights confirmation, independent human review and maintainer acceptance are outstanding; no merge or tag is authorized.
 
-AI-сверка по исходным редакциям: 27 заголовков концепта и 30 заголовков стратегии на каждом языке с титулом, одинаковая размерность таблиц, ключевые числа и условия, внутренняя навигация, исключение закрытых ссылок и денежных сумм. Это не независимое человеческое или межмодельное ревью. Перевод, права и безопасность подлежат проверке до принятия; merge и тег не разрешены.
+AI-сверка по исходным редакциям: 27 заголовков концепта и 30 заголовков стратегии на каждом языке с титулом, одинаковая размерность таблиц, ключевые числа и условия, внутренняя навигация, исключение закрытых ссылок и денежных сумм. Два отдельных GPT-ревью исходной ревизии `9146b14e37c9cd89dc2f0827ec7b18f2fe0bfae5` выявили уточнения перевода, доказательной базы, конфликтов интересов, некоммерческой защиты детей и дизайна пилота. Исправления внесены в публичные редакции на обоих языках; оригиналы не изменены. Статус повторной проверки точной ревизии см. в обсуждении PR. Ни эти, ни отдельные GPT-ревью не являются межмодельным или человеческим одобрением. Ожидаются ревью Claude, подтверждение прав, независимое человеческое ревью и решение владельца; merge и тег не разрешены.
 
 [HFF](../../../README.md) · [Русский HFF](../../../README.ru.md) · [Vision](../../en/v2/vision.md) · [Видение](../../ru/v2/vision.md)
