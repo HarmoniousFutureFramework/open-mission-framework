@@ -24,8 +24,6 @@ Someone who is 16 in 2026 will be 36 in 2046. An eight-year-old will be 28; a tw
 
 [National Academies, The Promise of Adolescence (2019)](https://www.nationalacademies.org/read/25388/chapter/2) describes adolescence as a period of opportunity for learning, identity formation, agency and relationships. [Lawson et al., Nature Climate Change (2019)](https://www.nature.com/articles/s41558-019-0463-3) reported that a middle-school education programme in North Carolina was associated with increased climate concern among parents. This supports testing an intergenerational format, not a claim that Future Memories works, produces long-term behaviour change or makes change inevitable. Changing parents' beliefs through children is not an objective of this proposal.
 
-The history of Japan's coffee market illustrates the longevity of cultural habits, not a ready-made method for influencing children. In a [PBS interview](https://cgi.pbs.org/wgbh/pages/frontline/shows/persuaders/interviews/rapaille.html), Clotaire Rapaille retrospectively described coffee-flavoured desserts; this is a marketing anecdote, not independent causal evidence. [Industry material](https://coffee.ajca.or.jp/english/pdf/coffee_market_in_japan.pdf) also documents coffeehouses from the nineteenth century, import liberalization in 1961, instant coffee, ready-to-drink beverages and vending machines. The entire increase in consumption cannot be attributed to one campaign. This is an anti-example, not a strategy to emulate: Generation 2046 does not use children to create commercial preferences or for covert influence.
-
 ## 2. Two generations, one mission
 
 ### Future Generation
@@ -227,9 +225,5 @@ Draft PR #13 remains an extension proposal, not a release.
 [UNICEF (2020). Nine basic requirements for effective and ethical participation of adolescents and young people.](https://www.unicef.org/media/66761/file/Practical-Tips-on-Engaging-Adolescents-and-Youth-in-the-COVID-19-Response-2020.pdf#page=4)
 
 [UNESCO. Education for Sustainable Development, whole-school and whole-institution approaches.](https://www.unesco.org/en/sustainable-development/education/need-know)
-
-[PBS Frontline. Interview with Clotaire Rapaille.](https://cgi.pbs.org/wgbh/pages/frontline/shows/persuaders/interviews/rapaille.html) Source of the account about the dessert strategy in Japan.
-
-[All Japan Coffee Association. Coffee Market in Japan.](https://coffee.ajca.or.jp/english/pdf/coffee_market_in_japan.pdf) Historical market context.
 
 Status: a concept, not a validated method or approved deployment. Age groups, formats, resource shares, metrics and schedule are proposed for testing. No accounts, changes to access, expenditure, programme launch, data collection or publication on behalf of participants are authorized.
