@@ -6,6 +6,10 @@ The revised method explicitly welcomes questions, additions, alternative answers
 
 A useful correction can be as small as a single word. Please tell us where you found it, what a reader might misunderstand and what wording you suggest. English is the default language for repository descriptions, issues, pull requests and public documentation navigation. Russian-language feedback is also welcome. Keep language editions separate and link to the corresponding page wherever practical. These language conventions do not change the first-release limits on accepting external contributions.
 
+## Future Memories: proposed contribution route
+
+For a new imaginative story pair, alternative, correction or adverse scenario, see the [draft contribution and validation design](docs/proposals/future-memories-contribution-en.md) ([Русский](docs/proposals/future-memories-contribution-ru.md)). It describes the proposed card, editorial and research checks, and a staged technical design from a GitHub Issue Form to a possible personal-AI interface. This is a design for future approval, not an operational intake service or new permission. Use the existing participation process for public discussion; never post private records. External merges, new workflows or automated intake still require separate authorization.
+
 ## Before you submit
 
 1. Check the [English v2 candidate](docs/en/v2/README.md) and [Russian v2 candidate](docs/ru/v2/README.md), historical [English](docs/en/README.md) and [Russian](docs/ru/README.md) indexes, the [change log](CHANGELOG.md) and open pull requests for work already in progress.
