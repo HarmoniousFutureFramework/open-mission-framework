@@ -24,8 +24,6 @@ Generation 2046 — предлагаемое самостоятельное ку
 
 [National Academies, The Promise of Adolescence (2019)](https://www.nationalacademies.org/read/25388/chapter/2) описывает подростковый возраст как период возможностей для обучения, формирования идентичности, самостоятельности и взаимосвязей. Исследование [Lawson et al., Nature Climate Change (2019)](https://www.nature.com/articles/s41558-019-0463-3) показало, что образовательная программа для учащихся средней школы в Северной Каролине сопровождалась повышением обеспокоенности климатическими вопросами у их родителей. Это основание испытать межпоколенческий формат, но не доказательство эффективности Future Memories, долгосрочного поведения или неизбежности изменений. Изменение убеждений родителей через детей не является целью этой инициативы.
 
-История японского рынка кофе иллюстрирует долгосрочность культурных привычек, а не готовую методику для детей. [В интервью PBS Клотер Рапай](https://cgi.pbs.org/wgbh/pages/frontline/shows/persuaders/interviews/rapaille.html) вспоминал о десертах со вкусом кофе: это маркетинговый рассказ, а не независимое доказательство причинной связи. При этом [отраслевые данные](https://coffee.ajca.or.jp/english/pdf/coffee_market_in_japan.pdf) фиксируют развитие кофеен с XIX века, либерализацию импорта в 1961 году, растворимый кофе, готовые напитки и автоматы. Нельзя приписывать весь рост потребления одной кампании. Это антипример, а не стратегия для повторения: Generation 2046 не использует детей для формирования коммерческих предпочтений или скрытого влияния.
-
 ## 2. Два поколения, одна миссия
 
 ### Future Generation — поколение будущего
@@ -227,9 +225,5 @@ Homo Deus — перспективный технический слой: по �
 [UNICEF (2020). Nine basic requirements for effective and ethical participation of adolescents and young people.](https://www.unicef.org/media/66761/file/Practical-Tips-on-Engaging-Adolescents-and-Youth-in-the-COVID-19-Response-2020.pdf#page=4)
 
 [UNESCO. Education for Sustainable Development; whole-school and whole-institution approaches.](https://www.unesco.org/en/sustainable-development/education/need-know)
-
-[PBS Frontline. Interview with Clotaire Rapaille.](https://cgi.pbs.org/wgbh/pages/frontline/shows/persuaders/interviews/rapaille.html) Источник рассказа о стратегии десертов в Японии.
-
-[All Japan Coffee Association. Coffee Market in Japan.](https://coffee.ajca.or.jp/english/pdf/coffee_market_in_japan.pdf) Исторический контекст развития рынка.
 
 Статус: концепция, а не подтверждённая методика или одобренный запуск. Возрастные группы, форматы, распределение ресурсов, показатели и календарь — предложения для тестирования. Не предполагает создания аккаунтов, изменения прав доступа, расходов, запуска программ, сбора данных или публикации от имени участников.
