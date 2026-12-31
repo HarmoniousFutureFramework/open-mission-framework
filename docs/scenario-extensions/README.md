@@ -12,6 +12,12 @@
 
 The dates are artistic anchors. In FMC-0601 the fictional possibility of culturing fur from reconstructed ancient DNA and restoring an extinct species is not a demonstrated result; animal welfare and ecological suitability would require assessment. In FMC-0602 the transition relies on cooperation, negotiated and mutually verifiable arrangements, independent oversight and conversion of resources to peaceful purposes; AI may assist but does not decide for people. No actual event, existing builder, verified present fragment, partnership or expected timeline is asserted.
 
+## Unified working register / Единый рабочий реестр
+
+**Consolidated on 31 December 2026 / Сведено 31 декабря 2026 года.** [All 605 pairs, RU and EN in one CSV](scenario-pairs-0001-0605.csv) / [Все 605 пар на русском и английском в одном CSV](scenario-pairs-0001-0605.csv). This is a draft consolidated view, not a new release. It preserves every field of the 600-row baseline and the five extension rows, retains IDs and 40 domains, and leaves fields absent in the source blank. `publication_scope` distinguishes the existing `main` baseline from the five draft additions (`draft_pending_release`); `source_document_date` records the known dates of the new source materials, not a guessed creation or publication date for historic pairs. The source CSVs remain unchanged and are retained for provenance. Future updates should regenerate this complete working register and record the date here; approval must be recorded separately for the exact revision.
+
+**RU:** Единый файл содержит FMC-0001–0605 без пропусков и дублей; все исходные поля сохранены. Даты источников новых пар известны (23 и 30 декабря 2026 года); даты создания каждой из исходных 600 пар не установлены и не выдуманы. В `publication_scope` виден статус исходных 600 и пяти предложенных дополнений. Это рабочая сводка, а не новый релиз. Независимая проверка, права и отдельное решение по точной ревизии сохраняются.
+
 ## Source and scope / Источник и границы
 
 - Original concept and scenario ideas: Serhii Cheromush. Source: author's MAN WHO / Future Memories 602-pair matrix and story treatments dated 23 December 2026, FMC-0601–0602. Adaptation of the source matrix rows and editorial boundaries, not reproduction of the screenplay or creative assets. Internal source links and full treatments are deliberately excluded.
