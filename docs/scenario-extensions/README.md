@@ -1,6 +1,6 @@
 # Future Memory scenario extensions / Продолжение библиотеки Future Memories
 
-**Draft supplement, not part of the released HFF 2.0.0 baseline.** The [original 600 pairs](../v2/data/scenario-pairs.csv) remain unchanged. The [first two-row bilingual register](scenario-pairs-0601-0602.csv) preserves FMC-0601–0602 from the author's 23 December 2026 matrix. The [second bilingual register](scenario-pairs-0603-0604.csv) adds FMC-0603–0604 from the 30 December 2026 continuation. Together with the source register, the proposed library comprises 604 possible pairs across the same 40 domains, not an empirical result or a single preferred future.
+**Draft supplement, not part of the released HFF 2.0.0 baseline.** The [original 600 pairs](../v2/data/scenario-pairs.csv) remain unchanged. The [first two-row bilingual register](scenario-pairs-0601-0602.csv) preserves FMC-0601–0602 from the author's 23 December 2026 matrix. The [second bilingual register](scenario-pairs-0603-0604.csv) adds FMC-0603–0604 from the 30 December 2026 continuation. The [third bilingual register](scenario-pairs-0605.csv) adds FMC-0605. Together with the source register, the proposed library comprises 605 possible pairs across the same 40 domains, not an empirical result or a single preferred future.
 
 | ID | Domain | Near | Far | Title |
 |---|---|---:|---:|---|
@@ -8,6 +8,7 @@
 | FMC-0602 | S30 | 2042 | 2088 | From Arms to Stars / От оружия к звёздам |
 | FMC-0603 | S11 | 2038 | 2089 | A Planet Breathing Again / Планета снова дышит |
 | FMC-0604 | S20 | 2042 | 2089 | The Awakening of BrainNet / Пробуждение коллективного разума |
+| FMC-0605 | S20 | 2046 | 2089 | Echoes from the Future / Эхо будущего |
 
 The dates are artistic anchors. In FMC-0601 the fictional possibility of culturing fur from reconstructed ancient DNA and restoring an extinct species is not a demonstrated result; animal welfare and ecological suitability would require assessment. In FMC-0602 the transition relies on cooperation, negotiated and mutually verifiable arrangements, independent oversight and conversion of resources to peaceful purposes; AI may assist but does not decide for people. No actual event, existing builder, verified present fragment, partnership or expected timeline is asserted.
 
@@ -26,6 +27,12 @@ The dates are artistic anchors. In FMC-0601 the fictional possibility of culturi
 - FMC-0604 links voluntary support for independent open knowledge (Wikipedia) with a fictional living network of human minds and AI systems, BrainNet. Individuality, informed consent, privacy, autonomy and the right to disconnect are essential. Neither machine consciousness nor omniscience is asserted. Wikipedia is mentioned descriptively; no affiliation, endorsement or trademark grant is implied. / Свободное знание и воображаемая добровольная сеть сознаний и ИИ. Индивидуальность, согласие, приватность и свобода отключиться обязательны. Упоминание Википедии не означает партнёрства или одобрения.
 - Original concept and scenario ideas: Serhii Cheromush; source: author-approved 30 December 2026 matrix and treatments, FMC-0603–0604. AI-assisted RU editorial adaptation and EN translation; human semantic review pending. Both pairs use the existing taxonomy S11/S20 and the same artistic horizons. No private document links, screenplays, character images or creative assets are published. Separate rights clearance and review against the exact draft revision are pending. The historical 600 pairs and first extension CSV are unchanged. / Авторские идеи и редактура с ИИ; перевод требует отдельной человеческой проверки. Внутренние ссылки, полные сценарии и визуальные материалы не опубликованы; прежние 602 записи сохранены.
 - Changes in this continuation: this README, new `scenario-pairs-0603-0604.csv`, and the [data register](../v2/data/README.md). Parent proposal head: `d45e7aea59fa498f1ddbcb7abf2ec4d9d4bb7d1a`. No release, rights grant, automation or external submission acceptance is implied.
+
+## FMC-0605 continuation / Дополнение FMC-0605
+
+- **FMC-0605 (S20), 2046 → 2089:** a fictional retrospective on the rapid development of AI and the imagined possibility that a few people in the distant future travel through time with consciousness, not their physical bodies. Within the story, their aspiration is a voluntary union of minds across the universe while preserving individuality. The first year, 2046, is an authorial exception to the original 2026–2045 near horizon. The premise does not establish backward causation, mental time travel, machine subjectivity or cosmic consciousness as facts; real AI development is human work.
+- **RU:** «Эхо будущего» связывает стремительное развитие ИИ с художественной гипотезой о путешествии сознания, а не тела, во времени и будущем добровольном единстве разумных существ Вселенной при сохранении индивидуальности. 2046 год — исключение из обычного ближнего горизонта; сюжет не является научным утверждением, прогнозом или доказательством.
+- Source: Serhii Cheromush's 30 December 2026 author-provided scenario concept; adapted in the 605-pair matrix and supplementary story treatment. AI-assisted RU adaptation and EN translation; independent human semantic and rights review remain pending. Parent proposal head: 4c52a506d35e96712538637dac7ea40eb4396e5c. The original 600 and prior supplement CSVs are unchanged. No private links, screenplay, character assets or actual partnership are included. Independent review and separate exact-revision release approval remain required.
 
 ## Editorial boundary / Редакционная граница
 
