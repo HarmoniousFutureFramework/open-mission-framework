@@ -22,7 +22,7 @@ Inspiration Media is envisioned as an independent creative studio producing emot
 | Format | ~30 sec, one story | Two linked ~30-sec episodes |
 | Effect | Audience, brand, IP | Imagination, co-authorship, action |
 
-Total: 1,690 potential original shorts if all existing story concepts are realized. These are not completed videos or approved scripts. Manna: 160 qualities × 3 variants; Future Memories: 605 pairs × 2 time layers. Some variants require production adaptation and originality checks. The public HFF release contains 600 historical pairs; 601–605 are pending in [draft PR #13](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/13).
+Total: 1,690 potential original shorts if all existing story concepts are realized. These are not completed videos or approved scripts. Manna: 160 qualities × 3 variants (author-supplied working inventory, not independently verified or rights-cleared); Future Memories: 605 pairs × 2 time layers. Some variants require production adaptation and originality checks. The public HFF release contains 600 historical pairs; 601–605 are pending in [draft PR #13](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/13).
 
 | Model | Fixed / variable cost | Output hypothesis after ramp-up |
 | :--- | :--- | :--- |
@@ -45,7 +45,7 @@ The character model, turnarounds, cast and story bible remain subject to rights 
 
 Settings and possible subject areas include sports, universities, transport, workplaces, healthcare and everyday life. Stories are driven by interest in the characters rather than compulsory advertising integrations.
 
-Initial format: 0–3 seconds, visual hook; 3–12, human situation; 12–23, action, mistake or unexpected kind choice; 23–30, emotional resolution, sometimes a Love Starts With… title. Silent stories can work across cultures. Covert coffee advertising to children is prohibited.
+Initial format: 0–3 seconds, visual hook; 3–12, human situation; 12–23, action, mistake or unexpected kind choice; 23–30, emotional resolution, sometimes a Love Starts With… title. Silent stories can work across cultures. All commercial promotion to minors is prohibited. Neutral unbranded educational materials are the default for any child-facing pilot; Manny requires independent child-welfare review and clearance as specified in §4.1.
 
 Examples of adapted messages: Love Starts With Believing in a Friend's Dream; Love Starts With Turning Care Into Action; Love Starts With Giving Someone Time to Grow. Translate the meaning naturally into Russian, while the English brand may appear in authorized titles. Do not mechanically turn every sentence into a slogan or change the original dramaturgy.
 
@@ -59,31 +59,31 @@ The working content matrix covers 40 domains and 605 pairs. Normally the near la
 
 Show a harmonious future through particular lives rather than declarative utopia. Retain warmth, celebration and an exploratory gaze. Specific character designs and artifacts remain subject to the separately controlled creative canon. Do not automatically use real people in AI video.
 
-Editorial principle: possible memories, not factual predictions. Verify claims about real scientific, economic and social mechanisms; clearly label speculative technologies. FMC-0601 and FMC-0602 concern a world without exploitation of animals for materials and the redirection of resources towards creation after war is averted. Resolve canon and rights before production.
+Editorial principle: possible memories, not factual predictions. Verify claims about real scientific, economic and social mechanisms; clearly label speculative technologies. FMC-0601 and FMC-0602 concern a future with substantially reduced mass slaughter of animals for meat, leather and fur and the redirection of resources towards creation after war is averted. Resolve canon and rights before production.
 
 [Public Future Memories scenario library](../../v2/data/README.md): 600 released historical pairs. [Draft PR #13](https://github.com/HarmoniousFutureFramework/open-mission-framework/pull/13): five proposed extensions. Internal matrix, story treatments and visual bible links omitted.
 
 ### 1.3. Co-authorship as a way to connect with people
 
-Build a living network of future authors rather than just a list of experts. Approach people from the 40 domains with a specific, respectful invitation: “What would you like the future of your field to look like in 20 and 60 years? Would you help us turn your vision into two short stories?” Do not require community membership, group work or endorsement of the whole framework at first contact.
+Build a living network of future authors rather than just a list of experts. Approach adults from the 40 domains with a specific, respectful invitation: “What would you like the future of your field to look like in 20 and 60 years? Would you help us turn your vision into two short stories?” Do not require community membership, group work or endorsement of the whole framework at first contact.
 
-Submission fields: name or pseudonym, domain, issue, near scene, distant scene, transition mechanism, human value, risks, sources, permission to adapt and publication terms. A private submission stays private until consent is granted.
+Submission fields: name or pseudonym, domain, issue, near scene, distant scene, transition mechanism, human value, risks, sources, permission to adapt and publication terms. A private submission stays private until consent is granted. Initial intake is adults-only; no child contributions, accounts, identifiable child experiences, tracking or image/voice/work uploads. Minimize adult data and never submit child material to AI tools.
 
 Validation: automated checks for completeness and duplicates; a human editor reviews the connection between layers, originality, mission and canon; an expert checks material factual claims; the author approves editorial wording and attribution. Different views may coexist as different future branches.
 
 Statuses: submitted → triaged → research → editorial review → author approval → accepted → commissioned → published → archived. Each accepted pair receives a stable identifier and a version with private consent documentation; it is not automatically included in the canonical matrix.
 
-Later, consider an open form and author portal, moderation, structured change history and publication of approved proposals through GitHub review/PR. Initial intake may use an approved form and a separate private table. Do not require GitHub accounts from ordinary participants.
+Later, consider an open form and author portal, moderation, structured change history and publication of approved proposals through GitHub review/PR. Initial intake may use an approved form and a separate private table. Do not require GitHub accounts from ordinary participants. Before adult publication, explain that GitHub history, copies, reposts and rights already validly granted may persist after requested withdrawal. The child-facing pilot has no direct submissions, public posts, comments, messages or identifiable records; follow all [Generation 2046 §8 safeguards](generation-2046.en.md#8-ethics-and-safe-participation).
 
 ### 1.4. Generation 2046: intergenerational strategy
 
-Generation 2046 is a cultural and educational HFF initiative linking the two existing media universes with voluntary intergenerational creation. It is not a third competing universe or a mandatory new team. Help young people imagine different dignified futures, identify their own role and gain support from adults who can contribute knowledge, time, capital and technology now.
+Generation 2046 is a proposed cultural and educational HFF initiative linking the two existing media universes with voluntary intergenerational creation. It is not a third competing universe or a mandatory new team. Help young people imagine different dignified futures, identify their own role and gain support from adults who can contribute knowledge, time, capital and technology now.
 
 2046 is a desired horizon for efforts towards a harmonious technological singularity; 2089 is the distant fictional horizon of Future Memories. Neither is a prediction, guaranteed result or requirement to hold a common vision. The studio aims to tell emotionally attractive stories that cultivate curiosity, empathy, freedom of choice and cooperation.
 
-Editorial groups: ages 4–10, Manny & Friends (Love Starts With You, friendship, care and everyday actions); 11–13, Future Explorers (nature, science and possible futures); 14–17, Future DreamMakers (imagination, critical thinking, independent ideas and age-appropriate exercises); 18–25, Future Builders (team research, projects, mentoring and pilots). The age groups are editorial guides, not schemes for psychological influence or mandatory membership.
+Editorial groups: ages 4–10, neutral stories or separately cleared Manny & Friends (Love Starts With You, friendship, care and everyday actions); 11–13, Future Explorers (nature, science and possible futures); 14–17, Future DreamMakers (imagination, critical thinking, independent ideas and age-appropriate exercises); 18–25, Future Builders (team research, projects, mentoring and pilots). The age groups are editorial guides, not schemes for psychological influence or mandatory membership.
 
-Reuse example FMC-0603: a MAN WHO story about living holiday trees and restored forests; a distinct Manny story about caring for a tree after the holiday; a research episode on forests and ecology; a family dialogue; and an adult implementer version (cities, nurseries, ecologists, businesses). Check facts, label fiction and respect canon and rights.
+Reuse example FMC-0603: a MAN WHO story about living holiday trees and restored forests; a distinct Manny story about caring for a tree after the holiday; a research episode on forests and ecology; a family dialogue; and an adult implementer version (cities, nurseries, ecologists, businesses). Check facts, label fiction and respect canon and rights. Use a released rights-cleared scenario or original neutral story if PR #13 or character rights remain pending.
 
 Project path: Future Memories → Future Memories Practice (personal and shared reflection) → DreamMakers (voluntary collaboration) → Harmonious Future Framework → testable Impact Projects. Family format Imagine Our Future Together: view a story, propose alternative futures, discuss trade-offs and choose an optional small real action. A parent or educator supports the child's own thinking without imposing belief in a concept.
 
@@ -128,7 +128,7 @@ Options: a dedicated external pod managed by Inspiration Media; a long-term part
 
 Search through public creator communities, creative partner programmes (e.g. [Runway](https://runwayml.com/creative-partners-program) and [Curious Refuge](https://curiousrefuge.com/)), portfolio platforms and referrals. Evaluate availability, team size, prices and track record independently; no provider is approved by this document.
 
-Test rubric: narrative and emotion 25%; character consistency/canon 20%; editing and sound 15%; delivery time and cost 15%; verified organic distribution 15%; source files, rights and process 10%. Ask for anonymised analytics, distinguish paid from organic and compare similar reach and duration. Pay for small tests. Do not acquire a studio before 30–60 days of actual work and independent verification of obligations and rights.
+Mandatory pass/fail screening first: legal admissibility, verified rights and safeguarding. No weighted score can override a failure. Test rubric: narrative and emotion 25%; character consistency/canon 20%; editing and sound 15%; delivery time and cost 15%; verified organic distribution 15%; source handoff and process quality 10%. Ask for anonymised analytics, distinguish paid from organic and compare similar reach and duration. Pay for small tests. Do not acquire a studio before 30–60 days of actual work and independent verification of obligations and rights.
 
 ### 2.3. Model C: Hybrid AI-native Studio (recommended)
 
@@ -152,7 +152,7 @@ Reserve separate capacity for commercial commissions or pay external creators fo
 
 ### 2.4. Inspiration Creators Network
 
-Open Community: anyone can propose ideas; there is no obligation to accept or pay unsolicited contributions. Authors retain their rights until a separate agreement permits use.
+Open Community: adults can propose ideas; there is no obligation to accept or pay unsolicited contributions. Authors retain their rights until a separate agreement permits use.
 
 Verified Creators: independent creators who pass a paid test receive briefs, necessary assets, a clear fee, milestones and acceptance deadlines. Do not grant the entire canon archive or private data to all participants.
 
@@ -198,7 +198,7 @@ Final package: 9:16 master, text-free version, SRT subtitles, clean audio/stems 
 
 ## 4. Distribution and testing virality
 
-Publish compelling stories regularly rather than maximizing model count or artificial views. The growth lead works with the showrunner before scripting to define audiences, series, opening-second tests and suitable platform formats.
+Publish compelling stories regularly rather than maximizing model count or artificial views. The growth lead works with the showrunner before scripting to define audiences, series, opening-second tests and suitable platform formats. This distribution section applies to adult channels; supervised child-facing delivery follows §4.1 and Generation 2046 §8.
 
 Channels: Instagram Reels, TikTok, YouTube Shorts, Facebook Reels; MAN WHO may also use LinkedIn and thematic partner communities. Use original masters without third-party watermarks, appropriate titles, local subtitles and native publication.
 
@@ -208,7 +208,7 @@ Organic-first: two or three regular series, recurring characters, occasional ans
 
 Paid testing: small equivalent budgets to compare hooks and adult audiences. Do not conflate paid and organic outcomes. Iterate after evidence; cap spend and name a responsible owner.
 
-Manny adult commercial flywheel: authorized signage, QR codes or character stories in appropriate physical venues; measure aggregate scans, repeat engagement and commercial impact against comparable sites. Keep this separate from children's programming and do not use minors' data or make offers to children.
+Manny adult commercial flywheel: authorized signage, QR codes or character stories in appropriate physical venues; measure aggregate scans, repeat engagement and commercial impact against comparable sites. Keep this separate from children's programming and do not use minors' data or make offers to children. No cross-promotion or shared audience lists/analytics with educational content, child-directed branding, sponsor cues or child acquisition funnels.
 
 Future Memories flywheel: invite the author of a vision → story pair → consented publication → voluntary share and dialogue → new ideas and connections → possible real collaboration. Never turn someone's private vision into an endorsement without permission.
 
@@ -216,7 +216,7 @@ Production KPIs: cost per accepted master, hours, acceptance rate, revisions and
 
 [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/): research trends and formats.
 
-[YouTube Studio Analytics](https://studio.youtube.com/): own-channel analytics.
+[YouTube Studio Analytics](https://support.google.com/youtube/answer/9002587): own-channel analytics.
 
 ### 4.1. Generation 2046: audiences, distribution and resources
 
@@ -224,9 +224,9 @@ The intergenerational model connects Future Generation (children, adolescents an
 
 Adapt stories for children and teens by age and distribute through accessible family, cultural and educational contexts, suitable platforms and approved partners. Adults: organic Reels/Shorts, professional communities, newsletters, public discussion, partner events and voluntary invitations to participate in HFF. Do not promise future technologies as inevitable. Preserve choice, disagreement and refusal.
 
-Starting testable production-effort hypothesis (not a new financial budget): 40% younger audiences, 40% adult audiences, 20% family and intergenerational formats. Paid promotion tests only for adults; no behavioural profiling, personalized advertising or hidden commercial incentives for children. Separate Manna Coffee commercial communication from Manny/HFF educational programming.
+Starting testable production-effort hypothesis (not a new financial budget, episode mix or age mix): 40% younger audiences, 40% adult audiences, 20% family and intergenerational formats. Count allocated person-hours once by predefined primary editorial format. Paid promotion tests only for adults. In educational materials for minors, prohibit commercial branding, sponsor cues, cross-promotion, customer acquisition funnels, shared audience lists/analytics, tracking, retargeting, personalized ads and commercial engagement incentives. Use neutral unbranded materials unless a qualified independent child-welfare review of commercial associations and rights clearance allow the character, without relaxing any other restriction. Manna Coffee commercial communications and the studio's adult channels must remain separate from educational channels.
 
-Additional KPIs: aggregate reach and completion, comprehension, voluntary discussions and ideas, adult mentor participation, and tested and realized Impact Projects. Do not judge children by belief adoption or collect individual identifiers, private experiences or retargeting data.
+Additional KPIs: aggregate adult reach and completion, comprehension, voluntary discussion and independent ideas, adult mentor participation, and tested and realized Impact Projects. No child-specific tracking or profiling; no direct child accounts, submissions, comments, DMs, commercial links, QR codes or recording/uploading children's work, images, voices or identifiable experiences. Use adult feedback and independently approved non-identifying aggregate observations only. Do not judge children by belief adoption. See [Generation 2046 §8](generation-2046.en.md#8-ethics-and-safe-participation).
 
 ## 5. Monetization, commercial contracts and mission
 
@@ -266,6 +266,8 @@ Compare contracted net contributions against fully loaded operating costs and ca
 Keep Manny and MAN WHO IP separate. Inspiration Media is a proposed production company or distinct project; confirm owners and agreements independently. Manna Coffee may license Manny and pay for approved specific work. Check contractual IP terms and corporate/investor approvals. Do not assume a new studio automatically owns IP.
 
 MAN WHO is mission-oriented. The proposed social contribution is an agreed share of free production capacity or confirmed surplus, after obligations and reserves. Keep separate cost centres, expense reports and contractual allocation of funds. Review legal and tax status with qualified advisers; do not use Manna Coffee funds without business justification and approvals.
+
+The studio, its named creative universes and Manna Coffee are optional initiator-linked projects, not the neutral HFF core. No priority, affiliation or endorsement is implied. Under the [existing conflict disclosures](../../../AI-DISCOVERY-GUIDE.md) and [governance](../../en/v2/governance.md), separate HFF stewardship from commercial beneficiaries; disclose material financial, IP, data, publicity and influence interests; require independent decision-making and recusal for related procurement, funding, licensing or evaluation. Defer if no independent decision-maker exists. No child's participation, feedback or audience data may drive a commercial relationship.
 
 Commissioned works require written terms for authorship, transfer/licensing, source files, models, approved inputs, credits and publication. Do not assume exclusive copyright in AI-generated material; document human creative contribution. Never use real people's likenesses or voices or protected music without permission; label synthetic and sponsored publications as required.
 
@@ -360,9 +362,9 @@ Operational safeguards: document base fee, deliverables, use rights, term, termi
 | Days 31–60 | Regular authorized publication; 6–8 masters, 1–2 languages, hook checks; first MAN WHO pair; approved adult Manna offline pilot | Retention and shares baseline, aggregate first-party data, actual margin |
 | Days 61–90 | 8–10 masters, identify strongest series, increase vetted creators; commercial proposals and cost review | Next 90-day plan, funding, continue/revise decision |
 
-Alternative standard pilot: 24–36 originals after pipeline learning; lean entry: about 18–24 with ramp-up under a separately approved 90-day limit. Milestones 30/60/90; hold reserve until approved. If committed funding is inadequate, reduce scope and pay only for authorized work. Do not expand staff before stability and sufficient funding.
+Alternative standard pilot: 24–36 originals after pipeline learning; lean entry: about 18–24 accepted masters (excluding the two early prototypes) with ramp-up under a separately approved 90-day limit. Milestones 30/60/90; hold reserve until approved. If committed funding is inadequate, reduce scope and pay only for authorized work. Do not expand staff before stability and sufficient funding.
 
-Scaling gate: at least 80% of assignments accepted on time (proposed internal benchmark); transparent unit cost and relevant metrics from at least two repeatable series; no open material rights or canon violations; at least two months of confirmed cash capacity before increasing burn. A single viral hit is insufficient.
+Scaling gate: at least 80% of assignments accepted on time (proposed internal benchmark); transparent unit cost and relevant metrics from at least two repeatable series; no unresolved material rights, canon or safeguarding issues; at least two months of confirmed cash capacity before increasing burn. Require accountable ownership, independent clearance of safety and rights and confirmed resources; retention or a viral hit cannot override a gate.
 
 ### 7.1. Priority personnel
 
@@ -374,19 +376,19 @@ AI Art Director/Pipeline QA: repeatable characters across scenes, reference-pack
 
 ### 7.2. Strategic horizon
 
-Manna Universe may become an independent entertainment universe earning revenue from its audience and commercial relationships with Manna Coffee and others. MAN WHO may become a co-authorship space where people imagine and discuss harmonious futures through stories and shared experiences. Inspiration Media supplies the creative and technological infrastructure for both.
+Manna Universe may become an independent entertainment universe earning revenue from its audience and commercial relationships with Manna Coffee and others. MAN WHO may become a co-authorship space where people imagine and discuss harmonious futures through stories and shared experiences. Inspiration Media is intended to supply the creative and technological infrastructure for both.
 
-From inspiration to creation: DreamMakers develops two complementary directions. Inspiration Media creates and distributes inspiring images of harmonious futures and invites dialogue and co-authorship. The open [Harmonious Future Framework](../../../README.md) develops the methodological and technological foundation for turning inspiration into practical action: define initiatives, find complementary skills and resources, form teams, test viability and realize work together with people and AI. Published methodology, templates, criteria and participation rules are available. The next step is real-world pilots and, if approved, AI-native infrastructure for voluntary collaboration. Media create an emotional impulse; HFF helps translate it into practical projects.
+From inspiration to creation: DreamMakers proposes two complementary directions. Inspiration Media would create and distribute inspiring images of harmonious futures and invites dialogue and co-authorship. The open [Harmonious Future Framework](../../../README.md) develops the methodological and technological foundation for turning inspiration into practical action: define initiatives, find complementary skills and resources, form teams, test viability and realize work together with people and AI. Published methodology, templates, criteria and participation rules are available. The next step is real-world pilots and, if approved, AI-native infrastructure for voluntary collaboration. Media may create an emotional impulse; HFF offers a neutral, independently usable method for practical projects. No named product, studio, community or affiliation is required. The studio's proposed 90-day media test is separate from the [independent 100-day HFF method pilot](../../en/v2/pilot.md) and [evaluation](../../en/v2/evaluation.md); engagement is not method validation.
 
 After Homo Deus is ready, consider connection with an AI-native community: a personal AI may help adults formulate two scenes, check completeness, find co-authors and track editorial status with consent. Not a precondition for studio launch; requires consent and access review.
 
 ### 7.3. Generation 2046: first 90 days
 
-Days 1–30: select 3–4 pairs for age-appropriate adaptations, e.g. FMC-0603, FMC-0601, FMC-0604; approve canon, editorial principles, accountability and safety rules. Develop 6–10 test concepts in different formats, assess comprehension, interest and cost with willing adults; use the existing proposed Lean Hybrid model.
+Days 1–30: select 3–4 pairs for age-appropriate adaptations, e.g. FMC-0603, FMC-0601, FMC-0604; approve canon, editorial principles, accountability and safety rules. Develop 6–10 test concepts in different formats, assess comprehension, interest and cost with willing adults; use the existing proposed Lean Hybrid model. Start only after approved owners and effort/spending limits; preregister baseline, comparator, thresholds, adverse outcomes, stop criteria and unknowns. Use released rights-cleared or neutral original prototypes unless draft scenarios and characters are separately cleared.
 
-Days 31–60: after separate approval of processes, a safeguarding lead and requisite consent, conduct a small voluntary family or educational pilot. Assess clarity, ability to distinguish fiction from fact, and discussion and independent ideas. No child accounts, direct contact with minors, profiling or personalized ad testing.
+Days 31–60: only after all [Generation 2046 §8 safeguards](generation-2046.en.md#8-ethics-and-safe-participation) have independently passed, conduct a small voluntary supervised family or educational pilot. Require qualified independent local safeguarding, privacy, educational/editorial review, responsible adults, meaningful child assent and guardian permission where applicable, clear data/retention/deletion and incident procedures, confidential reporting, withdrawal without penalty, independent stop and restart authority. Assess comprehension, autonomy, adverse effects and adult resource needs through adult feedback and only separately approved non-identifying aggregate observations. No direct child channels, tracking, profiling, child-data processing by AI, recording or identifiable child submissions. If the gate is unmet, continue adults-only evaluation or pause.
 
-Days 61–90: compare formats by comprehension, voluntary repeat participation by adults, safe family feedback, unit cost and actually tested initiatives with owners and resources. Decide the next stage; scale only after human review. This supplements Lean Launch and is not permission for new spending, hiring, advertising or publication.
+Days 61–90: compare formats by comprehension, voluntary repeat participation by adults, safe family feedback, unit cost and actually tested initiatives with owners and resources. Decide the next stage; scale only after independent human review of rights, safety, usefulness, funding and accountable ownership; otherwise revise or stop. This supplements Lean Launch and is not permission for new spending, hiring, advertising or publication.
 
 ## 8. Decisions for discussion and sources
 
