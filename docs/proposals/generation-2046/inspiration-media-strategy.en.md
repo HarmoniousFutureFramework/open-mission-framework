@@ -177,7 +177,7 @@ The studio is not locked to one model. Priorities are reproducibility, tool port
 | Audio and languages | Original or licensed music/SFX, authorized voices and dubbing; ElevenLabs as candidate |
 | Publication | Meta Business Suite, Buffer, TikTok Studio, YouTube Studio |
 | Paid media | Meta Ads, TikTok Ads, Google Ads; adults only for Generation 2046 |
-| Analytics | Looker Studio, GA4, UTM, QR, native platform analytics |
+| Analytics (adult channels only) | Looker Studio, GA4, UTM, QR, native platform analytics |
 | Automation | n8n, APIs, AI agents; Google Drive + task/asset register, authorized only |
 
 Episode workflow: Content Matrix → AI research → script → canon review → storyboard → production assignment → generation → post-production → QA → localization → native publication → performance analysis → next hypothesis. AI helps automate routine work and compare alternatives; the editor remains accountable.
@@ -306,7 +306,7 @@ Ultra-Lean is only a proof-of-concept (4–6 masters/month, some functions genui
 | AI model routing | Low-cost storyboard and previews; high quality only for approved shots | Reduce compute while controlling quality |
 | Localization | Start with visual stories and EN/RU subtitles; add languages on demand | Do not prepay four-language versions |
 | Organic-first | Publish and analyse, then test winning hooks with paid adult audiences | Cap ad spend; growth may be slower |
-| Shared services | Use existing approved Drive, CRM/analytics and subscriptions | Avoid duplicate stack; allocate real cost |
+| Shared services | Use existing approved Drive, segregated adult CRM/analytics and subscriptions | Avoid duplicate stack; allocate real cost |
 | Outsource by specialty | Editing, motion, rendering, subtitles, co-writing | Pay for output; avoid unnecessary full-time roles |
 | Pre-sales | Signed customer order or paid pilot package before hiring | Reduce capital needs; no promises of unsold revenue |
 
@@ -378,7 +378,7 @@ AI Art Director/Pipeline QA: repeatable characters across scenes, reference-pack
 
 Manna Universe may become an independent entertainment universe earning revenue from its audience and commercial relationships with Manna Coffee and others. MAN WHO may become a co-authorship space where people imagine and discuss harmonious futures through stories and shared experiences. Inspiration Media is intended to supply the creative and technological infrastructure for both.
 
-From inspiration to creation: DreamMakers proposes two complementary directions. Inspiration Media would create and distribute inspiring images of harmonious futures and invites dialogue and co-authorship. The open [Harmonious Future Framework](../../../README.md) develops the methodological and technological foundation for turning inspiration into practical action: define initiatives, find complementary skills and resources, form teams, test viability and realize work together with people and AI. Published methodology, templates, criteria and participation rules are available. The next step is real-world pilots and, if approved, AI-native infrastructure for voluntary collaboration. Media may create an emotional impulse; HFF offers a neutral, independently usable method for practical projects. No named product, studio, community or affiliation is required. The studio's proposed 90-day media test is separate from the [independent 100-day HFF method pilot](../../en/v2/pilot.md) and [evaluation](../../en/v2/evaluation.md); engagement is not method validation.
+From inspiration to creation: DreamMakers proposes two complementary directions. Inspiration Media would create and distribute inspiring images of harmonious futures and invite dialogue and co-authorship. The open [Harmonious Future Framework](../../../README.md) develops the methodological and technological foundation for turning inspiration into practical action: define initiatives, find complementary skills and resources, form teams, test viability and realize work together with people and AI. Published methodology, templates, criteria and participation rules are available. The next step is real-world pilots and, if approved, AI-native infrastructure for voluntary collaboration. Media may create an emotional impulse; HFF offers a neutral, independently usable method for practical projects. No named product, studio, community or affiliation is required. The studio's proposed 90-day media test is separate from the [independent 100-day HFF method pilot](../../en/v2/pilot.md) and [evaluation](../../en/v2/evaluation.md); engagement is not method validation.
 
 After Homo Deus is ready, consider connection with an AI-native community: a personal AI may help adults formulate two scenes, check completeness, find co-authors and track editorial status with consent. Not a precondition for studio launch; requires consent and access review.
 
@@ -400,6 +400,6 @@ Verify rights in existing assets, agreements and final design; approve a Product
 
 Find two key leads and 4–6 creators/studios with actual work; do not send offers or make financial commitments without approval.
 
-Choose a minimal stack, two episode registers and shared analytics; establish open proposals and private editorial workflow before any approved GitHub or AI-native integration.
+Choose a minimal stack, two episode registers and shared production-cost/operational metrics only; keep commercial audience analytics and separately approved educational feedback strictly segregated under §4.1; establish open proposals and private editorial workflow before any approved GitHub or AI-native integration.
 
 Source-note: this public adaptation retains the eight main chapters, Generation 2046 sections, operating alternatives, role and cost structures, draft outputs, paid-test criteria, content workflow, distribution, revenue mechanisms, lean levers and 90-day planning. Detailed internal file references, unpublished creative descriptions, candidate shortlist, rates, budgets, contract assumptions and payout examples are withheld; originals remain unchanged. Tool/provider references are comparison leads, not contracts or claims of availability. Legal, sanctions, labour, authorship and tax questions require current qualified review before any deal.
